@@ -9,8 +9,9 @@ This represents **validation and verification** work package (WP4)
  * Task Leader 1: Hardi Hungar (Identification of Tools and Profile Usage)
  * Task Leader 2: Ana Cavalli (V&V of the Formal Model)
  * Task Leader 3: Jens Gerlach (V&V of the Implementation / Code)
- * Task Leader 4: Jan Welte (Verification of the Tools and Processes)
+ * Task Leader 4: Hansjörg Manz, Jan Welte (Verification of the Tools and Processes)
+ * Task Leader 5: Cyril Cornu, (Internal Assessment)
  
 
 * **Communication:** Please use the wp-specific [Mailing List: wp4@openetcs.org](https://groups.google.com/a/openetcs.org/forum/?hl=en&fromgroups#!forum/wp4) (subscribe by sending an email to wp4+subscribe@openetcs.org)
-* **DoW:** Validation adn Verification Description of Work 
+* **DoW:** Validation and Verification Description of Work 
