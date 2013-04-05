@@ -1,0 +1,32 @@
+## Weekly Activities (5-Apr-2013)
+
+
+* **Verification:**
+ * There are already two design artifacts which can be verified: The API Specification from Alstom and a XML-Design for packet layout from Siemens
+ * The Evaluation criteria as a preliminary version has been discussed, please find a first draft attached.
+* **Validation:**
+* -
+* **Safety/ Process:**
+ * The ownership of the QA document is handed over to SQS 
+ * Workshop on Safety in Charleroi on the 29th and 30th of May 2013.
+ * Telephone Conference on V&V Process Synchronization on the 26th of May 2013.
+
+Meeting minutes of the openETCS Workshop on API, Requirements and Safety Strategy taken place in Paris from 2013-03-11 to 2013-03-13 can be found on github. 
+ * There you can find decisions taken as well as detailed questions and answers for each day of the workshop.
+ * Please be sure to read the refined project priorities concluded in the last timeslot of the 2013-03-12 meeting minutes.
+ * The review on the meeting minutes will be open until 2013-04-11 – shortly before the Munich workshop. Please contribute directly to github or send me an e-mail.
+
+Meeting minutes for the Telephone Conference on V&V Process Synchronization  from 26.03.2013 can be found on github and as LaTeX source for review
+ * Please not that at this meeting it was identified that Subset-026 does not only cover on-board parts but also trackside parts.
+ * The need of a trackside data-preparation-model was identified.
+
+
+Agenda Friday SCRUM- Telco:
+ * Results from Telephone Conference on V&V Process Synchronization 
+ * Results from the workshop on safety in Charleroi
+ * In preparation of the workshops coming up: 
+  * V&V Evaluation Criteria (See proposal attached)
+  * Evaluation Criteria on Safety
+ * Concept for design verification: 
+  * Verification approach of the API
+  * Verification approach of the XML-Design
