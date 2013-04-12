@@ -1,3 +1,27 @@
+## Weekly Activities (12-Apr-2013)
+
+* **Verification:**
+ * The first draft results to the verified Artifacts can be found on github concerning: The API Specification from Alstom and a XML-Design for packet layout from Siemens.
+ * The evaluation criteria on Verification & Validation are currently in work (not yet released).
+* **Validation:**
+ * 	-
+* **Safety/ Process:**
+ * The evaluation criteria on safety are currently in work (not yet released).
+
+
+Agenda Friday SCRUM- Telco:
+ * Short sum up of result of API top level verification
+  * Collection on questions/ open points on the API
+ * Status of evaluation criteria
+ * In preparation of the workshops coming up: 
+  * Pre- qualification of V&V model 
+      * Which model to take from the model evaluation for the V&V process qualification
+      * Preparing the first V&V phase coming up
+  * Collection of aspects for modularization of the model 
+      * preparing the SSRS kick-off at the 24th of April
+      * Information, expectations, input
+
+
 ## Weekly Activities (5-Apr-2013)
 
 
