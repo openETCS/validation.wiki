@@ -54,3 +54,36 @@ Agenda Friday SCRUM- Telco:
  * Concept for design verification: 
   * Verification approach of the API
   * Verification approach of the XML-Design
+
+
+
+## Weekly Activities (26-Apr-2013)
+
+* **Verification:**
+ * At this week’s un-conference intelligent formal V&V tools and approaches were shown e.g.:
+    * FRAMA-C showing its capacity for code verification on
+        * Abstract interpretation for value analysis
+        * Deductive Verification e.g.
+           · Theorem proving
+           · Programming by contract
+           · Loop termination
+    * SCADE with its modelling capabilities including an open source architecture tool based on papyrus
+* **Validation:**
+ * As outcome from the SSRS Kick-off: The SSRS will be validated for business/ operational aspects – this will be led by SNCF
+* **Safety/ Process:**
+ * A ‘Tool-Artifacts-Matrix’ has been reviewed and filled out for the following tools:
+     * RT-Tester
+     * SCADE
+     * Papyrus
+     * Rodin
+     * Atelier-B
+
+
+* **Agenda Friday SCRUM- Telco:**
+ * VnV and Safety relevant results as outcome from the 24th of April the SSRS Kick-off in Paris
+     * SSRS experts group
+ * As a result of the workshops in Munich the different topics will be discussed:
+     * Which Methodology and Tool can be taken for Verification
+     * Which are the important criteria for first preliminary process qualification
+
+ 
