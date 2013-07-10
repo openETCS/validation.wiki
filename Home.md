@@ -16,3 +16,4 @@ This represents **validation and verification** work package (WP4)
 * **Communication:** Please use the wp-specific [Mailing List: wp4@openetcs.org](https://groups.google.com/a/openetcs.org/forum/?hl=en&fromgroups#!forum/wp4) (subscribe by sending an email to wp4+subscribe@openetcs.org)
 * **DoW:** Validation and Verification Description of Work 
 * **Safety Activities (especially the Telco)** [Agenda and Results](https://github.com/openETCS/validation/wiki/Safety-Telco:-Agenda-and-Results)
+* **Testing Activities (especially the Telco)** [Agenda and Results](https://github.com/openETCS/validation/wiki/Testing-Telco:-Agenda-and-Results)
