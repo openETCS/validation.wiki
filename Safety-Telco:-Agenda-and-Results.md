@@ -1,5 +1,53 @@
 This page provides an overview for the safety activities mainly covered during the safety telco of the openETCS WP 4 Validation and Verification workpackage. 
 
+# Weekly Safety Telco 16.07.2013
+
+## Follow up of last week
+
+* Decision on exemplary hazardous (Subset 91 Annex A) from events which shall be used for the safety activities in the VnV Level 1
+
+     a. KERNEL-6  Manage communication session failure
+
+        Related to model of Subset 26 §3.5.3 Establishing a communication session
+
+     b. KERNEL-9  Speed calculation underestimates train speed (or KERNEL-25  Incorrect traction/braking model (Acceleration only))
+
+        Related to model of Subset 26 §3.13 Braking curves
+
+     c. KERNEL-19  Failure of train trip supervision in OS, LS and FS
+
+        Related to model of Subset 26 §5.9 Procedure On-Sight
+	
+* Please propose tools for VnV Level 1 on the wiki page 
+https://github.com/openETCS/model-evaluation/wiki/Secondary-tools-for-Safety-activities
+TOPCASED is a strong candidate which has to be examined further: http://www.topcased.org/index.php?idd_projet_pere=20
+
+## Agenda this week’s Tuesday Safety Telco
+
+### 1. Recap of V&V level 1 progress decisions (Jan)
+       * What we plan to do with the hazardous events
+       * What VnV tries to do with its exampliery functions
+
+### 2. Internal Assessment plan (Cyril)
+       * Status and general comments
+       * Structure of further work and participation
+
+### 3. Justification and traceability process for safety documentation (Jan)
+       * What are the legal documents we have to work with and how are their priorities?
+
+         Baseliyos already started a prio-list for his SSRS (https://github.com/openETCS/SSRS/wiki/SSRS-  Documents#data-dictionary)
+         
+         We need general list for VnV and especially safety!
+
+        * Where is the justification documented?
+
+           - Level at which the safety case start completeness checks for justification
+           - Does the high level documents have to reference WP2 deliverable or specific points within the WP2 deliverables itself
+           - Criteria for assessment of justification completeness and traceability
+
+### 4. Other issues
+
+
 # Weekly Safety Telco 09.07.2013
 
 ## Follow up of last week
