@@ -26,11 +26,18 @@ TOPCASED is a strong candidate which has to be examined further: http://www.topc
 
 ### 1. Recap of V&V level 1 progress decisions (Jan)
        * What we plan to do with the hazardous events
+
+VnV level 1 will start with hazardous events and uses available tools to refine this done to model and code level. Then it shall be examined with which methods and tools the respective properties can be validated.
+
        * What VnV tries to do with its exampliery functions
+
+Example functions are taken to define respective verifications methods, which then can be applied at the benchmark models.
 
 ### 2. Internal Assessment plan (Cyril)
        * Status and general comments
+Revision open til August the 26th, comments expected from main reviewers and all other stackholders
        * Structure of further work and participation
+After first revision continues refinement of document with respect to the actual design and VnV activities.
 
 ### 3. Justification and traceability process for safety documentation (Jan)
        * What are the legal documents we have to work with and how are their priorities?
@@ -39,14 +46,23 @@ TOPCASED is a strong candidate which has to be examined further: http://www.topc
          
          We need general list for VnV and especially safety!
 
+Merlin will work with Baseliyos to finish the SSRS list.
+
+
         * Where is the justification documented?
 
            - Level at which the safety case start completeness checks for justification
            - Does the high level documents have to reference WP2 deliverable or specific points within the WP2 deliverables itself
            - Criteria for assessment of justification completeness and traceability
 
+Based on the SSRS and the respective project document control, which will be developed by the safety plan in the next month, the respective references for all documents will be defined and prioritiesed.
+Clear criteria for the assessment have to be defined during this process.
+
 ### 4. Other issues
 
+Nod further issues.
+
+There is no safety telco planed for next week.
 
 # Weekly Safety Telco 09.07.2013
 
