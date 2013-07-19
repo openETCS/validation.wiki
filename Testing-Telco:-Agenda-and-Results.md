@@ -1,6 +1,61 @@
 This page provides an overview for the testing activities mainly covered during the testing telco of the openETCS WP 4 Validation and Verification workpackage. 
 
 # Weekly Testing Telco 10.07.2013
+
+Participants| Company 
+---- | ----
+Ainhoa Gracia | SQS
+Alexander Nitsch | Uni-Rostock
+Benjamiin Beichler | Uni-Rostock
+Cecile Braunschtein | Uni - Bremen
+Cyril Cornu | All4Tec
+Izaskun de la Torre| SQS
+Jens Gerlach | Fraunhofer
+Marielle Petit-Doche | Systerel
+Stefan Rieger | TWT
+Uwe Steinke | Siemens
+
+## Follow up of last week
+The following topics were identified last week to be addressed:
+- Parameters concerning the functions to be integrated into tests
+- Environment model
+- Train dynamic behavior model (Validation)
+  - Needed for generating dynamic/ static speed profile for test cases
+
+## Agenda this week’s Wednesday Testing Telco
+The following point were identified for this weeks meeting:
+•	 VnV activities for 1st level VnV
+    + Test Setup
+    + Test Environment 
+    + Test Interfaces
+    + Parameters concerning the functions to be integrated into tests
+•	Environment model
+•	Train dynamic behavior model (Validation)
+•	Needed for generating dynamic/ static speed profile for test cases
+ - Coordination on the following models and parameters is identified:
+    + Identify the messages/ radio primitives within the model to be used for testing (Uwe+Marc)
+    + Identify what to test within braking curves (Benjamin + Stefan + Marc)
+    + Identify what to test on the DMI (Marielle will come back on this)
+    + work on demonstrator (Cyril+Alexandre+Matieu)
+    + Deliver SSRS input for testing and coordinate CH3.5 contribution, initialte implementation with Patrick (Basileyios)
+
+
+
+
+Next Steps:
+- Further details on which parameter to use for testing are to be identified
+- Test environment and models should be made fit for testing
+
+The following issues were postponed for 2nd level VnV
+- Environment model
+- Train dynamic behavior model (Validation)
+  - Needed for generating dynamic/ static speed profile for test cases
+
+
+
+
+
+# Weekly Testing Telco 10.07.2013
 Participants| Company 
 ---- | ----
 Alexander Nitsch| Uni-Rostock
