@@ -1,5 +1,19 @@
 This page provides an overview for the testing activities mainly covered during the testing telco of the openETCS WP 4 Validation and Verification workpackage. 
 
+# Weekly Testing Telco 24.07.2013
+### This telco mainly addressed the V&V plan
+- Main contributions from SQS and U Bremen
+- Part of the SQS material for Ch. 6 fits better in Ch.5. Ainhoa, Izaskun and Hardi will clarify this
+- U Bremen: Detailed plans for more input to Ch. 6
+- DLR: Add simulation environment description (for validation purposes)
+- DLR: Add sections to Ch. 6 for partner contributions
+- SQS: Further material in preparation
+- all partners active in V&V: Detail Ch. 6
+- DLR: Make the text more accessible by spelling out abbreviations
+
+### Other issues:
+- U Bremen needs ***urgently*** a description of the track simulation interface
+
 # Weekly Testing Telco 10.07.2013
 
 Participants| Company 
