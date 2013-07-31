@@ -1,5 +1,17 @@
 This page provides an overview for the testing activities mainly covered during the testing telco of the openETCS WP 4 Validation and Verification workpackage. 
 
+# Weekly Testing Telco 31.07.2013
+### This telco addressed the V&V plan
+- The first version of the plan will be finalised for review **tomorrow (01 August)**
+- DLR: (Hardi) will htrow out editorial remarks, edit Ch 4 (Strategy)and 5.1 (Verification Overview)
+- TUBS: Add the safety aspect
+- DB (Baseliyos): Suggest how to describe operator requirements
+- AEBT (Merlin): Proposal for definition of V&V documents needed for certification
+- TWT, UHB, SIE: Planned verification activities in the first level (6.1.3.1, 6.1.4)
+- DLR (Marc): Schedule, Validation environment, interfaces
+- Volunteers (not assigned): Revision of Ch. 3, Sec. 5.3, 5.4, 5.5
+
+
 # Weekly Testing Telco 24.07.2013
 ### This telco mainly addressed the V&V plan
 - Main contributions from SQS and U Bremen
