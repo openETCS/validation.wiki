@@ -18,14 +18,21 @@ This page provides an overview for the safety activities mainly covered during t
 
 ### 1. What are the next steps for safety (Jan)
        * How to go on from the hazardous events
-       *Which tools shall be used in the VnV Level 1
+       * Which tools shall be used in the VnV Level 1
+
+Jan will add backlog tasks to the VnVlevel 1 backlog
+Possible tools shall be choosen by eery contributer taking a tasks corresponding to the suggesting of the secondary tool evaluation
+
 
 ### 2. Task for the backlog in VnV Level 1 (Jan)
-       * How to splitt the working stream
+       * How to split the working stream
        * Who would be able to do a task
+
+Proposal by Jan, shall be discussed in the VnV Level 1 kick-off
 
 ### 3. Other issues
 
+For the time of the VnV Level 1 Scrum process the Safety telco will be suspended as the issues shall become part of the VnV Level 1 activities.
 
 ***
 
