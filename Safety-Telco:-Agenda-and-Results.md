@@ -1,5 +1,34 @@
 This page provides an overview for the safety activities mainly covered during the safety telco of the openETCS WP 4 Validation and Verification workpackage. 
 
+This page provides an overview for the safety activities mainly covered during the safety telco of the openETCS WP 4 Validation and Verification workpackage. 
+
+# Weekly Safety Telco 06.08.2013
+
+## Follow up of last week 
+
+* There has been no safety telco at the 23. & 30.07.2013
+
+* Verification and Validation plan is release for review, please check how to add further safety aspects
+
+* WP 4 plans to start the VnV Level 1 tomorrow (07.08.2013)
+
+* the VnV Level 1 shall be beformed with daily scrum meeting to organise the work
+
+## Agenda this week’s Tuesday Safety Telco
+
+### 1. What are the next steps for safety (Jan)
+       * How to go on from the hazardous events
+       *Which tools shall be used in the VnV Level 1
+
+### 2. Task for the backlog in VnV Level 1 (Jan)
+       * How to splitt the working stream
+       * Who would be able to do a task
+
+### 3. Other issues
+
+
+***
+
 # Weekly Safety Telco 16.07.2013
 
 ## Follow up of last week
