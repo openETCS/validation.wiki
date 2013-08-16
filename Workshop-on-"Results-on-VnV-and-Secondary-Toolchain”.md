@@ -1,3 +1,40 @@
 # Combined Workshop on “Results on VnV and Secondary Toolchain”
 
-  # Timeslots
+  # Minutes 
+
+  # Workshop Location
+
+The event is hosted by DLR and takes place at:
+
+Deutsches Zentrum für Luft und Raumfahrt e.V. 
+Lilienthalplatz 7
+38108 Braunschweig
+
+  # Workshop Agenda
+
+## Day 1 (afternoon)
+* 11:00 - 11:30 - WP4 planning and next activities
+ * 11:30 - 12:00 - Session on implementation of secondary toolchain _not confirmed_ (30 minutes)
+ * 12:00 - 13:00 - Lunch on site
+ * 13:00 - 13:15 - Welcome
+ * 13:15 - 13:30 - ETCS Testing (Marc) -   _Confirmed_
+ * 13:30 - 13:45 - Timeslot 2 -   _not Confirmed_
+ * 13:45 - 14:00 - Timeslot 3 -   _not Confirmed_
+* 14:00 - 14:15 - Break
+ * 14:15 - 14:45 - Timeslot 4 -   _not Confirmed_
+ * 14:45 - 15:00 - Timeslot 5 -   _not Confirmed_
+ * 15:00 - 15:15 - Timeslot 6 -   _not Confirmed_
+ * 15:15 - 15:30 - Timeslot 7 -   _not Confirmed_
+* 15:30 - 15:45 - Break
+ * 15:45 - 16:00 - Timeslot 8 -   _not Confirmed_
+ * 16:00 - 16:15 - Timeslot 9 -   _not Confirmed_
+ * 16:15 - 16:30 - Timeslot 10 -   _not Confirmed_
+* 16:30 - 16:45 - Break
+ * 16:45 - 17:00 - Timeslot 11 -   _not Confirmed_
+ * 17:00 - 17:15 - Timeslot 12 -   _not Confirmed_
+* 17:15 - 17:30 - Timeslot 13 -   _not Confirmed_
+* 17:30 - 18:15 .
+* 19:00 - Dinner, drinks and networking ** planned **
+
+## Day 2
+* 09:00 - 15:00
