@@ -10,8 +10,10 @@ http://www.doodle.com/p99mq377tv7zx67g
 
 The event is hosted by DLR and takes place at:
 
-Deutsches Zentrum für Luft und Raumfahrt e.V. 
+Deutsches Zentrum für Luft und Raumfahrt e.V.
+ 
 Lilienthalplatz 7
+
 38108 Braunschweig
 
 # Workshop Agenda
