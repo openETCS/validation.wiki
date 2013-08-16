@@ -4,9 +4,9 @@
 
 http://www.doodle.com/p99mq377tv7zx67g
 
-  * Minutes 
+# Minutes 
 
-  * Workshop Location
+# Workshop Location
 
 The event is hosted by DLR and takes place at:
 
@@ -14,7 +14,7 @@ Deutsches Zentrum für Luft und Raumfahrt e.V.
 Lilienthalplatz 7
 38108 Braunschweig
 
-  # Workshop Agenda
+# Workshop Agenda
 
 ## Day 1 (afternoon)
 * 11:00 - 11:30 - WP4 planning and next activities
