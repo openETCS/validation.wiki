@@ -1,12 +1,12 @@
 # Combined Workshop on “Results on VnV and Secondary Toolchain”
 
-  # Doodle
+  * Doodle
 
 http://www.doodle.com/p99mq377tv7zx67g
 
-  # Minutes 
+  * Minutes 
 
-  # Workshop Location
+  * Workshop Location
 
 The event is hosted by DLR and takes place at:
 
@@ -31,8 +31,8 @@ Lilienthalplatz 7
  * 15:15 - 15:30 - Timeslot 7 -   _not Confirmed_
 * 15:30 - 15:45 - Break
  * 15:45 - 16:00 -  Parameter usable for operational scenario VDE 8.2 (Baseliyos) -   _Confirmed_
- * 16:00 - 16:15 - Timeslot 9 -   _not Confirmed_
- * 16:15 - 16:30 - Timeslot 10 -   _not Confirmed_
+ * 16:00 - 16:15 - Formalising Subset-026 Chapter 7: Bitwalker (Uwe)-   _not Confirmed_
+ * 16:15 - 16:30 - Verification of the Subset-26 Chapter 7 Code for the Bitwalker (Jens) -   _not Confirmed_
 * 16:30 - 16:45 - Break
  * 16:45 - 17:00 - Timeslot 11 -   _not Confirmed_
  * 17:00 - 17:15 - Timeslot 12 -   _not Confirmed_
