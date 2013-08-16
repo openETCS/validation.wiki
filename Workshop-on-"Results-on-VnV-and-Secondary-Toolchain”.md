@@ -2,7 +2,7 @@
 
   # Doodle
 
-[Doodle]http://www.doodle.com/p99mq377tv7zx67g
+http://www.doodle.com/p99mq377tv7zx67g
 
   # Minutes 
 
@@ -30,7 +30,7 @@ Lilienthalplatz 7
  * 15:00 - 15:15 - Timeslot 6 -   _not Confirmed_
  * 15:15 - 15:30 - Timeslot 7 -   _not Confirmed_
 * 15:30 - 15:45 - Break
- * 15:45 - 16:00 - Timeslot 8 -   _not Confirmed_
+ * 15:45 - 16:00 -  Parameter usable for operational scenario VDE 8.2 (Baseliyos) -   _not Confirmed_
  * 16:00 - 16:15 - Timeslot 9 -   _not Confirmed_
  * 16:15 - 16:30 - Timeslot 10 -   _not Confirmed_
 * 16:30 - 16:45 - Break
