@@ -40,5 +40,5 @@ Lilienthalplatz 7
 * 17:30 - 18:15 .
 * 19:00 - Dinner, drinks and networking ** planned **
 
-## Day 2
+## Day 2 (optional)
 * 09:00 - 15:00
