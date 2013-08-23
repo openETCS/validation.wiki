@@ -45,7 +45,7 @@ The event is hosted by DLR and takes place at:
 * 09:00 - 10:00 Data Model ?
 * 10:00 - 11:00 SSRS modelling with SysML (Baseliyos) - _confirmed_
 * 11:00 - 12:00 SSRS Verification
-* 12:30 - 15:00 Strategy WP 3&7 (Deutsche Bahn)(Polarsys)
+* 12:30 - 15:00 Strategy WP 3&7 (Deutsche Bahn)  (Polarsys)
 * 09:00 - 15:00*
 *
 *
