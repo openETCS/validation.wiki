@@ -1,8 +1,7 @@
 # Combined Workshop on “Results on VnV and Secondary Toolchain”
 
-  * Doodle
-
-http://www.doodle.com/p99mq377tv7zx67g
+  * The date is fixed for the 07-October-2013 to 08-October-2013
+  * The Doodle http://www.doodle.com/p99mq377tv7zx67g is left open as a participation list
 
 # Minutes 
 
