@@ -16,6 +16,8 @@ The event is hosted by DLR and takes place at:
 
 >38108 Braunschweig
 
+[How to get there] (http://www.dlr.de/dlr/en/desktopdefault.aspx/tabid-10273/378_read-227/)
+
 # Workshop Agenda
 
 ## Day 1 (afternoon)
