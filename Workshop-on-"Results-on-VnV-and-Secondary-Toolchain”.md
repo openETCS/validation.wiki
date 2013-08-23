@@ -37,14 +37,16 @@ The event is hosted by DLR and takes place at:
  * 16:00 - 16:15 - Formalising Subset-026 Chapter 7: Bitwalker (Uwe/)-   
  * 16:15 - 16:30 - Verification of the Subset-26 Chapter 7 Code for the Bitwalker (Jens) -   _not Confirmed_
 * 16:30 - 16:45 - Break
- * 16:45 - 17:00 - Timeslot 11 -   _not Confirmed_
- * 17:00 - 17:15 - Timeslot 12 -   _not Confirmed_
-* 17:15 - 17:30 - Timeslot 13 -   _not Confirmed_
-* 17:30 - 18:15 .
+ * 16:45 - 17:15 - D7.2 Tool selection (Marielle) -   _Confirmed_
+* 17:15 - 17:45 - Organisational Issues (Klaus-Rüdiger) -   _not Confirmed_
+* 17:45 - 18:15 .
 * 19:00 - Dinner, drinks and networking ** planned **
 
 ## Day 2 (optional)
+* 09:00 - 10:00 Data Model ?
+* 10:00 - 11:00 SSRS modelling with SysML (Baseliyos) - _confirmed_
+* 11:00 - 12:00 SSRS Verification
 * 09:00 - 15:00
-*
+* 09:00 - 15:00*
 *
 *
