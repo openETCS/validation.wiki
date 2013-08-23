@@ -20,7 +20,7 @@ The event is hosted by DLR and takes place at:
 
 # Workshop Agenda
 
-## Day 1 (afternoon)
+## Day 1 (07-October-2013)
 * 11:00 - 11:30 - WP4 planning and next activities
  * 11:30 - 12:00 - Session on implementation of secondary toolchain _not confirmed_ (30 minutes)
  * 12:00 - 13:00 - Lunch on site
@@ -42,7 +42,7 @@ The event is hosted by DLR and takes place at:
 * 17:45 - 18:15 .
 * 19:00 - Dinner, drinks and networking ** planned **
 
-## Day 2 (optional)
+## Day 2 (08-October-2013)
 * 09:00 - 10:00 Data Model ?
 * 10:00 - 11:00 SSRS modelling with SysML (Baseliyos) - _confirmed_
 * 11:00 - 12:00 SSRS Verification
