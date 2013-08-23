@@ -24,8 +24,8 @@ The event is hosted by DLR and takes place at:
 * 11:00 - 11:30 - WP4 planning and next activities
  * 11:30 - 12:00 - Session on implementation of secondary toolchain _not confirmed_ (30 minutes)
  * 12:00 - 13:00 - Lunch on site
- * 13:00 - 13:15 - Welcome
- * 13:15 - 13:30 - ETCS Testing (Marc) -   _Confirmed_
+ * 13:30 - 13:45 - Welcome
+ * 13:45 - 14:00 - ETCS Testing (Marc) -   _Confirmed_
  * 13:30 - 13:45 - Timeslot 2 -   _not Confirmed_
  * 13:45 - 14:00 - Timeslot 3 -   _not Confirmed_
 * 14:00 - 14:15 - Break
