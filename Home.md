@@ -3,7 +3,7 @@ This page is the entry point for validation, verification and safety related inf
 This represents **validation and verification** work package (WP4)
 #Work Package Summary
 *  **Current Activities:** 
-  * Verification and Validation 1st level ([Product Backlog](https://github.com/openETCS/validation/issues?milestone=1&page=1&state=open)) ([Sprint-03 Backlog](https://github.com/openETCS/validation/issues?milestone=11&page=1&state=open))
+  * Verification and Validation 1st level ([Product Backlog](https://github.com/openETCS/validation/issues?milestone=1&page=1&state=open)) ([Sprint-03 Backlog](https://github.com/openETCS/validation/issues?milestone=11&page=1&state=open) (Results of Sprint [2](https://github.com/openETCS/validation/issues?milestone=10&page=1&state=closed)))
   * [WP7 & WP4 Workshop on Secondary Toolchain and VnV Results](https://github.com/openETCS/validation/wiki/Workshop-on-%22Results-on-VnV-and-Secondary-Toolchain%E2%80%9D)
 *  **Goal:** Validation and Verification of the Model and Modeling Processes and Tools
 * **Team:** The Team members and their expertise
