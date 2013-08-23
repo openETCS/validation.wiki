@@ -31,7 +31,7 @@ The event is hosted by DLR and takes place at:
 * 14:00 - 14:15 - Break
  * 14:15 - 14:45 - Timeslot 4 -   _not Confirmed_
  * 14:45 - 15:15 - Toolchain (Cecile) -   _not Confirmed_
- * 15:15 - 15:30 - Modelling Styleguide (Marielle) -   _not Confirmed_
+ * 15:15 - 15:30 - Modelling Styleguide (Marielle) -   _Confirmed_
 * 15:30 - 15:45 - Break
  * 15:45 - 16:00 -  Parameter usable for operational scenario VDE 8.2 (Baseliyos) -   _Confirmed_
  * 16:00 - 16:15 - Formalising Subset-026 Chapter 7: Bitwalker (Uwe/)-   
