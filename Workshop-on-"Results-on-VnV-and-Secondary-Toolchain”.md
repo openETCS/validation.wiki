@@ -28,9 +28,8 @@ Lilienthalplatz 7
  * 13:45 - 14:00 - Timeslot 3 -   _not Confirmed_
 * 14:00 - 14:15 - Break
  * 14:15 - 14:45 - Timeslot 4 -   _not Confirmed_
- * 14:45 - 15:00 - Timeslot 5 -   _not Confirmed_
- * 15:00 - 15:15 - Timeslot 6 -   _not Confirmed_
- * 15:15 - 15:30 - Timeslot 7 -   _not Confirmed_
+ * 14:45 - 15:15 - Toolchain (Cecile) -   _not Confirmed_
+ * 15:15 - 15:30 - Modelling Styleguide (Marielle) -   _not Confirmed_
 * 15:30 - 15:45 - Break
  * 15:45 - 16:00 -  Parameter usable for operational scenario VDE 8.2 (Baseliyos) -   _Confirmed_
  * 16:00 - 16:15 - Formalising Subset-026 Chapter 7: Bitwalker (Uwe)-   _not Confirmed_
@@ -44,3 +43,6 @@ Lilienthalplatz 7
 
 ## Day 2 (optional)
 * 09:00 - 15:00
+*
+*
+*
