@@ -1,7 +1,6 @@
 # Combined Workshop on “Results on VnV and Secondary Toolchain”
 
-  * The date is fixed for the **07-October-2013 to 08-October-2013**
-  * Please note that there is a meeting in planning concerning WP3 & WP5 at the **09-October-2013** in Braunschweig
+  * The date is fixed for the **07-October-2013 to 09-October-2013**
   * The Doodle http://www.doodle.com/p99mq377tv7zx67g is left open as a participation list
 
 # Minutes 
