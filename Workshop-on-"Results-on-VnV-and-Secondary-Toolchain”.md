@@ -30,7 +30,7 @@ Near to Braunswchwei Central Station
 
 # Workshop Agenda
 
-## Day 1 (07-October-2013)
+## Day 1 (07-October-2013) @DLR
 * 11:00 - 11:30 - WP4 planning and next activities (internal planning session)
  * 11:30 - 12:00 - Session on implementation of secondary toolchain (internal planning session) - _not confirmed_ 
  * 12:00 - 13:00 - Lunch on site (for everyone coming early)
@@ -53,7 +53,7 @@ Near to Braunswchwei Central Station
 * 17:45 - 18:15 .
 * 19:00 - Dinner, drinks and networking ** planned **
 
-## Day 2 (08-October-2013)
+## Day 2 (08-October-2013) @DLR
 * 09:00 - 12:00 WP3 & SSRS Meeting (Baseliyos) - _confirmed_
   * 10:00 - 11:00 SSRS modelling with SysML - _not confirmed_
   * 11:00 - 12:00 SSRS Verification - _not confirmed_
@@ -62,9 +62,8 @@ Near to Braunswchwei Central Station
 * 14:30 - 17:00 
 
 
-following
-## Day 3 (09-October-2013)
-* 09:00 - 15:00
-* 11:45 - 12:45 Lunch (Buffet) sponsored by Siemens
-* 12:45 - 15:45 WP5 Kick-off Meeting
-Please save the date for the WP5 _confirmed_ and WP3 _not confirmed_ workshop hosted @Siemens, Braunschweig
+
+## Day 3 (09-October-2013) @Siemens
+* 09:00 - 11:45 WP3 Kick-off Meeting (Pierre-Francois and Baseliyos _confirmed_) 
+* 11:45 - 12:45 Lunch (Buffet) sponsored by Siemens _confirmed_
+* 12:45 - 15:45 WP5 Kick-off Meeting (Patrick Deutsch) _confirmed_
