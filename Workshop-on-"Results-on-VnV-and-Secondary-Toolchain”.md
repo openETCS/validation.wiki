@@ -55,5 +55,6 @@ The event is hosted by DLR and takes place at:
 following
 ## Day 3 (09-October-2013)
 * 09:00 - 15:00
+* 11:45 - 12:45 Lunch (Buffet) sponsored by Siemens
 * 12:45 - 15:45 WP5 Kick-off Meeting
 Please save the date for the WP5 _confirmed_ and WP3 _not confirmed_ workshop hosted @Siemens, Braunschweig
