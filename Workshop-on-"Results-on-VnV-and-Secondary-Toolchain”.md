@@ -49,20 +49,18 @@ Near to Braunswchweig Central Station
  * 16:15 - 16:30 - Verification of the Subset-26 Chapter 7 Code for the Bitwalker (Jens) -   _not confirmed_
 * 16:30 - 16:45 - Break
  * 16:45 - 17:45 - WP7 Meeting and WP1 / openETCS organizational issues (Klaus) - _confirmed_
-
-* 17:15 - 17:45 - Organisational Issues (Klaus-Rüdiger) -   _not confirmed_
-* 17:45 - 18:15 - Visiting of DLR Laboratories
+ * 17:45 - 18:15 - Visiting of DLR Laboratories
 * 19:00 - Dinner, drinks and networking ** planned **
 
 ## Day 2 (08-October-2013) @DLR
 * 09:00 - 12:00 WP3 & SSRS Meeting (Baseliyos) - _confirmed_
   * 10:00 - 11:00 SSRS modelling with SysML - _not confirmed_
-  *               Break
+  * 10:30 - 10:45 Break
   * 11:00 - 12:00 SSRS Verification - _not confirmed_
 * 12:00 - 12:45 Lunch (Buffet) 
-* 12:45 - 14:30 PCC Meeting for discussion and deciding on further WP3 + WP7 (Klaus) - _confirmed_
+  * 12:45 - 14:30 PCC Meeting for discussion and deciding on further WP3 + WP7 (Klaus) - _confirmed_
 * 14:30 - 14:45 Break
-* 14:45 - 18:00 QA Plan Maturity Review & Approval Meeting (Izaskun De La Torre) - _confirmed_
+  * 14:45 - 18:00 QA Plan Maturity Review & Approval Meeting (Izaskun De La Torre) - _confirmed_
 
 
 
