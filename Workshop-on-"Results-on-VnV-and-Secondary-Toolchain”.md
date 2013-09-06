@@ -21,7 +21,9 @@ The event from 07-October-2013 to 08-October-2013 is hosted by DLR and takes pla
 The event at the 09-October-2013 is hosted by Siemens and takes place at:
 
 > Siemens AG
+
 > Ackerstr. 22
+
 > 38126 Braunschweig
 Near to Braunswchwei Central Station
 
