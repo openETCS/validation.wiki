@@ -56,7 +56,7 @@ Near to Braunswchweig Central Station
 * 09:00 - 12:00 WP3 & SSRS Meeting (Baseliyos) - _confirmed_
   * 10:00 - 11:00 SSRS modelling with SysML - _not confirmed_
   * 11:00 - 12:00 SSRS Verification - _not confirmed_
-* 12:30 - 12:45 Brake 
+* 12:00 - 12:45 Lunch (Buffet) 
 * 12:45 - 14:30 PCC Meeting for discussion and deciding on further WP3 + WP7 (Klaus) - _confirmed_
 * 14:30 - 17:00 
 
