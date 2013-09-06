@@ -67,6 +67,6 @@ Near to Braunswchweig Central Station
 
 
 ## Day 3 (09-October-2013) @Siemens
-* 09:00 - 11:45 WP3 Kick-off Meeting (Pierre-Francois and Baseliyos _confirmed_) 
+* 09:00 - 11:45 WP3 Kick-off Meeting (Pierre-Fran&ccedil;ois and Baseliyos _confirmed_) 
 * 11:45 - 12:45 Lunch (Buffet) sponsored by Siemens _confirmed_
 * 12:45 - 15:45 WP5 Kick-off Meeting (Patrick Deutsch) _confirmed_
