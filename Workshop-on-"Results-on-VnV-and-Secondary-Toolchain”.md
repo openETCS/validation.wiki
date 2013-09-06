@@ -58,7 +58,7 @@ Near to Braunswchweig Central Station
   * 11:00 - 12:00 SSRS Verification - _not confirmed_
 * 12:00 - 12:45 Lunch (Buffet) 
 * 12:45 - 14:30 PCC Meeting for discussion and deciding on further WP3 + WP7 (Klaus) - _confirmed_
-* 14:30 - 17:00 
+* 14:45 - 18:00 QA Plan Maturity Review & Approval Meeting (Izaskun De La Torre) - _confirmed_
 
 
 
