@@ -29,7 +29,7 @@ The event is hosted by DLR and takes place at:
  * 13:30 - 13:45 - Timeslot 2 -   _not Confirmed_
  * 13:45 - 14:00 - Timeslot 3 -   _not Confirmed_
 * 14:00 - 14:15 - Break
- * 14:15 - 14:45 - Timeslot 4 -   _not Confirmed_
+ * 14:15 - 14:45 - D7.2 Tool selection (Marielle) -   _confirmed_
  * 14:45 - 15:15 - Toolchain (Cecile) -   _not Confirmed_
  * 15:15 - 15:30 - Modelling Styleguide (Marielle) -   _confirmed_
 * 15:30 - 15:45 - Break
@@ -37,20 +37,23 @@ The event is hosted by DLR and takes place at:
  * 16:00 - 16:15 - Formalising Subset-026 Chapter 7: Bitwalker (Uwe/)-   
  * 16:15 - 16:30 - Verification of the Subset-26 Chapter 7 Code for the Bitwalker (Jens) -   _not confirmed_
 * 16:30 - 16:45 - Break
- * 16:45 - 17:15 - D7.2 Tool selection (Marielle) -   _confirmed_
+ * 16:45 - 18:15 - WP7 Meeting and WP1 / openETCS organizational issues (Klaus) - _confirmed_
+
 * 17:15 - 17:45 - Organisational Issues (Klaus-Rüdiger) -   _not confirmed_
 * 17:45 - 18:15 .
 * 19:00 - Dinner, drinks and networking ** planned **
 
 ## Day 2 (08-October-2013)
-* 09:00 - 10:00 Data Model ?
-* 10:00 - 11:00 SSRS modelling with SysML (Baseliyos) - _confirmed_
-* 11:00 - 12:00 SSRS Verification
-* 12:30 - 15:00 Strategy WP 3&7 (Deutsche Bahn)  (Polarsys)
-* 15:00 - 17:00 PCC/ PCA meeting _in planning not confirmed_
+* 09:00 - 12:00 WP3 & SSRS Meeting (Baseliyos) - _confirmed_
+  * 10:00 - 11:00 SSRS modelling with SysML - _not confirmed_
+  * 11:00 - 12:00 SSRS Verification - _not confirmed_
+* 12:30 - 12:45 Brake 
+* 12:45 - 14:30 PCC Meeting for discussion and deciding on further WP3 + WP7 (Klaus) - _confirmed_
+* 14:30 - 17:00 
 
 
 following
 ## Day 3 (09-October-2013)
 * 09:00 - 15:00
+* 12:45 - 15:45 WP5 Kick-off Meeting
 Please save the date for the WP5 _confirmed_ and WP3 _not confirmed_ workshop hosted @Siemens, Braunschweig
