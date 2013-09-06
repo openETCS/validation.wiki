@@ -35,7 +35,7 @@ Near to Braunswchweig Central Station
 * 11:00 - 11:30 - WP4 planning and next activities (internal planning session)
  * 11:30 - 12:00 - Session on implementation of secondary toolchain (internal planning session) - _not confirmed_ 
  * 12:00 - 13:00 - Lunch on site (for everyone coming early)
-* **13:30 - 13:45** - Welcome & coffee and starting of workshop
+* **13:30 - 13:45** - Welcome & coffee and starting of workshop (tbd)
  * 13:45 - 14:00 - ETCS Testing (Marc) -   _confirmed_
  * 13:30 - 13:45 - Timeslot 2 -   _free_
  * 13:45 - 14:00 - Timeslot 3 -   _free_
