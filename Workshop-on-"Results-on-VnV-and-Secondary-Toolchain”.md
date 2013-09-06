@@ -25,7 +25,7 @@ The event at the 09-October-2013 is hosted by Siemens and takes place at:
 
 > 38126 Braunschweig
 
-Near to Braunswchwei Central Station
+Near to Braunswchweig Central Station
 
 # Workshop Agenda
 
