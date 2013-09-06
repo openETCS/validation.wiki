@@ -51,7 +51,7 @@ Near to Braunswchweig Central Station
  * 16:45 - 18:15 - WP7 Meeting and WP1 / openETCS organizational issues (Klaus) - _confirmed_
 
 * 17:15 - 17:45 - Organisational Issues (Klaus-Rüdiger) -   _not confirmed_
-* 17:45 - 18:15 .
+* 17:45 - 18:15 - Visiting of DLR Laboratories
 * 19:00 - Dinner, drinks and networking ** planned **
 
 ## Day 2 (08-October-2013) @DLR
