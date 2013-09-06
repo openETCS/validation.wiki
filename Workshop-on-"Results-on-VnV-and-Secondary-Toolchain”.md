@@ -37,8 +37,8 @@ Near to Braunswchweig Central Station
  * 12:00 - 13:00 - Lunch on site (for everyone coming early)
 * **13:30 - 13:45** - Welcome & coffee and starting of workshop
  * 13:45 - 14:00 - ETCS Testing (Marc) -   _confirmed_
- * 13:30 - 13:45 - Timeslot 2 -   _not Confirmed_
- * 13:45 - 14:00 - Timeslot 3 -   _not Confirmed_
+ * 13:30 - 13:45 - Timeslot 2 -   _free_
+ * 13:45 - 14:00 - Timeslot 3 -   _free_
 * 14:00 - 14:15 - Break
  * 14:15 - 14:45 - D7.2 Tool selection (Marielle) -   _confirmed_
  * 14:45 - 15:15 - Toolchain (Cecile) -   _not Confirmed_
