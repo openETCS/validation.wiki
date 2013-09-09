@@ -2,6 +2,7 @@
 
   * The date is fixed for the **07-October-2013 to 09-October-2013**
   * The Doodle http://www.doodle.com/p99mq377tv7zx67g is left open as a participation list
+    * **The doodle has been detailed to the different parts: Please contribute to the new doodle http://www.doodle.com/3p9td753gbw5mp4w**
 
   * The possibility to listen to the meeting online will be investigated
 
