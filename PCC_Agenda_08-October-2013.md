@@ -1,82 +1,17 @@
-PCC Meeting for discussion and deciding on further WP3 + WP7 strategy
-Dear openETCS Partners,
-I would like to invite all of you for that meeting in Braunschweig, held at DLR.
-
-We are now at a point, where we have to make a decision on how to proceed with tools activities as well as start the modeling activities.
-Most of us will be effected and therefore I highly recommend that at least one representative from each  partner should attend this meeting.
-Therefore I would like to do that in the framework of an PCC Meeting, since that committee has the power to make binding decisions.
-
-What is the situation?
-
-ITEA2 Review + Feedback Mr. Haggenmüller (ITEA2 CEO):
- - Analyze OPEES as a way to organize an open source community
- - Value the input to the ETCS standards coming from the project
- - "We warmly recommend the consortium to reduce the efforts on methodology (model based methods, bench marking, etc.) in order to focus on the train safety and concrete project goals (standard shared API and reference implementation)"
-
-ERA:
- - Formalizing of the entire SRS expected, not just focus on OBU (identical to what EUG was saying)
- - Formalization of SRS is needed urgently and need to become basis for further development of the SRS
- - Real-Time-interaction between OBU Model and Way Side Model expected to clear up inconsistencies
- - High quality OBU reference implementation expected, in order to gain wide acceptance in the sector
- - A high quality reference OBU could help to drastically reduce time and cost for acceptance, certification and authorization for OBUs and way side installations, 
-
-Esterel Technologies (SCADE maker):
- - Might consider join the project
- - Will make sure that each artefact created by SCADE will have open format and can be maintained by alternative OSS product
- - will find solution for "very long term software support" 
- ==> SCADE might be used as "interims ad hoc Plan B" tools chain, later substituted by OSS tools coming from WP7
-
-Shift2Rail initiative of some rail manufacturer for absorbing large scale FP7 funding:
- - Working package with goal to "formalize SRS"  (not just an SSRS-vehicle)
-
-Eclipse/Polarsys Workshop at DB:
-- Polarsys succeeds OPEES+TOPCASED
-- Tools from TOPCASED are in a process of getting adopted by Polarsys (IPR, QA, maturity, ...)
-- Long term strategy by AIRBUS to migrate from SCADE to OSS tools from the Polarsys project
-- Many commonalities and similar goals with WP7
-
-All those inputs have and will have in the future an effect on our project and need to be considered, since we are "agile", we can react on it:
-
-WE NEED A "FAST TRACK FORMAL SPECIFICATION & EXECUTABLE MODEL & OBU SOFTWARE CREATION PROCESS"
-
-These might be the consequences and we have to find agreement:
-
-1.) A fully fledged openETCS OSS tools chain " certifiable for SIL4 code generation" will not be ready soon enough to get a formal specification and a executable Model and OBU reference software in time. However there is SCADE and at least Papyrus.
-2.) In order to accomplish a formalized specification, with at least some reasonable part of strictly formal specification and an executable OBU SW before the end of 2015, we have to start with that work right now..
-3.) That means WP3 cannot wait for WP7 to be completed in order to start working. Modeling has to start right now.
-
-That means:
-
-- WP3 has to start (formal+semi formal) modeling and produce code by using  SCADE  asap..
-- WP3 also should continue complete EFS content for modeling and provide a code generator to generate code as quick as possible and been used for V&V for SCADE and future OSS tools chains.
-- We have to concentrate and provide WP3 modeling resources to cover  these two activities. 
-- WP7 has to coordinate with Polarsys and  start developing the tools chain, but without pressure to be used in the short term by WP3.
-
-That might have other implications: 
--  WP2 ==> "D2.3: Process definition" + "D2.6: Requirements for the model" +  "D2.8: Set of requirements for tools "   may need an update
+# AGENDA: 2nd PROJECT COOPERATION COMMITTEE MEETING
 
 
-First draft process modification to get to a "fast track formal model creation process":
+TIME: Tuesday, Oct. 8, 2013 / 12:45 – 14:30
 
- - 20130802_openETCS_Formalizing_after__1st_ITEA2Review.jpg.zip
+VENUE: DLR, Bldng. 118.6, Room A015,  Lilienthalplatz 7,  38108 Braunschweig, GERMANY
 
-That has been evolved from the above one in between:
-(which might still need some fine tuning)
-
-
-I would like to discuss this with you and want to come to an decision, whether we can go that path or what we might to have changed.
-
-For the further course of this project it is crucial to come to some consensus and a clear decision .
-
-
-Mit freundlichen Grüßen / Kind regards,
-
-Klaus-Rüdiger 
-
-Details of the Agenda can be found at: https://github.com/openETCS/validation/wiki/Workshop-on-%22Results-on-VnV-and-Secondary-Toolchain%E2%80%9D 
-
-
-Mit freundlichen Grüßen / Kind regards,
-
-Dr. Klaus-Rüdiger Hase
-Project Leader openETCS 
+Time | Room | Subject / Remark - Speaker / Responsible
+---| --- | ---
+12:00 | TBD  | Welcome, Lunch,  Registration / TBD (Building 118.6)
+12:45 | A015 | **1st PROJECT COOPERATION COMMITTEE MEETING:** <br> Welcome address / Objectives for this PCC Meeting: <br> Discussion / Proposals and Agreement on the Agenda <br> Klaus-Rüdiger Hase, DB Netz / all Partners 
+13:00 | A015 | **Wrap-up of  ITEA2 review and recent activities in WP3 + WP7:** <br> Results so far and action to be taken: <br> •  Recommendations from ITEA2 review team -->  POLARSYS <br> •  Feedback from various  stakeholders: <br>&nbsp;&nbsp;&nbsp;&nbsp;•  ERA: Entire SRS to be formalized, High quality OBU reference SW <br>&nbsp;&nbsp;&nbsp;&nbsp;•  EUG: Entire SRS to be formalized, not just OBU <br>&nbsp;&nbsp;&nbsp;&nbsp;•  CEO ITEA2: Future project strategy and “Plan B” activities <br> •  Other inputs: <br>&nbsp;&nbsp;&nbsp;&nbsp;•  POLARSYS/Eclipse Workshops, <br>&nbsp;&nbsp;&nbsp;&nbsp;•  CEO Esterel Technologies, <br>&nbsp;&nbsp;&nbsp;&nbsp;•  SHIFT²RAIL FP7 Project Proposal, <br>&nbsp;&nbsp;&nbsp;&nbsp;•  OPENCOSS Advisory Board Workshop <br> Discussion and agreement on further action <br> Klaus-Rüdiger Hase, DB Netz / all Partners
+13:45 | A015 | **Proposals for further actions:** <br> •  Results from Doodle poll on resource spending <br> •  Further strategy on formalization, Tools R&D, and V&V activities <br>&nbsp;&nbsp;&nbsp;&nbsp;•  SCADE full scale formal  Model & SW development <br>&nbsp;&nbsp;&nbsp;&nbsp;•  EFS semi-formal Model (& SW) development <br>&nbsp;&nbsp;&nbsp;&nbsp;•  EFS’ role inside the V&V activities <br>&nbsp;&nbsp;&nbsp;&nbsp;•  Further Tools Chain development + Proof of concept <br> •  Resource allocation & commitment confirmation <br> •  VOTING (see voting sheet) <br> •  Q&A / open discussion <br> Klaus-Rüdiger Hase, DB Netz / all Partners
+14:30 | TBD | END of PCC Meeting *)  - Coffee Break
+14:45 | A015 | **Quality Assurance Plan Review Meeting** <br> All PCC meeting attendees are cordially invited to attend the QA-Plan <br> Review Meting, since that will be a crucial item to reach our goals. <br> Klaus-Rüdiger Hase, DB Netz / all Partners 
+18:00  |  END of Meeting |
+*) In case that the PCC meeting might need more room for discussion, QA Plan Review could be shortened and/or shifted to the day after. 
