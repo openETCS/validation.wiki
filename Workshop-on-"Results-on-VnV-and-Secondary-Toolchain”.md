@@ -61,6 +61,7 @@ Near to Braunswchweig Central Station
 * 12:00 - 12:45 Lunch (Buffet) 
   * 12:45 - 14:30 PCC Meeting for discussion and deciding on further WP3 + WP7 (Klaus) - _confirmed_
     * [PCC Agenda](https://github.com/openETCS/validation/wiki/PCC_Agenda_08-October-2013)
+    * [PCC Invitation](https://github.com/openETCS/validation/wiki/PCC_Invitation_08_October_2013)
 * 14:30 - 14:45 Break
   * 14:45 - 18:00 QA Plan Maturity Review & Approval Meeting (Izaskun De La Torre) - _confirmed_
 
