@@ -56,7 +56,7 @@ Near to Braunswchweig Central Station
 * 09:00 - 12:00 WP3 & SSRS Meeting (Baseliyos) - _confirmed_
   * 09:00 - 10:30 SSRS modelling with SysML - _not confirmed_
   * 10:30 - 10:45 Break
-  * 10:45 - 12:00 SSRS Verification - _not confirmed_
+  * 10:45 - 12:00 SSRS Verification (Jan Welte _conformed_/ Cyril)- _confirmed_
 * 12:00 - 12:45 Lunch (Buffet) 
   * 12:45 - 14:30 PCC Meeting for discussion and deciding on further WP3 + WP7 (Klaus) - _confirmed_
     * [PCC Agenda](https://github.com/openETCS/validation/wiki/PCC_Agenda_08-October-2013)
