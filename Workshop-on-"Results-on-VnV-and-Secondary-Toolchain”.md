@@ -36,7 +36,7 @@ Near to Braunswchweig Central Station
 * 11:00 - 11:30 - WP4 planning and next activities (internal planning session)
  * 11:30 - 12:00 - Session on implementation of secondary toolchain (internal planning session) - _not confirmed_ 
  * 12:00 - 13:00 - Lunch on site (for everyone coming early)
-* **13:30 - 13:45** - Welcome & coffee and starting of workshop (Michael Meyer zu Hörste, DLR Chief Engineer)
+* 13:30 - 13:45 - Welcome & coffee and starting of workshop (Michael Meyer zu Hörste, DLR Chief Engineer)
  * 13:45 - 14:00 - ETCS Testing (Marc) -   _confirmed_
  * 13:30 - 14:00 - Testenvironmen Simulation (Jan) -   _confirmed_
 * 14:00 - 14:15 - Break
