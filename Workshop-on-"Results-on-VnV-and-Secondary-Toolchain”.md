@@ -38,10 +38,10 @@ Near to Braunswchweig Central Station
  * 12:00 - 13:00 - Lunch on site (for everyone coming early)
 * 13:30 - 13:45 - Welcome & coffee and starting of workshop (Michael Meyer zu Hörste, DLR Chief Engineer)
  * 13:45 - 14:00 - ETCS Testing (Marc) -   _confirmed_
- * 13:30 - 14:00 - Testenvironmen Simulation (Jan) -   _confirmed_
+ * 13:30 - 14:00 - Testenvironmen Simulation (Jan Peleska) -   _confirmed_
 * 14:00 - 14:15 - Break
  * 14:15 - 14:45 - D7.2 Tool selection (Marielle) -   _confirmed_
- * 14:45 - 15:15 - Toolchain (Jan) -   _confirmed_
+ * 14:45 - 15:15 - Toolchain (Jan Peleska) -   _confirmed_
  * 15:15 - 15:30 - Modelling Styleguide (Marielle) -   _confirmed_
 * 15:30 - 15:45 - Break
  * 15:45 - 16:00 -  Parameter usable for operational scenario VDE 8.2 (Baseliyos) -   _confirmed_
