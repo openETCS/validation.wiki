@@ -46,7 +46,7 @@ Near to Braunswchweig Central Station
 * 15:30 - 15:45 - Break
  * 15:45 - 16:00 -  Parameter usable for operational scenario VDE 8.2 (Baseliyos) -   _confirmed_
  * 16:00 - 16:15 - Formalising Subset-026 Chapter 7: Bitwalker (Uwe/ )-   
- * 16:15 - 16:30 - Verification of the Subset-26 Chapter 7 Code for the Bitwalker (Jens) -   _not confirmed_
+ * 16:15 - 16:30 - Verification of the Subset-26 Chapter 7 Code for the Bitwalker (Jens) -   _confirmed_
 * 16:30 - 16:45 - Break
  * 16:45 - 17:45 - WP7 Meeting and WP1 / openETCS organizational issues (Klaus) - _confirmed_
  * 17:45 - 18:15 - Visiting of DLR Laboratories
