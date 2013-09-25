@@ -33,8 +33,7 @@ Near to Braunswchweig Central Station [How to get there] (https://maps.google.de
 # Workshop Agenda
 
 ## Day 1 (07-October-2013) @DLR
-* 11:00 - 11:30 - WP4 planning and next activities (internal planning session) _confirmed_
- * 11:30 - 12:00 - Session on implementation of secondary toolchain (internal planning session) - _not confirmed_ 
+* 11:00 - 12:00 - WP4 coordination and synchronization on next activities (internal session) _confirmed_
  * 12:00 - 13:00 - Lunch on site (for everyone coming early)
 * 13:30 - 13:45 - Welcome & coffee and starting of workshop (Michael Meyer zu Hörste, DLR Chief Engineer)
  * 13:45 - 14:00 - ETCS Testing (Marc) -   _confirmed_
