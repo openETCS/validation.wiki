@@ -28,7 +28,7 @@ The event at the 09-October-2013 is hosted by Siemens and takes place at:
 
 > 38126 Braunschweig
 
-Near to Braunswchweig Central Station [How to get there] (https://maps.google.de/maps?saddr=braunschweig+central+station&daddr=braunschweig+ackerstrasse+22&hl=en&ll=52.25195,10.541532&spn=0.006135,0.00751&sll=52.251845,10.54179&sspn=0.006135,0.00751&geocode=FUtOHQMdr9KgACGBYFfI7cRHkCk9kVjJ6fWvRzGBYFfI7cRHkA%3BFZRLHQMdQOKgACm1HfUY6vWvRzHK7lVJ6tVi6Q&dirflg=w&mra=ls&t=m&z=16)
+Near to Braunswchweig Central Station [How to get there] (https://maps.google.de/maps?saddr=braunschweig+central+station&daddr=Ackerstra%C3%9Fe&hl=en&ie=UTF8&sll=52.253106,10.544772&sspn=0.006134,0.00751&geocode=FUtOHQMdr9KgACGBYFfI7cRHkCk9kVjJ6fWvRzGBYFfI7cRHkA%3BFaJQHQMdWeWgAA&t=h&dirflg=w&mra=dme&mrsp=1&sz=16&z=16)
 
 # Workshop Agenda
 
