@@ -18,7 +18,7 @@ The event from 07-October-2013 to 08-October-2013 is hosted by DLR and takes pla
 
 >38108 Braunschweig
 
-[How to get there] (http://www.dlr.de/dlr/en/desktopdefault.aspx/tabid-10273/378_read-227/)
+>[How to get there] (http://www.dlr.de/dlr/en/desktopdefault.aspx/tabid-10273/378_read-227/)
 
 The event at the 09-October-2013 is hosted by Siemens and takes place at:
 
@@ -28,7 +28,7 @@ The event at the 09-October-2013 is hosted by Siemens and takes place at:
 
 > 38126 Braunschweig
 
-Near to Braunswchweig Central Station [How to get there] (https://maps.google.de/maps?saddr=braunschweig+central+station&daddr=Ackerstra%C3%9Fe&hl=en&ie=UTF8&sll=52.253106,10.544772&sspn=0.006134,0.00751&geocode=FUtOHQMdr9KgACGBYFfI7cRHkCk9kVjJ6fWvRzGBYFfI7cRHkA%3BFaJQHQMdWeWgAA&t=h&dirflg=w&mra=dme&mrsp=1&sz=16&z=16)
+>Near to Braunswchweig Central Station [How to get there] (https://maps.google.de/maps?saddr=braunschweig+central+station&daddr=Ackerstra%C3%9Fe&hl=en&ie=UTF8&sll=52.253106,10.544772&sspn=0.006134,0.00751&geocode=FUtOHQMdr9KgACGBYFfI7cRHkCk9kVjJ6fWvRzGBYFfI7cRHkA%3BFaJQHQMdWeWgAA&t=h&dirflg=w&mra=dme&mrsp=1&sz=16&z=16)
 
 # Workshop Agenda
 
@@ -51,11 +51,19 @@ Near to Braunswchweig Central Station [How to get there] (https://maps.google.de
  * 17:45 - 18:15 - Visiting of DLR Laboratories
 * 19:00 - Dinner, drinks and networking ** planned **
 
+> Restaurant Al Duomo
+
+> Ruhfäutchenplatz 1
+
+> D-38100 Braunschweig
+
+> [How to get there] (http://www.alduomo.de/kontakt.php)
+
 ## Day 2 (08-October-2013) @DLR
 * 09:00 - 12:00 WP3 & SSRS Meeting (Baseliyos) - _confirmed_
-  * 09:00 - 10:30 SSRS modelling with SysML - _not confirmed_
+  * 09:00 - 10:30 SSRS modelling with SysML - _confirmed_
   * 10:30 - 10:45 Break
-  * 10:45 - 12:00 SSRS Verification (Jan Welte _conformed_/ Cyril)- _confirmed_
+  * 10:45 - 12:00 SSRS Verification (Jan Welte/ Cyril)- _confirmed_
 * 12:00 - 12:45 Lunch (Buffet) 
   * 12:45 - 14:30 PCC Meeting for discussion and deciding on further WP3 + WP7 (Klaus) - _confirmed_
     * [PCC Agenda](https://github.com/openETCS/validation/wiki/PCC_Agenda_08-October-2013)
