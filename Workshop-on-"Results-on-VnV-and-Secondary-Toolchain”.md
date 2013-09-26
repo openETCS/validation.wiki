@@ -44,7 +44,7 @@ The event at the 09-October-2013 is hosted by Siemens and takes place at:
  * 15:15 - 15:30 - Modelling Styleguide (Marielle) -   _confirmed_
 * 15:30 - 15:45 - Break
  * 15:45 - 16:00 -  Parameter usable for operational scenario VDE 8.2 (Baseliyos) -   _confirmed_
- * 16:00 - 16:15 - Formalising Subset-026 Chapter 7: Bitwalker (Uwe/ )-   
+ * 16:00 - 16:15 - Formalising Subset-026 Chapter 7: Bitwalker (Gerd Assmann)-   
  * 16:15 - 16:30 - Verification of the Subset-26 Chapter 7 Code for the Bitwalker (Jens) -   _confirmed_
 * 16:30 - 16:45 - Break
  * 16:45 - 17:45 - WP7 Meeting and WP1 / openETCS organizational issues (Klaus) - _confirmed_
