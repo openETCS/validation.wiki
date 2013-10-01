@@ -42,7 +42,7 @@ The event at the 09-October-2013 is hosted by Siemens and takes place at:
  * 14:15 - 14:20 - WP7 Workshop Welcome (Michael)
  * 14:20 - 14:45 - WP7-Task 7.2 Secondary Tool selection : Progress meeting (Marielle) -   _confirmed_
  * 14:45 - 15:15 - WP7-Task 7.3 Toolchain (Jan Peleska) -   _confirmed_
- * 15:15 - 15:30 - WP2-D2.4 : Modelling Style guideline : Progress meeting (Marielle) -   _confirmed_
+ * 15:15 - 15:30 - WP2-D2.4 : Modelling Style guideline : "Getting started with SysML" (Marielle) -   _confirmed_
 * 15:30 - 15:45 - Break
  * 15:45 - 16:00 -  Parameter usable for operational scenario VDE 8.2 (Baseliyos) -   _confirmed_
  * 16:00 - 16:15 - Formalising Subset-026 Chapter 7: Bitwalker (Gerd Assmann, Siemens)-   
