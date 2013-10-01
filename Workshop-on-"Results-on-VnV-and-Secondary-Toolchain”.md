@@ -39,7 +39,8 @@ The event at the 09-October-2013 is hosted by Siemens and takes place at:
  * 13:45 - 14:00 - ETCS Testing (Marc) -   _confirmed_
  * 13:30 - 14:00 - Testenvironmen Simulation (Jan Peleska) -   _confirmed_
 * 14:00 - 14:15 - Break
- * 14:15 - 14:45 - WP7-Task 7.2 Secondary Tool selection : Progress meeting (Marielle) -   _confirmed_
+ * 14:15 - 14:20 - WP7 Workshop Welcome (Michael)
+ * 14:20 - 14:45 - WP7-Task 7.2 Secondary Tool selection : Progress meeting (Marielle) -   _confirmed_
  * 14:45 - 15:15 - WP7-Task 7.3 Toolchain (Jan Peleska) -   _confirmed_
  * 15:15 - 15:30 - WP2-D2.4 : Modelling Style guideline : Progress meeting (Marielle) -   _confirmed_
 * 15:30 - 15:45 - Break
