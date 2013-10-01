@@ -38,8 +38,8 @@ The event at the 09-October-2013 is hosted by Siemens and takes place at:
 * 13:30 - 13:45 - Welcome & coffee and starting of workshop (Michael Meyer zu Hörste, DLR Chief Engineer)
  * 13:45 - 14:00 - ETCS Testing (Marc) -   _confirmed_
  * 13:30 - 14:00 - Testenvironmen Simulation (Jan Peleska) -   _confirmed_
-    * “ Getting Started with Test Modelling in RT-Tester“ 
-    * Demonstration in parallel to the break
+     * “ Getting Started with Test Modelling in RT-Tester“ 
+     * Demonstration in parallel to the break
 * 14:00 - 14:15 - Break
  * 14:15 - 14:20 - WP7 Workshop Welcome (Michael)
  * 14:20 - 14:45 - WP7-Task 7.2 Secondary Tool selection : Progress meeting (Marielle) -   _confirmed_
