@@ -66,7 +66,7 @@ The event at the 09-October-2013 is hosted by Siemens and takes place at:
 * 09:00 - 12:00 WP3 & SSRS Meeting (Baseliyos) - _confirmed_
   * 09:00 - 10:30 SSRS modelling with SysML - _confirmed_
       * "Getting started with papyrus" (Matthieu) - _not confirmed_
-      * "Getting started with ProR" (Michael) - _not confirmed_
+      * "Getting started with ProR" (Michael) - _confirmed_
   * 10:30 - 10:45 Break
   * 10:45 - 12:00 SSRS Verification (Jan Welte/ Cyril)- _confirmed_
 * 12:00 - 12:45 Lunch (Buffet) 
