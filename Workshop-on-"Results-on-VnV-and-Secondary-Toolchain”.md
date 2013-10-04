@@ -52,7 +52,7 @@ The event at the 09-October-2013 is hosted by Siemens and takes place at:
 * 16:30 - 16:45 - Break
  * 16:45 - 17:45 - WP7 Meeting and WP1 / openETCS organizational issues (Klaus) - _confirmed_
  * 17:45 - 18:15 - Visiting of DLR Laboratories
-* 19:00 - Dinner, drinks and networking ** planned **
+* 19:00 - Dinner, drinks and networking
 
 > Restaurant Al Duomo
 
