@@ -35,7 +35,7 @@ The event at the 09-October-2013 is hosted by Siemens and takes place at:
 ## Day 1 (07-October-2013) @DLR
 * 11:00 - 12:00 - WP4 coordination and synchronization on next activities (open session) _confirmed_
  * 12:00 - 13:00 - Lunch on site (for everyone coming early)
-* 13:30 - 13:40 - Welcome & coffee and starting of workshop (Michael Meyer zu Hörste, DLR Chief Engineer)
+* 13:30 - 13:40 - Welcome and starting of workshop (Michael Meyer zu Hörste, DLR Chief Engineer)
  * 13:40 - 13:45 - ETCS Testing (Marc) -   _confirmed_
  * 13:45 - 14:14 - Testenvironmen Simulation (Jan Peleska) -   _confirmed_
      * “ Getting Started with Test Modelling in RT-Tester“ 
