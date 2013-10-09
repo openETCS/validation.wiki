@@ -20,7 +20,7 @@ The event from 07-October-2013 to 08-October-2013 is hosted by DLR and takes pla
 
 >[How to get there] (http://www.dlr.de/dlr/en/desktopdefault.aspx/tabid-10273/378_read-227/)
 
-The event at the 09-October-2013 is hosted by Siemens and takes place at:
+The event at the 09-October-2013 to 10-October-2013 is hosted by Siemens and takes place at:
 
 > Siemens AG
 
