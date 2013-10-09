@@ -71,11 +71,11 @@ The event at the 09-October-2013 to 10-October-2013 is hosted by Siemens and tak
   * 10:15 - 10:45 "Getting started with ProR" (Michael Jastram, Formal Mind)
   * 10:45 - 11:45 SSRS Verification (Jan Welte, TUBS/ Cyril, All4Tec)
 * 11:45 - 12:30 Lunch (Buffet) 
-  * 12:30 - 14:15 PCC Meeting for discussion and deciding on further WP3 + WP7 (Klaus) - _confirmed_
+  * 12:30 - 15:25 PCC Meeting for discussion and deciding on further WP3 + WP7 (Klaus) - _confirmed_
     * [PCC Agenda](https://github.com/openETCS/validation/wiki/PCC_Agenda_08-October-2013)
     * [PCC Invitation](https://github.com/openETCS/validation/wiki/PCC_Invitation_08_October_2013)
-* 14:15 - 14:30 Break
-  * 14:30 - 17:30 QA Plan Maturity Review & Approval Meeting (Izaskun De La Torre) - _confirmed_
+* 15:25 - 15:40 Break
+  * 15:40 - 17:30 QA Plan Maturity Review & Approval Meeting (Izaskun De La Torre) - _confirmed_
   * 17:30 - 19:00 SSRS SysML Workshop (@Siemens Braunschweig??)(@SSRS Task team)
 
 
