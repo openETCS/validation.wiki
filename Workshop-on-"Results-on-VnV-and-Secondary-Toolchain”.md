@@ -84,6 +84,9 @@ The event at the 09-October-2013 to 10-October-2013 is hosted by Siemens and tak
   * 11:00 - 11:50 WP3 small preparation session (Pierre-Fran&ccedil;ois) 
 * 11:15 - 11:50 WP5 Kick-off Meeting (Patrick Deutsch) _confirmed_
 * 11:50 - 12:45 Lunch (Buffet) sponsored by Siemens _confirmed_
+* 12:45 - 13:15 Presentation of scenario data (Jos Holzer) 
+* 13:15 - 13:30 Presentation of results of WP3 small preparation session (Baseliyos)
+* 13:30 - 13:45 Discussion of open issues (Baseliyos)
 
 ## Day 4 (10-October-2013) @Siemens
 * 09:00 - 14:00 SSRS SysML Workshop 
