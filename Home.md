@@ -23,3 +23,4 @@ This represents **validation and verification** work package (WP4)
   * [Safety Documents](https://github.com/openETCS/validation/wiki/safety-documents): Containing a linked-/ referenced list of documents relevant for openETCS safety evaluation
 * **Communication:** Please use the wp-specific [Mailing List: wp4@openetcs.org](https://groups.google.com/a/openetcs.org/forum/?hl=en&fromgroups#!forum/wp4) (subscribe by sending an email to wp4+subscribe@openetcs.org)
 * **DoW:** Validation and Verification Description of Work 
+* **Acceptance Criteria** [page](https://github.com/openETCS/validation/wiki/Acceptance-Criteria)
