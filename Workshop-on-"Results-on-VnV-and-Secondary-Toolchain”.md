@@ -76,12 +76,12 @@ The event at the 09-October-2013 to 10-October-2013 is hosted by Siemens and tak
     * [PCC Invitation](https://github.com/openETCS/validation/wiki/PCC_Invitation_08_October_2013)
 * 15:25 - 15:40 Break
   * 15:40 - 17:30 QA Plan Maturity Review & Approval Meeting (Izaskun De La Torre) - _confirmed_
-  * 17:30 - 19:00 SSRS SysML Workshop (@Siemens Braunschweig??)(@SSRS Task team)
+  * 17:30 - 19:00 SSRS SysML Workshop (@Siemens Braunschweig??)(@SSRS Task team) ==> [presentation](https://github.com/openETCS/SSRS/tree/master/Workshop%202013-10-09-Braunschweig)
 
 
 ## Day 3 (09-October-2013) @Siemens
 * 09:00 - 11:50 WP3 Kick-off Meeting (Pierre-Fran&ccedil;ois and Baseliyos _confirmed_) ==> [presentation](https://github.com/openETCS/modeling/blob/master/BraunschweigWorkshop-2013-10-09/OpenETCS_WP3_KOM_131009_v2.pdf)
-  * 11:00 - 11:50 WP3 small preparation session (Pierre-Fran&ccedil;ois) 
+  * 11:00 - 11:50 WP3 small preparation session (Pierre-Fran&ccedil;ois) ==> [presentation](https://github.com/openETCS/modeling/blob/master/BraunschweigWorkshop-2013-10-09/WP3-ActionPlan-Summary.pdf)
 * 11:15 - 11:50 WP5 Kick-off Meeting (Patrick Deutsch) _confirmed_
 * 11:50 - 12:45 Lunch (Buffet) sponsored by Siemens _confirmed_
 * 12:45 - 13:15 Presentation of scenario data (Jos Holzer) 
