@@ -14,6 +14,7 @@ The mapping between external and internal variables - tbd.
 ## Naming of internal variables
 The naming of the variables should consist of at least a combination of a verb and an object
 Examples:
+
 1. orderReceivedFromTrackside for a structure
 1. endOfMissionIsExecuted for a boolean
 
