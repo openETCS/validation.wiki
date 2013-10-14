@@ -6,3 +6,5 @@ Variables Namings are separated between internal (inside the EVC- Kernel) and ex
 Variables are announced to the data dictionary. (role and way to be defined)
 
 Only variables accepted by the data dictionary are allowed to be used as variables inside the model.
+
+The mapping between external and internal variables - tbd.
