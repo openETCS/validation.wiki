@@ -24,7 +24,7 @@ The proposal is to have a common document inside github with the following prope
 1. All contributions to the document are launched as a pull request
 1. Each variable will be represented within one line consisting of
 
-  e.g. M_MODE;Integer;;Subset-026-7.5.1.72;"possible ambiguity of external input and output function"
+  e.g. M_MODE;Integer;RBC;Subset-026-7.5.1.72;"possible ambiguity of external input and output function"
   1. Variable name (see naming converntions within D2.4)
   1. Variable type (see [SysML Version 1.3 defintion June 2012](http://www.omg.org/spec/SysML/1.3/) and [ISO/IEC 9899:TC2 specification](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1124.pdf))
   1. Variable source (the name of the function or name of the interface the variable is derived from)
