@@ -23,11 +23,11 @@ The proposal is to have a common document inside github with the following prope
 1. The document consists of comma separated values [CSV see RFC4180](http://tools.ietf.org/html/rfc4180)
 1. All contributions to the document are launched as a pull request
 1. Each variable will be represented within one line consisting of
-  e.g. 
-  1. Variable name (See naming converntions within D2.4)
-  1. Variable type (See SysML Version 1.3 defintion June 2012)[http://www.omg.org/spec/SysML/1.3/]
-  1. Variable source (The name of the function or name of the interface the variable is derived from)
-  1. Requirements link (See naming convention within D2.4)
+  e.g. M_MODE;
+  1. Variable name (see naming converntions within D2.4)
+  1. Variable type (see [SysML Version 1.3 defintion June 2012](http://www.omg.org/spec/SysML/1.3/) and [ISO/IEC 9899:TC2 specification](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1124.pdf))
+  1. Variable source (the name of the function or name of the interface the variable is derived from)
+  1. Requirements link (see naming convention within D2.4)
 
 1. The data dictionary will reside inside the [SSRS Repository](https://github.com/openETCS/SSRS) under the responsibility of the SSRS task leader.
 1. Merging the line into the repository will be done according to the rules se within the SSRS task
