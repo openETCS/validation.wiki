@@ -1,4 +1,4 @@
-Versioning (Proposal of 2013-10-14)
+(Proposal of 2013-10-14)
 
 Please use semantic versioning explained here: http://semver.org/spec/v2.0.0.html
 
@@ -19,7 +19,7 @@ The data dictionary will evolve over time and thus the need to have a synchornis
 The proposal is to have a common document inside github with the following properties:
 
 1. The name of the document is: "openETCSDataDictionary.csv"
-1. The document consists of comma separated values (CSV see RFC4180)[http://tools.ietf.org/html/rfc4180]
+1. The document consists of comma separated values [CSV see RFC4180](http://tools.ietf.org/html/rfc4180)
 1. All contributions to the document are launched as a pull request
 1. Each variable will be represented within one line consisting of
   e.g. 
@@ -28,7 +28,7 @@ The proposal is to have a common document inside github with the following prope
   1. Variable source (The name of the function or name of the interface the variable is derived from)
   1. Requirements link (See naming convention within D2.4)
 
-1. The data dictionary will reside inside the (SSRS Repository)[https://github.com/openETCS/SSRS] under the responsibility of the SSRS task leader.
+1. The data dictionary will reside inside the [SSRS Repository](https://github.com/openETCS/SSRS) under the responsibility of the SSRS task leader.
 1. Merging the line into the repository will be done according to the rules se within the SSRS task
 1. Merging of the line related to the variable into the CSV file *master branch* means that the variable has been
   1. Checked for redundancy within the data dictionary
