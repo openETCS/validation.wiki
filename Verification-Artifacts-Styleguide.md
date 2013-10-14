@@ -50,6 +50,7 @@ Example:
 
 ### Naming of internal variables
 The naming of the variables should consist of at least a combination of a verb and an object
+
 Examples:
 
 1. orderReceivedFromTrackside for a structure
@@ -58,4 +59,5 @@ Examples:
 ### Property of internal Variables
 1. Can be correlated to external variables
 1. Used to create internal functions
-1. Source - is giving the name of the function
+1. The sourcethe internal variable is derived from is given in the name of the function
+1. The variable type is within [SysML Version 1.3 defintion June 2012](http://www.omg.org/spec/SysML/1.3/) and [ISO/IEC 9899:TC2 specification](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1124.pdf))
