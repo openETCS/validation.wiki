@@ -10,12 +10,16 @@ Only variables accepted by the data dictionary are allowed to be used as variabl
 The mapping between external and internal variables - tbd.
 
 # Internal variables
-## Correlated to external variables
-## Used to create internal functions
-## Naming of internal variables
-The naming of the variables should consist of at least a verb and an object (
-## Property of internal Variables
-1. Source - is giving the name of the function
 
+## Naming of internal variables
+The naming of the variables should consist of at least a combination of a verb and an object
+Examples:
+1. orderReceivedFromTrackside for a structure
+1. endOfMissionIsExecuted for a boolean
+
+## Property of internal Variables
+1. Correlated to external variables
+1. Used to create internal functions
+1. Source - is giving the name of the function
 
 
