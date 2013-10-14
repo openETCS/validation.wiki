@@ -15,6 +15,7 @@ The mapping between external and internal variables - tbd.
 ## Naming of internal variables
 The naming of the variables should consist of at least a verb and an object (
 ## Property of internal Variables
-### Source - is giving the name of the function
+1. Source - is giving the name of the function
+
 
 
