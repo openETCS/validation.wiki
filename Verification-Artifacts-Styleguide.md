@@ -1,36 +1,58 @@
-## Versioning (Proposal of 
+Versioning (Proposal of 2013-10-14)
+
 Please use semantic versioning explained here: http://semver.org/spec/v2.0.0.html
 
-Variables Namings are separated between internal (inside the EVC- Kernel) and external variables. (see D2.4)
+Variables Namings are separated between internal (inside the EVC- Kernel) and external variables (used for communication between the EVC - Kernel and the interfaces). (see D2.4) All external variables are described inside the following documents:
+1. openETCS API documentation
+1. Subset-026-7
+1. to be completed
 
-Variables are announced to the data dictionary. (role and way to be defined)
+External and internal variables are announced to the data dictionary. (role and way to be defined)
 
 Only variables accepted by the data dictionary are allowed to be used as variables inside the model.
 
-The mapping between external and internal variables - tbd.
+The mapping between external and internal variables are defined inside the data dictionary.
 
-For Variables a 
+## Data Dictionary
+The data dictionary will evolve over time and thus the need to have a synchornised set of variables has been identified a crucial part in a distributed development.
 
-# CSV + mapping + accepting
+The proposal is to have a common document inside github with the following properties:
 
-# Internal Functions
-## Naming of internal functions
+1. The name of the document is: "openETCSDataDictionary.csv"
+1. The document consists of comma separated values (CSV see RFC4180)[http://tools.ietf.org/html/rfc4180]
+1. All contributions to the document are launched as a pull request
+1. Each variable will be represented within one line consisting of
+  e.g. 
+  1. Variable name (See naming converntions within D2.4)
+  1. Variable type (See SysML Version 1.3 defintion June 2012)[http://www.omg.org/spec/SysML/1.3/]
+  1. Variable source (The name of the function or name of the interface the variable is derived from)
+  1. Requirements link (See naming convention within D2.4)
+
+1. The data dictionary will reside inside the (SSRS Repository)[https://github.com/openETCS/SSRS] under the responsibility of the SSRS task leader.
+1. Merging the line into the repository will be done according to the rules se within the SSRS task
+1. Merging of the line related to the variable into the CSV file *master branch* means that the variable has been
+  1. Checked for redundancy within the data dictionary
+  1. Checked for naming converntions and restrictions are met (defined within D2.4)
+  1. Checked that all information related to the variable is given
+  1. Approved and accepted by the SSRS team
+
+## Internal Functions
+### Naming of internal functions
 Internal functions are named using an active form consisting of at least a combination of a verb and an object
 
-Eample: 
+Example: 
 1. initiateTerminatingASession
 
-# Internal variables
+## Internal variables
 
-## Naming of internal variables
+### Naming of internal variables
 The naming of the variables should consist of at least a combination of a verb and an object
 Examples:
 
 1. orderReceivedFromTrackside for a structure
 1. endOfMissionIsExecuted for a boolean
 
-## Property of internal Variables
-1. Correlated to external variables
+### Property of internal Variables
+1. Can be correlated to external variables
 1. Used to create internal functions
 1. Source - is giving the name of the function
-
