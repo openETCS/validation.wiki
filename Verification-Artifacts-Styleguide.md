@@ -1,5 +1,7 @@
 (Proposal of 2013-10-14)
 
+Interface Variables must be standardised.
+
 Please use semantic versioning explained here: http://semver.org/spec/v2.0.0.html
 
 Variables Namings are separated between internal (inside the EVC- Kernel) and external variables (used for communication between the EVC - Kernel and the interfaces). (see D2.4) All external variables are described inside the following documents:
