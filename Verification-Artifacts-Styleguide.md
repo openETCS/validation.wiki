@@ -21,12 +21,11 @@ The data dictionary will evolve over time and thus the need to have a synchronis
 
 The proposal is to have a common document inside github with the following properties:
 
-1. The name of the document is: "openETCSDataDictionary.csv"
-1. The document consists of comma separated values [CSV see RFC4180](http://tools.ietf.org/html/rfc4180)
+1. The name of the document is: "openETCSDataDictionary.xml"
+1. The document is encoded with Extensible Markup Language (XML) [Extensible Markup Language Definition](http://www.w3.org/TR/REC-xml/)
 1. All contributions to the document are launched as a pull request
 1. Each variable will be represented within one line consisting of
 
-  e.g. M_MODE;Integer;RBC;Subset-026-7.5.1.72;"possible ambiguity of external input and output function"
   1. Variable name (see naming converntions within D2.4)
   1. Variable type (see [SysML Version 1.3 definition June 2012](http://www.omg.org/spec/SysML/1.3/) and [ISO/IEC 9899:TC2 specification](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1124.pdf))
   1. Variable source (the name of the function or name of the interface the variable is derived from)
@@ -35,7 +34,7 @@ The proposal is to have a common document inside github with the following prope
 
 1. The data dictionary will reside inside the [SSRS Repository](https://github.com/openETCS/SSRS) under the responsibility of the SSRS task leader.
 1. Merging the line into the repository will be done according to the rules set within the SSRS task
-1. Merging of the line related to the variable into the CSV file *master branch* means that the variable has been
+1. Merging of the block related to the variable into the XML file *master branch* means that the variable has been
   1. Checked for redundancy within the data dictionary
   1. Checked for naming conventions and restrictions are met (defined within D2.4)
   1. Checked that all information related to the variable is given
