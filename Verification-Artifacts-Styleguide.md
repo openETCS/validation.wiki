@@ -22,7 +22,7 @@ The data dictionary will evolve over time and thus the need to have a synchronis
 The proposal is to have a common document inside github with the following properties:
 
 1. The name of the document is: "openETCSDataDictionary.xml"
-1. The document is encoded with Extensible Markup Language (XML) [Extensible Markup Language Definition](http://www.w3.org/TR/REC-xml/)
+1. The document is encoded with Extensible Markup Language (XML) see [Extensible Markup Language Definition](http://www.w3.org/TR/REC-xml/)
 1. All contributions to the document are launched as a pull request
 1. Each variable will be represented within one line consisting of
 
