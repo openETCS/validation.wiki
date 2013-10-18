@@ -24,7 +24,7 @@ The proposal is to have a common document inside github with the following prope
 1. The name of the document is: "openETCSDataDictionary.xml"
 1. The document is encoded with Extensible Markup Language (XML) see [Extensible Markup Language Definition](http://www.w3.org/TR/REC-xml/)
 1. All contributions to the document are launched as a pull request
-1. Each variable will be represented within one line consisting of
+1. Each variable will be represented within one xml- block consisting of
 
   1. Variable name (see naming converntions within D2.4)
   1. Variable type (see [SysML Version 1.3 definition June 2012](http://www.omg.org/spec/SysML/1.3/) and [ISO/IEC 9899:TC2 specification](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1124.pdf))
@@ -33,7 +33,7 @@ The proposal is to have a common document inside github with the following prope
   1. Risk: possible ambiguity used for refinement of data dictionary, proposals e.g. to replace one variable by differentiating two aspects can be filed here (free text, string for later reuse)
 
 1. The data dictionary will reside inside the [SSRS Repository](https://github.com/openETCS/SSRS) under the responsibility of the SSRS task leader.
-1. Merging the line into the repository will be done according to the rules set within the SSRS task
+1. Merging the block into the repository will be done according to the rules set within the SSRS task
 1. Merging of the block related to the variable into the XML file *master branch* means that the variable has been
   1. Checked for redundancy within the data dictionary
   1. Checked for naming conventions and restrictions are met (defined within D2.4)
