@@ -51,7 +51,7 @@ Example:
 ## Internal variables
 
 ### Naming of internal variables
-The naming of the variables should consist of at least a combination of a _verb_ and an _object_
+The naming of the variables should consist of at least a combination of a _verb_ and an _object_ using the _passive form_
 
 Examples:
 
