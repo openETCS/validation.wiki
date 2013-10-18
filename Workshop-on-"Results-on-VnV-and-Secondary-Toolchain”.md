@@ -50,7 +50,7 @@ The event at the 09-October-2013 to 10-October-2013 is hosted by Siemens and tak
  * 16:00 - 16:15 - Formalising Subset-026 Chapter 7: Bitwalker (Gerd Assmann, Siemens)- ==> [presentation](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/131007-09_Workshop/Subset_Converters.pdf?raw=true) 
  * 16:15 - 16:30 - Verification of the Subset-26 Chapter 7 Code for the Bitwalker (Jens, Fraunhofer) -  ==> [presentation](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/131007-09_Workshop/bitwalker.pdf?raw=true)
 * 16:30 - 16:45 - Break
- * 16:45 - 17:45 - WP7 Meeting and WP1 / openETCS organizational issues (Klaus) - _confirmed_
+ * 16:45 - 17:45 - WP7 Meeting and WP1 / openETCS organizational issues (Klaus) - ==> [presentation](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/131007-09_Workshop/201310071539_openETCS-WP1%2B7_as.pdf)
  * 17:45 - 18:15 - Visiting of DLR Laboratories
 * 19:00 - Dinner, drinks and networking
 
@@ -72,7 +72,7 @@ The event at the 09-October-2013 to 10-October-2013 is hosted by Siemens and tak
   * 10:45 - 11:45 SSRS Verification (Jan Welte, TUBS/ Cyril, All4Tec) [presentation safety strategy](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/131007-09_Workshop/Safety_strategy_POC2.pdf?raw=true)
 * 11:45 - 12:30 Lunch (Buffet) 
   * 12:30 - 15:25 PCC Meeting for discussion and deciding on further WP3 + WP7 (Klaus) - _confirmed_
-    * [PCC Agenda](https://github.com/openETCS/validation/wiki/PCC_Agenda_08-October-2013)
+    * [PCC Agenda](https://github.com/openETCS/validation/wiki/PCC_Agenda_08-October-2013) ==> [presentation](https://github.com/openETCS/governance/blob/master/PCC-Meetings/201310081255_openETCS-PCC_as.pdf)
     * [PCC Invitation](https://github.com/openETCS/validation/wiki/PCC_Invitation_08_October_2013)
 * 15:25 - 15:40 Break
   * 15:40 - 17:30 QA Plan Maturity Review & Approval Meeting (Izaskun De La Torre) - [presentation](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/131007-09_Workshop/QA%20Plan%20Braunschweig%202013%20vf.pdf?raw=true)
