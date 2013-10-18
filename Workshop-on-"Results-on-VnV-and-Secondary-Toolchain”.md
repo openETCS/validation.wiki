@@ -68,7 +68,7 @@ The event at the 09-October-2013 to 10-October-2013 is hosted by Siemens and tak
   * 08:40 - 09:00 SRS analysis and functions (Jan Welvaarts, NS/LLoyds)  
   * 09:00 - 10:00 "Getting started with papyrus and SysML" (Matthieu Perin, CEA) 
   * 10:00 - 10:15 Break
-  * 10:15 - 10:45 "Getting started with ProR" (Michael Jastram, Formal Mind)
+  * 10:15 - 10:45 "Getting started with ProR" (Michael Jastram, Formal Mind) ==> [presentation](https://github.com/openETCS/SSRS/blob/master/Requirements_Modeling/requirements_modelling_pror.pdf)
   * 10:45 - 11:45 SSRS Verification (Jan Welte, TUBS/ Cyril, All4Tec)
 * 11:45 - 12:30 Lunch (Buffet) 
   * 12:30 - 15:25 PCC Meeting for discussion and deciding on further WP3 + WP7 (Klaus) - _confirmed_
