@@ -42,7 +42,7 @@ The proposal is to have a common document inside github with the following prope
 
 ## Internal Functions
 ### Naming of internal functions
-Internal functions are named using an active form consisting of at least a combination of a verb and an object
+Internal functions are named using an _active form_ consisting of at least a combination of a _verb_ and an _object_
 
 Example: 
 1. initiateTerminatingASession
@@ -50,7 +50,7 @@ Example:
 ## Internal variables
 
 ### Naming of internal variables
-The naming of the variables should consist of at least a combination of a verb and an object
+The naming of the variables should consist of at least a combination of a _verb_ and an _object_
 
 Examples:
 
