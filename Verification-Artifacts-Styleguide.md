@@ -45,6 +45,7 @@ The proposal is to have a common document inside github with the following prope
 Internal functions are named using an _active form_ consisting of at least a combination of a _verb_ and an _object_
 
 Example: 
+
 1. initiateTerminatingASession
 
 ## Internal variables
