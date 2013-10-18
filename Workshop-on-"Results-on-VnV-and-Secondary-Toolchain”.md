@@ -76,7 +76,7 @@ The event at the 09-October-2013 to 10-October-2013 is hosted by Siemens and tak
     * [PCC Invitation](https://github.com/openETCS/validation/wiki/PCC_Invitation_08_October_2013)
 * 15:25 - 15:40 Break
   * 15:40 - 17:30 QA Plan Maturity Review & Approval Meeting (Izaskun De La Torre) - [presentation](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/131007-09_Workshop/QA%20Plan%20Braunschweig%202013%20vf.pdf?raw=true)
-  * 17:30 - 19:00 SSRS SysML Workshop (@Siemens Braunschweig??)(@SSRS Task team) ==> [presentation](https://github.com/openETCS/SSRS/tree/master/Workshop%202013-10-09-Braunschweig)
+  * 17:30 - 19:00 SSRS SysML Workshop (@Siemens Braunschweig)(@SSRS Task team) ==> [presentation](https://github.com/openETCS/SSRS/tree/master/Workshop%202013-10-09-Braunschweig)
 
 
 ## Day 3 (09-October-2013) @Siemens
