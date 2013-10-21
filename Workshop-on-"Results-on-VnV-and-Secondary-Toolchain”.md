@@ -84,7 +84,7 @@ The event at the 09-October-2013 to 10-October-2013 is hosted by Siemens and tak
   * 11:00 - 11:50 WP3 small preparation session (Pierre-Fran&ccedil;ois Jauquet, ALSTOM) ==> [presentation](https://github.com/openETCS/modeling/blob/master/BraunschweigWorkshop-2013-10-09/WP3-ActionPlan-Summary.pdf)
 * 11:15 - 11:50 WP5 Kick-off Meeting (Patrick Deutsch, ERSA) ==> [presentation](https://github.com/openETCS/demonstrator/blob/master/Documentation/Kick%20off/Kick_off_v01.pdf?raw=true)
 * 11:50 - 12:45 Lunch (Buffet) sponsored by Siemens _confirmed_
-* 12:45 - 13:15 Presentation of scenario data (Jos Holzer) 
+* 12:45 - 13:15 Presentation of scenario data (Jos Holzer, Nederlandse Spoorwegen) 
 * 13:15 - 13:30 Presentation of results of WP3 small preparation session (Baseliyos Jacob, Deutsche Bahn)
 * 13:30 - 13:45 Discussion of open issues (Baseliyos Jacob, Deutsche Bahn)
 
