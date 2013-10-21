@@ -63,7 +63,7 @@ The event at the 09-October-2013 to 10-October-2013 is hosted by Siemens and tak
 > [How to get there] (http://www.alduomo.de/kontakt.php)
 
 ## Day 2 (08-October-2013) @DLR
-* 08:30 - 12:00 WP3 & SSRS Meeting (Baseliyos) - _confirmed_
+* 08:30 - 12:00 WP3 & SSRS Meeting (Baseliyos) - ==> [presentation](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/131007-09_Workshop/2013_Braunschweig_V&V_BJ.pdf?raw=true)
   * 08:30 - 08:40 Report from the last SSRS meeting (Frankfurt)-_(Baseliyos Jacob, Deutsche Bahn)
   * 08:40 - 09:00 SRS analysis and functions (Jan Welvaarts, NS/LLoyds) ==> [presentation](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/131007-09_Workshop/2013-10-07%20functional%20analysis%20of%20the%20ERA%20SRS.pdf?raw=true)
   * 09:00 - 10:00 "Getting started with papyrus and SysML" (Matthieu Perin, CEA) ==> [presentation papyrus](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/131007-09_Workshop/Tuto_Papyrus_basic_short_2013_10_8_Braunschweig.pdf?raw=true) [presentation SysML](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/131007-09_Workshop/Tuto_SysML_basic_short_2013_10_8_Braunschweig.pdf?raw=true)
