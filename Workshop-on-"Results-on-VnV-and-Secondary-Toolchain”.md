@@ -46,7 +46,7 @@ The event at the 09-October-2013 to 10-October-2013 is hosted by Siemens and tak
  * 14:55 - 15:15 - WP7-Task 7.3 Toolchain (Jan Peleska) -   _confirmed_
  * 15:15 - 15:30 - WP2-D2.4 : Modelling Style guideline : "Getting started with SysML" (Marielle) - ==> [presentation](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/131007-09_Workshop/Braunschweig_WP7_D2_4.pdf?raw=true)
 * 15:30 - 15:45 - Break
- * 15:45 - 16:00 -  Parameter usable for operational scenario VDE 8.2 (Baseliyos) -   _confirmed_
+ * 15:45 - 16:00 -  Parameter usable for operational scenario VDE 8.2 (Baseliyos) -  ==> [presentation](MinutesOfMeeting/131007-09_Workshop/2013_Braunschweig_V&V_BJ.pdf)
  * 16:00 - 16:15 - Formalising Subset-026 Chapter 7: Bitwalker (Gerd Assmann, Siemens)- ==> [presentation](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/131007-09_Workshop/Subset_Converters.pdf?raw=true) 
  * 16:15 - 16:30 - Verification of the Subset-26 Chapter 7 Code for the Bitwalker (Jens, Fraunhofer) -  ==> [presentation](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/131007-09_Workshop/bitwalker.pdf?raw=true)
 * 16:30 - 16:45 - Break
