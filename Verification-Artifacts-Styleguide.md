@@ -28,6 +28,7 @@ The proposal is to have a common document inside github with the following prope
 
   1. Variable name (see naming converntions within D2.4)
   1. Variable type (see [SysML Version 1.3 definition June 2012](http://www.omg.org/spec/SysML/1.3/) and [ISO/IEC 9899:TC2 specification](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1124.pdf))
+  1. Variable Range
   1. Variable source (the name of the function or name of the interface the variable is derived from)
   1. Requirements link either the use of the variable is defined or, if available, the variable itself is defined(see naming convention within D2.4)
   1. Risk: possible ambiguity used for refinement of data dictionary, proposals e.g. to replace one variable by differentiating two aspects can be filed here (free text, string for later reuse)
