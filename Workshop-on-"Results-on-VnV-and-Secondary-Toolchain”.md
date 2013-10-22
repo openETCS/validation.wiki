@@ -37,7 +37,7 @@ The event at the 09-October-2013 to 10-October-2013 is hosted by Siemens and tak
  * 12:00 - 13:00 - Lunch on site (for everyone coming early)
 * 13:30 - 13:40 - Welcome and starting of workshop (Michael Meyer zu Hörste, DLR Chief Engineer) ==> [presentation](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/131007-09_Workshop/PR_TS_Railway_presentation_en_4-3_v1.3.pdf?raw=true)
  * 13:40 - 13:45 - ETCS Testing (Marc Behrens, DLR) ==> [presentation](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/131007-09_Workshop/AU_TS_openETCS_Presentation_Testing_13107.pdf?raw=true)
- * 13:45 - 14:14 - Testenvironmen Simulation (Jan Peleska, Uni-Bremen) -   [presentation](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/131007-09_Workshop/test-modelling-for-rt-tester.pdf?raw=true)
+ * 13:45 - 14:14 - Testenvironmen Simulation (Jan Peleska, Uni-Bremen) ==>  [presentation](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/131007-09_Workshop/test-modelling-for-rt-tester.pdf?raw=true)
      * “ Getting Started with Test Modelling in RT-Tester“ 
      * Demonstration in parallel to the break
 * 14:15 - 14:25 - Break
