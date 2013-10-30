@@ -1,6 +1,8 @@
 This page is the entry point for validation, verification and safety related information.
 
-This represents **validation and verification** work package (WP4)
+This represents **validation and verification** work package (WP4).
+ 
+[Find out how to contribute to this project.](https://github.com/openETCS/validation/wiki/How-to-contribute-to-validation)
 #Work Package Summary
 *  **Current Activities:** 
   * Verification and Validation 1st level ([Product Backlog](https://github.com/openETCS/validation/issues?milestone=1&page=1&state=open)) ([Sprint-10 Backlog](https://github.com/openETCS/validation/issues?milestone=18&page=1&state=open) (Results of Sprint [2](https://github.com/openETCS/validation/issues?milestone=10&page=1&state=closed),[3](https://github.com/openETCS/validation/issues?milestone=11&page=1&state=closed),[4](https://github.com/openETCS/validation/issues?milestone=12&page=1&state=closed),[5](https://github.com/openETCS/validation/issues?milestone=13&page=1&state=closed),[6](https://github.com/openETCS/validation/issues?milestone=14&page=1&state=closed),[7](https://github.com/openETCS/validation/issues?milestone=15&page=1&state=closed),[8](https://github.com/openETCS/validation/issues?milestone=16&page=1&state=closed),[9](https://github.com/openETCS/validation/issues?milestone=17&page=1&state=closed)))
