@@ -1,5 +1,4 @@
 
-
 Welcome to the validation project inside openETCS.
 
 Validation inside openETCS covers 
@@ -20,5 +19,7 @@ Inside this workstream the contributions are collected inside user stories.
 You can find the [path to individual user stories here.](https://github.com/openETCS/validation/tree/master/VnVUserStories)
 
 The best way to get started is to copy the template folder and use a new name describing your user story.
+
 [Template of a VnV user story](https://github.com/openETCS/validation/tree/master/VnVUserStories/VnVUserStoryTemplate)
+
 Within the tempate you find a structure describing where to put different artifacts/ tools and further documentation.
