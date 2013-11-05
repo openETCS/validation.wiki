@@ -50,7 +50,6 @@ _not confirmed_
 
 ## Day 2 (19-February-2014) @AEbt
 * 09:00 - 09:45 openETCS complete process (Focus tbd)- (Marielle/ Bernd) _not confirmed_
-
 * 09:45 - 10:30 Keynote: Results of the first Internal assessment (Focus-Topic tbd) - Frédérique Valée (All4Tec)
 _not confirmed_
 * 10:30 - 10:45 - Break
