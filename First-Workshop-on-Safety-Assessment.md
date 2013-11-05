@@ -9,11 +9,11 @@
  * ERTMS- Users Group
  * General Electric
  * Mitsubishi Electric
+ * National Autorities from Netherlands
  * openETCS Foundation (JOS, Klaus)
  * SIEMENS
- * TÜV-Süd RAIL
  * SNCF
- * National Autorities from Netherlands
+ * TÜV-Süd RAIL
  * Further Supplier or openETCS Safety Stakeholder
 
 
