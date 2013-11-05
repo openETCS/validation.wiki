@@ -44,7 +44,7 @@ Introduction into safety activities inside openETCS
 _not confirmed_
 * 15:30 - 16:15 First Results on SRS - Functional decomposition (Alstom) _not confirmed_
 * 16:15 - 17:00 QA- Plan and quality assurance process (SQS) + Discussion _not confirmed_
-Time for checkin
+* Time for check-in
 * 19:00 - Dinner, drinks and networking _not confirmed_
 
 
