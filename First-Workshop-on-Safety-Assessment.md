@@ -18,11 +18,12 @@
 
 The workshop is hosted by AEbt and takes place at:
 
->
+> Angewandte Eisenbahntechnik GmbH
 
->
+> Adam-Klein-Str. 26 
 
->
+> 90429 Nürnberg 
+
 
 >[How to get there]()
 
@@ -34,25 +35,25 @@ The workshop is hosted by AEbt and takes place at:
 Introduction into safety activities inside openETCS
 * 13:15 - 13:35 Safety Case - Jan Welte, TU-BS
 * 13:40 - 14:00 Internal Assessment - Cyril Cornu (All4Tec) _not confirmed_
-* 14:00 - 14:30 openETCS complete process - (Marielle/ Bernd ) - _not confirmed_
+* 14:00 - 14:30 openETCS complete process (Focus tbd)- (Marielle/ Bernd ) - _not confirmed_
 * 14:30 - 14:45 - Break
 * 14:45 - 15:30 Keynote: Results of the first Internal assessment (Focus-Topic tbd) - Norbert Schäfer (AEbt)
 _not confirmed_
-* 15:30 - 16:15 Keynote: Results of the first Internal assessment (Focus-Topic tbd) - Frédérique Valée (All4Tec)
-_not confirmed_
+* 15:30 - 16:15 
 * 16:15 - 17:00 QA- Plan and quality assurance process (SQS) + Discussion _not confirmed_
 Time for checkin
 * 19:00 - Dinner, drinks and networking _not confirmed_
 
 
 ## Day 2 (19-February-2014) @AEbt
-* 09:00 - 09:45 _not confirmed_
-* 09:45 - 10:30 _not confirmed_
-* 10:30 - 10:45 - Break
-* 10:45 - 11:30 _not confirmed_
-* 11:30 - 12:15 _not confirmed_
-* 12:15 - 13:30 - Lunch Break
-* 13:30 - 14:15 _not confirmed_
-* 14:15 - 15:00 _not confirmed_
+* 09:00 - 09:45 openETCS complete process (Focus tbd)- (Marielle/ Bernd) _not confirmed_
 
+* 09:45 - 10:30 Keynote: Results of the first Internal assessment (Focus-Topic tbd) - Frédérique Valée (All4Tec)
+_not confirmed_
+* 10:30 - 10:45 - Break
+* 10:45 - 11:30 Feedback from Manufacuturer + Discussion _not confirmed_
+* 11:30 - 12:15 Feedback from Operators + Discussion _not confirmed_
+* 12:15 - 13:30 - Lunch Break
+* 13:30 - 14:15 Feedback from ISA + Discussion  _not confirmed_
+* 14:15 - 15:00 Feedback from DeBo + Discussion _not confirmed_
 
