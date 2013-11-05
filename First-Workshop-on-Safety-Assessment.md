@@ -12,7 +12,9 @@
  * SIEMENS
  * TÜV-Süd RAIL
  * SNCF
+ * National Autorities from Netherlands
  * Further Supplier or openETCS Safety Stakeholder
+
 
 # Workshop Location
 
