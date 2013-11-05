@@ -1,5 +1,19 @@
   * The date is fixed for the **18-February-2014 to 19-February-2014**
 
+> Requested parties:
+ * ALSTOM
+ * CERTIFIER
+ * Deutsche Bahn
+ * EBA
+ * ERA
+ * General Electric
+ * Mitsubishi Electric
+ * openETCS Foundation (JOS, Klaus)
+ * SIEMENS
+ * TÜV-Süd RAIL
+ * SNCF
+ * Further Supplier or openETCS Safety Stakeholder
+
 # Workshop Location
 
 The workshop is hosted by AEbt and takes place at:
@@ -12,18 +26,24 @@ The workshop is hosted by AEbt and takes place at:
 
 >[How to get there]()
 
+
+
 # Workshop Agenda
 ## Day 1 (18-February-2014) @AEbt
-* 13:00 - 13:15 Welcome _not confirmed_
-* 13:15 - 14:30 _not confirmed_
+* 13:00 - 13:15 Welcome - Norbert Schäfer _not confirmed_
+Introduction into safety activities inside openETCS
+* 13:15 - 13:35 Safety Case - Jan Welte, TU-BS
+* 13:40 - 14:00 Internal Assessment - Cyril Cornu (All4Tec) _not confirmed_
+* 14:00 - 14:30 openETCS complete process - (Marielle/ Bernd ) - _not confirmed_
 * 14:30 - 14:45 - Break
-* 14:45 - 15:30 _not confirmed_
-* 15:30 - 16:15 _not confirmed_
-* 16:15 - 17:00 _not confirmed_
+* 14:45 - 15:30 Keynote: Results of the first Internal assessment (Focus-Topic tbd) - Norbert Schäfer (AEbt)
+_not confirmed_
+* 15:30 - 16:15 Keynote: Results of the first Internal assessment (Focus-Topic tbd) - Frédérique Valée (All4Tec)
+_not confirmed_
+* 16:15 - 17:00 QA- Plan and quality assurance process (SQS) + Discussion _not confirmed_
 Time for checkin
 * 19:00 - Dinner, drinks and networking _not confirmed_
 
-> 
 
 ## Day 2 (19-February-2014) @AEbt
 * 09:00 - 09:45 _not confirmed_
@@ -34,6 +54,5 @@ Time for checkin
 * 12:15 - 13:30 - Lunch Break
 * 13:30 - 14:15 _not confirmed_
 * 14:15 - 15:00 _not confirmed_
-
 
 
