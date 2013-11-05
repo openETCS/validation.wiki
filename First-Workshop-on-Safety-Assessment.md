@@ -6,6 +6,7 @@
  * Deutsche Bahn
  * EBA
  * ERA
+ * ERTMS- Users Group
  * General Electric
  * Mitsubishi Electric
  * openETCS Foundation (JOS, Klaus)
