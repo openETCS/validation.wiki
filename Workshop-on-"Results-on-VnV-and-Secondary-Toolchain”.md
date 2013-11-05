@@ -6,7 +6,9 @@
 
   * The possibility to listen to the meeting online will be investigated
 
-# Minutes 
+# Minutes
+  * The slides are linked to the agenda points.
+  * For specific results the issues within the associated repository can be found.
 
 # Workshop Location
 
