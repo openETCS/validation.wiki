@@ -52,8 +52,8 @@ Introduction into safety activities inside openETCS
  * 09:45 - 10:30 Keynote: Results of the first Internal assessment (Focus-Topic tbd) - Frédérique Valée (All4Tec)
 _not confirmed_
 * 10:30 - 10:45 - Break
- * 10:45 - 11:30 Feedback from Manufacuturer + Discussion _not confirmed_
- * 11:30 - 12:15 Feedback from Operators + Discussion _not confirmed_
+ * 10:45 - 11:30 Feedback from Manufacuturer (tbd)+ Discussion _not confirmed_
+ * 11:30 - 12:15 Feedback from Operators (tbd)+ Discussion _not confirmed_
 * 12:15 - 13:30 - Lunch Break
- * 13:30 - 14:15 Feedback from ISA + Discussion  _not confirmed_
- * 14:15 - 15:00 Feedback from DeBo + Discussion _not confirmed_
+ * 13:30 - 14:15 Feedback from ISA (tbd) + Discussion  _not confirmed_
+ * 14:15 - 15:00 Feedback from DeBo (tbd) + Discussion _not confirmed_
