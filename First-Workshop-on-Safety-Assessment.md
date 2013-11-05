@@ -28,7 +28,7 @@ The workshop is hosted by AEbt and takes place at:
 > 90429 Nürnberg 
 
 
->[How to get there]()
+>[How to get there](http://www.aebt.eu/de/anfahrt)
 
 
 
