@@ -33,7 +33,7 @@ The workshop is hosted by AEbt and takes place at:
 ## Day 1 (18-February-2014) @AEbt
 * 13:00 - 13:15 Welcome - Norbert Schäfer _not confirmed_
 Introduction into safety activities inside openETCS
-* 13:15 - 13:35 Safety Case - Jan Welte, TU-BS
+* 13:15 - 13:35 Safety Case (D4.3.1 - Safety inside openETCS)  - Jan Welte, TU-BS
 * 13:40 - 14:00 Internal Assessment - Cyril Cornu (All4Tec) _not confirmed_
 * 14:00 - 14:30 openETCS complete process (Focus tbd)- (Marielle/ Bernd ) - _not confirmed_
 * 14:30 - 14:45 - Break
