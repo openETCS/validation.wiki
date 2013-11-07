@@ -32,6 +32,12 @@ The workshop is hosted by AEbt and takes place at:
 
 >[How to get there](http://www.aebt.eu/de/anfahrt)
 
+#Prerequisites for The Workshop
+
+* D 4.2.1 
+* D 4.2.2
+* D 4.2.3
+* First Internal Assessment Report
 
 
 # Workshop Agenda
