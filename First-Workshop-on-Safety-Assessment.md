@@ -50,8 +50,9 @@ Introduction into safety activities inside openETCS
  * 14:00 - 14:30 openETCS complete process (Focus tbd)- (Marielle/ Bernd ) - _not confirmed_
 * 14:30 - 14:45 - Break
  * 14:45 - 15:30 Keynote: Results of the first Internal assessment (Focus-Topic tbd) - Norbert Schäfer (AEbt) _not confirmed_
- * 15:30 - 16:15 First Results on SRS - Functional decomposition (Alstom) _not confirmed_
- * 16:15 - 17:00 QA- Plan and quality assurance process (SQS) + Discussion _not confirmed_
+ * 15:30 - 16:00 QA- Plan and quality assurance process (SQS) + Discussion _not confirmed_
+ * 16:00 - 16:30 First Results on SRS - Functional decomposition (Alstom) _not confirmed_
+ * 16:30 - 17:00 VnV Concept - Approach (DLR) + Discussion 
 * Time for check-in
 * 19:00 - Dinner, drinks and networking _not confirmed_
 
