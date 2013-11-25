@@ -25,7 +25,7 @@ The workshop is hosted by AEbt and takes place at:
 
 > Angewandte Eisenbahntechnik GmbH
 
-> Adam-Klein-Str. 26 
+> Adam-Klein Straße 28 
 
 > 90429 Nürnberg 
 
