@@ -21,8 +21,8 @@ The overall [Meeting Agenda](https://github.com/openETCS/governance/wiki/|-M:-20
 
 ## The first proposal for the WP 4 Review Agenda
 
- - First Session: Results, Conclusions and Discussion of first V&V Level
- - Tuesday, 14.01.2014 17:00 - 19:30: 
+- First Session: Results, Conclusions and Discussion of first V&V Level
+- Tuesday, 14.01.2014 17:00 - 19:30: 
 
 	- 17:00 - 17:10 Introduction Methodology first V&V Level (Marc Behrens, DLR ?)
 	- 17:10 - 17:30 Results for Overall V&V (Hardi Hunger, DLR ?)
@@ -36,9 +36,8 @@ The overall [Meeting Agenda](https://github.com/openETCS/governance/wiki/|-M:-20
 
         - 19:10 - 19:30 Overall Conclusions & Discussion (Marc Behrens, DLR ?)
 
-
-  - Second Session: Coordination uncomming V&V activities (on demand)
-  - Wednesday, 15.01.2014 17:15 - 18:30: 
+- Second Session: Coordination uncomming V&V activities (on demand)
+- Wednesday, 15.01.2014 17:15 - 18:30: 
     
         - 17:15 - 17:35 Introduction next steps for V&V (Marc Behrens, DLR)
 	- 17:40 - 18:00 Second Level V&V process Design
