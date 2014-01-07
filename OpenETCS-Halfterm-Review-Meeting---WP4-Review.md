@@ -38,10 +38,10 @@ The overall [Meeting Agenda](https://github.com/openETCS/governance/wiki/|-M:-20
 - Second Session: Coordination uncomming V&V activities (on demand)
 - Wednesday, 15.01.2014 17:15 - 18:30:
 
-        - 17:15 - 17:35 Introduction next steps for V&V (Marc Behrens, DLR)
-        - 17:40 - 18:00 Second Level V&V process Design
+       - 17:15 - 17:35 Introduction next steps for V&V (Marc Behrens, DLR)
+       - 17:40 - 18:00 Second Level V&V process Design
 
-        - 18:05 - 18:30 Internal Assessment and Workshop in Nuernberg (?, All4tec)
+       - 18:05 - 18:30 Internal Assessment and Workshop in Nuernberg (?, All4tec)
 
 
 
