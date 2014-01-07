@@ -32,8 +32,8 @@ The overall [Meeting Agenda](https://github.com/openETCS/governance/wiki/|-M:-20
 
 	- 18:10 - 18:20 Results Implementation / Code V&V (Jens Gerlach, Frauenhofer ?)
 	- 18:20 - 18:40 Process and Safety (Jan Welte, TU BS)
-        - 18:40 - 19:10 Internal Assessment  (?, All4Tec)
-        - 19:10 - 19:30 Overall Conclusions & Discussion (Marc Behrens, DLR ?)
+       - 18:40 - 19:10 Internal Assessment  (?, All4Tec)
+       - 19:10 - 19:30 Overall Conclusions & Discussion (Marc Behrens, DLR ?)
 
 - Second Session: Coordination uncomming V&V activities (on demand)
 - Wednesday, 15.01.2014 17:15 - 18:30:
