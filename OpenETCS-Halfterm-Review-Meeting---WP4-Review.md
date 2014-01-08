@@ -31,7 +31,7 @@ The overall [Meeting Agenda](https://github.com/openETCS/governance/wiki/|-M:-20
 
    * 18:00 - 18:10 Coffee Break
 
- * 18:10 - 18:20 Results Implementation / Code V&V (Jens Gerlach, Frauenhofer ?) - not confirmed
+ * 18:10 - 18:20 Results Implementation / Code V&V (Jens Gerlach, Fraunhofer FOKUS) - confirmed
  * 18:20 - 18:40 Process and Safety (Jan Welte, TU BS) - confirmed
  * 18:40 - 19:10 Internal Assessment (?, All4Tec) - not confirmed
  * 19:10 - 19:30 Overall Conclusions & Discussion (Marc Behrens, DLR ?) - not confirmed
