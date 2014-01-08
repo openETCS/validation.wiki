@@ -1,4 +1,4 @@
-# Combined Workshop for “Review of WP halfterm results and coordination of further work” in Munich
+# Combined Workshop for “Review of WP half term results and coordination of further work” in Munich
 
   * The date is fixed for the **14-Janury-2014 to 17-Janury-2014**
   * Ther overall meeting is organised by DB (@BerndHekele), every WP is responsable for their own review agenda
