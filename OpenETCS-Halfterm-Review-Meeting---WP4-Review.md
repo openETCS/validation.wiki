@@ -21,27 +21,29 @@ The overall [Meeting Agenda](https://github.com/openETCS/governance/wiki/|-M:-20
 
 ## The first proposal for the WP 4 Review Agenda
 
-- First Session: Results, Conclusions and Discussion of first V&V Level
-- Tuesday, 14.01.2014 17:00 - 19:30: 
+* First Session: Results, Conclusions and Discussion of first V&V Level
 
-	- 17:00 - 17:10 Introduction Methodology first V&V Level (Marc Behrens, DLR ?)
-	- 17:10 - 17:30 Results for Overall V&V (Hardi Hunger, DLR ?)
-	- 17:30 - 18:00 Results Model V&V (Ana Cavalli or João Santos, Institute Telecom ?)
+  Tuesday, 14.01.2014 17:00 - 19:30:
+ 
+ * 17:00 - 17:10 Introduction Methodology first V&V Level (Marc Behrens, DLR ?)
+ * 17:10 - 17:30 Results for Overall V&V (Hardi Hunger, DLR ?)
+ * 17:30 - 18:00 Results Model V&V (Ana Cavalli or João Santos, Institute Telecom ?)
 
-	     - 18:00 - 18:10 Coffee Break
+   * 18:00 - 18:10 Coffee Break
 
-	- 18:10 - 18:20 Results Implementation / Code V&V (Jens Gerlach, Frauenhofer ?)
-        - 18:20 - 18:40 Process and Safety (Jan Welte, TU BS)
-        - 18:40 - 19:10 Internal Assessment (?, All4Tec)
-        - 19:10 - 19:30 Overall Conclusions & Discussion (Marc Behrens, DLR ?)
+ * 18:10 - 18:20 Results Implementation / Code V&V (Jens Gerlach, Frauenhofer ?)
+ * 18:20 - 18:40 Process and Safety (Jan Welte, TU BS)
+ * 18:40 - 19:10 Internal Assessment (?, All4Tec)
+ * 19:10 - 19:30 Overall Conclusions & Discussion (Marc Behrens, DLR ?)
 
-- Second Session: Coordination uncomming V&V activities (on demand)
-- Wednesday, 15.01.2014 17:15 - 18:30:
+* Second Session: Coordination uncomming V&V activities (on demand)
 
-       - 17:15 - 17:35 Introduction next steps for V&V (Marc Behrens, DLR)
-       - 17:40 - 18:00 Second Level V&V process Design
+  Wednesday, 15.01.2014 17:15 - 18:30:
 
-       - 18:05 - 18:30 Internal Assessment and Workshop in Nuernberg (?, All4tec)
+ * 17:15 - 17:35 Introduction next steps for V&V (Marc Behrens, DLR)
+ * 17:40 - 18:00 Second Level V&V process Design
 
+ * 18:05 - 18:30 Internal Assessment and Workshop in Nuernberg (?, All4tec)
 
+Furthermore the WP 4 partners are welcome to participate in the review of all other WPs as the coordination especially with WP 3, 5 and 7 is crucial for the ongoing work.
 
