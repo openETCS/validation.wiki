@@ -33,17 +33,10 @@ The overall [Meeting Agenda](https://github.com/openETCS/governance/wiki/|-M:-20
 
  * 18:10 - 18:20 Results Implementation / Code V&V (Jens Gerlach, Fraunhofer FOKUS) - confirmed
  * 18:20 - 18:40 Process and Safety (Jan Welte, TU BS) - confirmed
- * 18:40 - 19:10 Internal Assessment (?, All4Tec) - not confirmed
- * 19:10 - 19:30 Overall Conclusions & Discussion (Marc Behrens, DLR ?) - not confirmed
+ * 18:40 - 19:10 Internal Assessment and Workshop in Nuernberg (All4tec and AEbt) - not confirmed
+ * 19:10 - 19:30 Overall Conclusions & Discussion of upcomming V&V activities (Marc Behrens, DLR) - confirmed
 
-* Second Session: Coordination uncomming V&V activities (on demand)
-
-  Wednesday, 15.01.2014 17:15 - 18:30:
-
- * 17:15 - 17:35 Introduction next steps for V&V (Marc Behrens, DLR) - not confirmed
- * 17:40 - 18:00 Second Level V&V process Design (open) - not confirmed
-
- * 18:05 - 18:30 Internal Assessment and Workshop in Nuernberg (All4tec or AEbt) - not confirmed
+* Second Session: cancelled 
 
 Furthermore the WP 4 partners are welcome to participate in the review of all other WPs as the coordination especially with WP 3, 5 and 7 is crucial for the ongoing work.
 
