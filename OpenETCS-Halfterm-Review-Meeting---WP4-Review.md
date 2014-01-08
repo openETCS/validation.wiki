@@ -25,16 +25,16 @@ The overall [Meeting Agenda](https://github.com/openETCS/governance/wiki/|-M:-20
 
   Tuesday, 14.01.2014 17:00 - 19:30:
  
- * 17:00 - 17:10 Introduction Methodology first V&V Level (Marc Behrens, DLR ?) - not confirmed
- * 17:10 - 17:30 Results for Overall V&V (Hardi Hunger, DLR ?) - not confirmed
- * 17:30 - 18:00 Results Model V&V (Ana Cavalli or João Santos, Institute Telecom ?) - not confirmed
+ * 17:00 - 17:10 Introduction Methodology first V&V Level (Marc Behrens, DLR) - confirmed
+ * 17:10 - 17:20 Results for Overall V&V (Hardi Hunger, DLR ?) - not confirmed
+ * 17:20 - 17:50 Results Model V&V (Ana Cavalli or João Santos, Institute Telecom ?) - not confirmed
 
-   * 18:00 - 18:10 Coffee Break
+   * 17:50 - 18:00 Coffee Break
 
- * 18:10 - 18:20 Results Implementation / Code V&V (Jens Gerlach, Fraunhofer FOKUS) - confirmed
- * 18:20 - 18:40 Process and Safety (Jan Welte, TU BS) - confirmed
- * 18:40 - 19:10 Internal Assessment and Workshop in Nuernberg (All4tec and AEbt) - not confirmed
- * 19:10 - 19:30 Overall Conclusions & Discussion of upcomming V&V activities (Marc Behrens, DLR) - confirmed
+ * 18:00 - 18:10 Results Implementation / Code V&V (Jens Gerlach, Fraunhofer FOKUS) - confirmed
+ * 18:10 - 18:30 Process and Safety (Jan Welte, TU BS) - confirmed
+ * 18:30 - 19:00 Internal Assessment and Preparation of Workshop in Nuernberg (All4tec and AEbt) - not confirmed
+ * 19:00 - 19:30 Overall Conclusions & Discussion of upcomming V&V activities (Marc Behrens, DLR) - confirmed
 
 * Second Session: cancelled 
 
