@@ -20,6 +20,7 @@ This represents **validation and verification** work package (WP4).
 * **Verification :**  
   * Testing Activities (especially the Telco) [Agenda and Results](https://github.com/openETCS/validation/wiki/Testing-Telco:-Agenda-and-Results)
   * [Verification Documents](https://github.com/openETCS/validation/wiki/verification-documents): Containing a linked list of documents relevant for openETCS verification
+  * [First Verification Results](https://github.com/openETCS/validation/tree/master/VnVUserStories) can be found inside the User Stories
 * **Validation :**  
   * [Validation Documents](https://github.com/openETCS/validation/wiki/validation-documents): Containing a linked list of documents relevant for openETCS validation
 * **Safety/ Process :**
