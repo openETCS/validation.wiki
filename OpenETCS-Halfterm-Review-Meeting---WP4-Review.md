@@ -36,6 +36,8 @@ The overall [Meeting Agenda](https://github.com/openETCS/governance/wiki/|-M:-20
  * 18:30 - 19:00 Internal Assessment and Preparation of Workshop in Nuernberg (All4tec and AEbt) - not confirmed
  * 19:00 - 19:30 Overall Conclusions & Discussion of upcomming V&V activities (Marc Behrens, DLR) - confirmed
 
+Please indicate your participation: http://www.doodle.com/figwdhn5bq99d8yn
+
 * Second Session: cancelled 
 
 Furthermore the WP 4 partners are welcome to participate in the review of all other WPs as the coordination especially with WP 3, 5 and 7 is crucial for the ongoing work.
