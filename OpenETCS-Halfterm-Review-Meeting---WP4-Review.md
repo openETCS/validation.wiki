@@ -13,7 +13,11 @@ The event from 14-Janury-2014 to 17-Janury-2014 is hosted by DB and takes place 
 
 >80939 München, GERMANY
 
->Room: B 001 (gr. Medienraum)
+>Jan. 14:.......Room: A 127 (1st Floor A Building Meeting Room)
+
+>Jan. 15-17:..Room: B 001 (gr. Medienraum) 
+
+>Jan. 14-17:..Room: B 002 (kl. Medienraum) will be available for working groups
 
 # WP 4 Review Agenda
 
