@@ -31,7 +31,7 @@ The overall [Meeting Agenda](https://github.com/openETCS/governance/wiki/|-M:-20
  
  * 17:00 - 17:10 Introduction Methodology first V&V Level (Marc Behrens, DLR) - confirmed
  * 17:10 - 17:20 Results for Overall V&V (Hardi Hunger, DLR) - confirmed
- * 17:20 - 17:50 Results Model V&V (Ana Cavalli or João Santos, Institute Telecom) - confirmed as video contribution
+ * 17:20 - 17:50 Results Model V&V (Ana Cavalli, Institute Telecom) - confirmed as video contribution
 
    * 17:50 - 18:00 Coffee Break
 
