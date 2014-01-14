@@ -15,6 +15,7 @@
  * openETCS Foundation (JOS, Klaus)
  * SIEMENS
  * SNCF
+ * SQS
  * TÜV-Süd RAIL
  * Further Supplier or openETCS Safety Stakeholder
 
