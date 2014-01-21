@@ -46,10 +46,11 @@ The workshop is hosted by AEbt and takes place at:
 * 13:00 - 13:15 Welcome - Norbert Schäfer _not confirmed_
 
 Introduction into safety activities inside openETCS
- * 13:15 - 13:35 Safety Case (D4.3.1 - Safety inside openETCS)  - Jan Welte, TU-BS
- * 13:40 - 14:00 Internal Assessment - Cyril Cornu (All4Tec) _not confirmed_
- * 14:00 - 14:30 openETCS complete process (Focus tbd)- (Marielle/ Bernd ) - _not confirmed_
-* 14:30 - 14:45 - Break
+ * 13:15 - 13:45 (30) Safety Case (D4.3.1 - Safety inside openETCS)  - Jan Welte, TU-BS
+
+ * 13:45 - 14:05 Internal Assessment - Cyril Cornu (All4Tec) _not confirmed_
+ * 14:05 - 14:35 openETCS complete process (Focus tbd)- (Marielle/ Bernd ) - _not confirmed_
+* 14:35 - 14:45 - Break
  * 14:45 - 15:30 Keynote: Results of the first Internal assessment (Focus-Topic tbd) - Norbert Schäfer (AEbt) _not confirmed_
  * 15:30 - 16:00 QA- Plan and quality assurance process (SQS) + Discussion _not confirmed_
  * 16:00 - 16:30 First Results on SRS - Functional decomposition (Alstom) _not confirmed_
