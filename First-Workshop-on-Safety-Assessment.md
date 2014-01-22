@@ -33,6 +33,9 @@ The workshop is hosted by AEbt and takes place at:
 
 >[How to get there](http://www.aebt.eu/de/anfahrt)
 
+# List of Participants
+>Please register in the [participation doodle](http://doodle.com/v86fk7ac8x398wpt).
+
 #Prerequisites for The Workshop
 
 * D 4.2.1 
