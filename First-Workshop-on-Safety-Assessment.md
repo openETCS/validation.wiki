@@ -56,9 +56,9 @@ The workshop is hosted by AEbt and takes place at:
 * Block on System and Safety Analysis
  * 14:45 - 15:00 System Analysis (also known as SSRS) current state overview - Jan Welte, TU-BS _confirmed_
  * 15:00 - 15:30 Safety Analysis current state overview - Jan Welte, TU-BS _confirmed_
-* 15:30 - 16:00 Keynote: Results of the first Internal assessment (Focus-Topic tbd) - Norbert Schäfer (AEbt) _not confirmed_
+* 15:30 - 16:00 Keynote: Results of the First Internal Assessment (Focus-Topic tbd) - Norbert Schäfer (AEbt) _not confirmed_
   * 16:00 - 16:15 Questions and Discussion
-* 16:15 - 16:45 Keynote: Results of the first Internal assessment (Focus-Topic tbd) - Frédérique Valée (All4Tec) - _confirmed_
+* 16:15 - 16:45 Keynote: Results of the First Internal Assessment (Focus-Topic tbd) - Frédérique Valée (All4Tec) - _confirmed_
   * 16:45 - 17:00 Questions and Discussion
 * Time for check-in
 * 19:00 - Dinner, drinks and networking (Restaurant reserved, to pay for oneself)   _confirmed_
