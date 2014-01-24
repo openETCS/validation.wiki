@@ -1,24 +1,5 @@
   * The date is fixed for the **18-February-2014 to 19-February-2014**
 
-> Requested parties:
- * AEbt
- * All4Tec
- * ALSTOM
- * CERTIFIER
- * Deutsche Bahn
- * EBA
- * ERA
- * ERTMS- Users Group
- * General Electric
- * Mitsubishi Electric
- * National Autorities from Netherlands
- * openETCS Foundation (JOS, Klaus)
- * SIEMENS
- * SNCF
- * SQS
- * TÜV-Süd RAIL
- * Further Supplier or openETCS Safety Stakeholder
-
 
 # Workshop Location
 
