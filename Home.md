@@ -15,11 +15,11 @@ This represents **validation and verification** work package (WP4).
 *  **Goal:** Validation and Verification of the Model and Modeling Processes and Tools
 * **Team:** The Team members and their expertise
 * **WP Leader:** ([Deutsches Zemtrum für Luft und Raumfahrt](http://www.dlr.de)) ([Marc Behrens](mailto:Marc.Behrens@dlr.de)) 
- * Task Leader 1: Hardi Hungar (Identification of Tools and Profile Usage)
- * Task Leader 2: Ana Cavalli (V&V of the Formal Model)
- * Task Leader 3: Jens Gerlach (V&V of the Implementation / Code)
- * Task Leader 4: Hansjörg Manz, Jan Welte (Verification of the Tools and Processes)
- * Task Leader 5: Cyril Cornu, (Internal Assessment)
+ * Task Leader 1: [Hardi Hungar](https://github.com/HardiHungar) (Identification of Tools and Profile Usage)
+ * Task Leader 2: [Ana Cavalli](https://github.com/anacavalli) (V&V of the Formal Model)
+ * Task Leader 3: [Jens Gerlach](https://github.com/jensgerlach) (V&V of the Implementation / Code)
+ * Task Leader 4: [Jan Welte](https://github.com/janWelte) (Verification of the Tools and Processes)
+ * Task Leader 5: [Frédérique Valée](https://github.com/FrederiqueVallee) (Internal Assessment)
 * **Verification :**  
   * Testing Activities (especially the Telco) [Agenda and Results](https://github.com/openETCS/validation/wiki/Testing-Telco:-Agenda-and-Results)
   * [Verification Documents](https://github.com/openETCS/validation/wiki/verification-documents): Containing a linked list of documents relevant for openETCS verification
