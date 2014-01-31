@@ -29,7 +29,7 @@ The overall [Meeting Agenda](https://github.com/openETCS/governance/wiki/|-M:-20
 
   Tuesday, 14.01.2014 17:00 - 19:30:
  
- * 17:00 - 17:20 Introduction Methodology and Results of first V&V Level (Marc Behrens, DLR) - [presentation](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/140114_WP4-Review-Munich/PJ_TS_openETCS-Hlftrm-WP4-HH_140114.pdf?raw=true)
+ * 17:00 - 17:20 Introduction and Overview of the first VnV Level (Marc Behrens und Hardi Hungar, DLR) - [presentation](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/140114_WP4-Review-Munich/PJ_TS_openETCS-Hlftrm-WP4-HH_140114.pdf?raw=true)
  * 17:20 - 17:50 Results Model V&V (Ana Cavalli, Institute Telecom) - [presentation1](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/140114_WP4-Review-Munich/model%20checking%20IF-1.pdf?raw=true) [presentation2](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/140114_WP4-Review-Munich/presentation_1301_ana.pdf?raw=true)
 
    * 17:50 - 18:00 Coffee Break
