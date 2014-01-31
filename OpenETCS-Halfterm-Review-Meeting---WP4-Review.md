@@ -29,16 +29,15 @@ The overall [Meeting Agenda](https://github.com/openETCS/governance/wiki/|-M:-20
 
   Tuesday, 14.01.2014 17:00 - 19:30:
  
- * 17:00 - 17:10 Introduction Methodology first V&V Level (Marc Behrens, DLR) - confirmed
- * 17:10 - 17:20 Results for Overall V&V (Hardi Hunger, DLR) - confirmed
- * 17:20 - 17:50 Results Model V&V (Ana Cavalli, Institute Telecom) - confirmed as video contribution
+ * 17:00 - 17:20 Introduction Methodology and Results of first V&V Level (Marc Behrens, DLR) - [presentation](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/140114_WP4-Review-Munich/PJ_TS_openETCS-Hlftrm-WP4-HH_140114.pdf?raw=true)
+ * 17:20 - 17:50 Results Model V&V (Ana Cavalli, Institute Telecom) - [presentation1](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/140114_WP4-Review-Munich/model%20checking%20IF-1.pdf?raw=true) [presentation2](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/140114_WP4-Review-Munich/presentation_1301_ana.pdf?raw=true)
 
    * 17:50 - 18:00 Coffee Break
 
- * 18:00 - 18:10 Results Implementation / Code V&V (Jens Gerlach, Fraunhofer FOKUS) - confirmed
- * 18:10 - 18:30 Process and Safety (Jan Welte, TU BS) - confirmed
- * 18:30 - 19:00 Internal Assessment and Preparation of Workshop in Nuernberg (All4tec and AEbt) - not confirmed
- * 19:00 - 19:30 Overall Conclusions & Discussion of upcomming V&V activities (Marc Behrens, DLR) - confirmed
+ * 18:00 - 18:10 Results Implementation / Code V&V (Jens Gerlach, Fraunhofer FOKUS) - [presentation](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/140114_WP4-Review-Munich/D422.pdf?raw=true)
+ * 18:10 - 18:30 Process and Safety (Jan Welte, TU BS) - [presentation](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/140114_WP4-Review-Munich/dkn_2014-01-14_openETCS_WP4-Review-Task4-4-Process-Validation_1-1_jw.pdf?raw=true)
+ * 18:30 - 19:00 Internal Assessment and Preparation of Workshop in Nuernberg (Hardi, Hungar, DLR) - [presentation](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/140114_WP4-Review-Munich/PJ_TS_openETCS-IntAsssmnt_140114.pdf?raw=true)
+ * 19:00 - 19:30 Overall Conclusions & Discussion of upcomming V&V activities (Marc Behrens, DLR) - [presentation](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/140114_WP4-Review-Munich/PJ_TS_openETCS-Hlftrm-WP4-Conclusion_140114.pdf?raw=true)
 
 Please indicate your participation: http://www.doodle.com/figwdhn5bq99d8yn
 
