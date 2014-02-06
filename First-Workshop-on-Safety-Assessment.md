@@ -30,20 +30,22 @@ The workshop is hosted by AEbt and takes place at:
 * 13:00 - 13:15 Welcome - Norbert Schäfer _confirmed_
 * 13:15 - 13:30 Introduction to the goal of the internal assessment - Marc Behrens, DLR
 * Introduction into safety activities inside openETCS
- * 13:30 - 14:00 Safety Case (D4.3.1 - Safety inside openETCS)  - Jan Welte, TU-BS
+ * 13:30 - 13:45 Safety Case (D4.3.1 - Safety inside openETCS)  - Jan Welte, TU-BS
+* Block on System, Safety Analysis and Process
+ * 13:45 - 14:15 System Analysis (also known as SSRS) current state overview - Jan Welte, TU-BS _confirmed_
+ *               Safety Analysis current state overview - Jan Welte, TU-BS _confirmed_
+ * 14:15 - 14:45 (30') openETCS complete process (Bernd ) _confirmed_
 * Block presenting the documents assessed
- * 14:00 - 14:30 QA- Plan and quality assurance process (SQS) + Discussion _not confirmed_
- * 14:30 - 14:45 Configuratoin Management (ALSTOM) + Discussion _not confirmed_
- * 14:45 - 15:05 Internal Assessment (Task performed) - Frédérique Valée + Anthony Faucogney (All4Tec) _confirmed_
- * 15:05 - 15:35 openETCS complete process (Focus tbd)- (Marielle/ Bernd ) _not confirmed_
-* 15:35 - 15:45 - Break
-* Block on System and Safety Analysis
- * 14:45 - 15:00 System Analysis (also known as SSRS) current state overview - Jan Welte, TU-BS _confirmed_
- * 15:00 - 15:30 Safety Analysis current state overview - Jan Welte, TU-BS _confirmed_
-* 15:30 - 16:00 Keynote: Results of the First Internal Assessment (Focus-Topic tbd) - Norbert Schäfer (AEbt) _not confirmed_
-  * 16:00 - 16:15 Questions and Discussion
-* 16:15 - 16:45 Keynote: Results of the First Internal Assessment (Focus-Topic tbd) - Frédérique Valée (All4Tec) - _confirmed_
-  * 16:45 - 17:00 Questions and Discussion
+ * 14:45 - 15:00 (15') Configuratoin Management (ALSTOM) + Discussion _not confirmed_
+ * 15:00 - 15:30 (30') QA- Plan and quality assurance process (SQS) + Discussion _not confirmed_
+ * 15:30 - 15:50 (20') Internal Assessment (Task performed) - Frédérique Valée + Anthony Faucogney (All4Tec) _confirmed_
+* 15:50 - 16:00 - Break
+
+
+* 16:00 - 16:30 Keynote: Results of the First Internal Assessment (Focus-Topic tbd) - Norbert Schäfer (AEbt) _not confirmed_
+  * 16:30 - 16:45 Questions and Discussion
+* 16:45 - 17:15 Keynote: Results of the First Internal Assessment (Focus-Topic tbd) - Frédérique Valée (All4Tec) - _confirmed_
+  * 17:15 - 17:30 Questions and Discussion
 * Time for check-in
 * 19:00 - Dinner, drinks and networking (Restaurant reserved, to pay for oneself)   _confirmed_
 
