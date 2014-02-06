@@ -39,9 +39,7 @@ The workshop is hosted by AEbt and takes place at:
  * 14:45 - 15:00 (15') Configuratoin Management (ALSTOM) + Discussion _not confirmed_
  * 15:00 - 15:30 (30') QA- Plan and quality assurance process (SQS) + Discussion _not confirmed_
  * 15:30 - 15:50 (20') Internal Assessment (Task performed) - Frédérique Valée + Anthony Faucogney (All4Tec) _confirmed_
-* 15:50 - 16:00 - Break
-
-
+* 15:50 - 16:00 Break
 * 16:00 - 16:30 Keynote: Results of the First Internal Assessment (Focus-Topic tbd) - Norbert Schäfer (AEbt) _not confirmed_
   * 16:30 - 16:45 Questions and Discussion
 * 16:45 - 17:15 Keynote: Results of the First Internal Assessment (Focus-Topic tbd) - Frédérique Valée (All4Tec) - _confirmed_
