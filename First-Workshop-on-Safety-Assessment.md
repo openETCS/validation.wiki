@@ -29,13 +29,13 @@ The workshop is hosted by AEbt and takes place at:
 ## Day 1 (18-February-2014) @AEbt
 * 13:00 - 13:15 Welcome - Norbert Schäfer _confirmed_
 * 13:15 - 13:30 Introduction to the goal of the internal assessment - Marc Behrens, DLR
-* Introduction into safety activities inside openETCS
+* 13:30 - 13:45 Introduction into safety activities inside openETCS
  * 13:30 - 13:45 Safety Case (D4.3.1 - Safety inside openETCS)  - Jan Welte, TU-BS
-* Block on System, Safety Analysis and Process
+* 13:45 - 14:45 Block on System, Safety Analysis and Process
  * 13:45 - 14:15 System Analysis (also known as SSRS) current state overview - Jan Welte, TU-BS _confirmed_
  *               Safety Analysis current state overview - Jan Welte, TU-BS _confirmed_
  * 14:15 - 14:45 (30') openETCS complete process (Bernd ) _confirmed_
-* Block presenting the documents assessed
+* 14:45 - 15:50 Block presenting the documents assessed
  * 14:45 - 15:00 (15') Configuratoin Management (ALSTOM) + Discussion _not confirmed_
  * 15:00 - 15:30 (30') QA- Plan and quality assurance process (SQS) + Discussion _not confirmed_
  * 15:30 - 15:50 (20') Internal Assessment (Task performed) - Frédérique Valée + Anthony Faucogney (All4Tec) _confirmed_
