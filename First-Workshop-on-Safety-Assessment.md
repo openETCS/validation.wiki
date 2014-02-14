@@ -65,3 +65,22 @@ The workshop is hosted by AEbt and takes place at:
 * 14:15 - 14:30 Feedback from external parties - (tbd) + Discussion _not confirmed_
 * 14:30 - 14:45 Planning the next Internal Assessment Workshop (Timeline for Invitation and Planning) - Anthony Faucogney, All4Tec - _not confirmed_
 * 14:45 - 15:00 Outlook of the Internal Assessment and Roundup of the Workshop  - Marc Behrens, DLR - _confimed_
+
+## Workshop Rationale
+The purpose of the openETCS project is to develop an integrated modelling, development, validation and 
+testing framework for leveraging the cost-efficient and reliable implementation of ETCS. The framework will 
+provide a holistic tool chain across the whole development process of ETCS software. The tool chain will 
+support the formal specification and verification of the ETCS system requirements, the automatic and ETCS 
+compliant code generation and validation, and the model-based test case generation and execution. 
+
+openETCS will utilize "Open Standards" on all levels, including hardware and software specification, interface 
+definition, design tools, verification and validation procedures and last but not least embedded control software. 
+The open source concept provides for a neutral and formal method based "correct"  functioning reference device.
+
+Following the paradigm of agile development, openETCS has completed a first cycle including verification by the
+end of 2013. 
+
+To ensure the compliance of the development with the relevant regulations (e.g. CENELEC EN 50128), the project has
+set up an internal assessment activitity, which is to evaluate the approach in technical and organisational respect. 
+The focus of the meeting (Feb 18 and 19) is a review of the current state of the project, and to define the strategy 
+to guide it to successfully achieve its goals.
