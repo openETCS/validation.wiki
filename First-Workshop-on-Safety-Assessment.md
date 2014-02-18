@@ -49,15 +49,14 @@ The workshop is hosted by AEbt and takes place at:
   @Lederer Kulturbrauerei, Sielstr. 12, 90429 Nürnberg
 
 ## Day 2 (19-February-2014) @AEbt
-* 09:00 - 09:30 Round Table Introduction - Frédérique Vallée, All4Tec - _confirmed_
- * 09:30 - 09:50 Round Table Topic A _tbd_ (see separate discussion inside the WP4 mailing - list on the topics)
- * 09:50 - 10:10 Round Table Topic B _tbd_
- * 10:10 - 10:30 Round Table Topic C _tbd_
-* 10:30 - 10:45 - Break
- * 10:45 - 11:05 Round Table Topic D _tbd_
- * 11:05 - 11:25 Round Table Topic E _tbd_
- * 11:25 - 11:45 Round Table Topic F _tbd_
- * 11:45 - 12:05 Round Table Topic G _tbd_
+* 09:00 - 09:20 Round Table Introduction - Frédérique Vallée, All4Tec - confirmed
+  * 09:20 - 09:45 Round Table Topic Methods and Techniques Tables of CENELEC & Quality Plan/ Safety Plan  contents - Ralph Pinger, Izaskun de la Torre and Jan Welte
+  * 09:45 - 10:10 Round Table Topic Interface between the WPs - Hardi Hungar
+  * 10:10 - 10:35 Round Table Topic How to implement SCRUM like agile development scheme with meeting EN50128:2011 goals in an Eclipse setting - Klaus Rüdiger HAse
+* 10:35 - 10:50 - Break
+  * 10:50 - 11:15 Round Table Topic Traceability down to Goal Structured Notation - Jan Welte
+  * 11:15 - 11:40 Round Table Topic Safety within the code - Jens Gerlach
+  * 11:40 - 12:05 Round Table Topic Train Localization by Satellite - Hans-Jörg Manz
 * 12:05 - 13:30 - Lunch Break
 * Preparing the schedule of the WP4 tasks related to safety
  * 13:30 - 14:00 Identifying activities and leaders for the activities
