@@ -34,11 +34,11 @@ The workshop is hosted by AEbt and takes place at:
 * 13:45 - 14:45 Block on System, Safety Analysis and Process
  * 13:45 - 14:15 System Analysis (also known as SSRS) current state overview - Jan Welte, TU-BS _confirmed_
  *               Safety Analysis current state overview - Jan Welte, TU-BS _confirmed_
- * 14:15 - 15:15 (60') openETCS complete process + Discussion (Bernd ) _confirmed_
+ * 14:15 - 15:15 openETCS complete process + Discussion (Bernd ) _confirmed_
 * 15:15 - 15:30 Break
-* 15:30 - 16:10 (15') Block presenting the documents assessed 
- * 15:30 - 16:10 (40') QA- Plan and quality assurance process + Discussion - Izaskun de la Torre _confirmed_
-* 16:10 - 16:45 (35') Internal Assessment (Task performed) + Keynote - Frédérique Vallée + Anthony Faucogney + Norbert Schäfer (All4Tec) _confirmed_
+* 15:30 - 16:10 Block presenting the documents assessed 
+ * 15:30 - 16:10 QA- Plan and quality assurance process + Discussion - Izaskun de la Torre _confirmed_
+* 16:10 - 16:45 Internal Assessment (Task performed) + Keynote - Frédérique Vallée + Anthony Faucogney + Norbert Schäfer (All4Tec) _confirmed_
 * 16:45 - 16:50 Break
 * 16:50 - 18:20 Internal Assessment Decision Session + Discussion - Marc Behrens
 * Time for check-in
