@@ -46,7 +46,7 @@ The workshop is hosted by AEbt and takes place at:
   * 17:15 - 17:30 Questions and Discussion
 * Time for check-in
 * 19:00 - Dinner, drinks and networking (Restaurant reserved, to pay for oneself)   _confirmed_
-
+  @Lederer Kulturbrauerei, Sielstr. 12, 90429 Nürnberg
 
 ## Day 2 (19-February-2014) @AEbt
 * 09:00 - 09:30 Round Table Introduction - Frédérique Valée, All4Tec - _confirmed_
