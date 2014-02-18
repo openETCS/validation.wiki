@@ -34,16 +34,13 @@ The workshop is hosted by AEbt and takes place at:
 * 13:45 - 14:45 Block on System, Safety Analysis and Process
  * 13:45 - 14:15 System Analysis (also known as SSRS) current state overview - Jan Welte, TU-BS _confirmed_
  *               Safety Analysis current state overview - Jan Welte, TU-BS _confirmed_
- * 14:15 - 14:45 (30') openETCS complete process (Bernd ) _confirmed_
-* 14:45 - 15:50 Block presenting the documents assessed
- * 14:45 - 15:00 (15') Configuration Management (ALSTOM) + Discussion _not participating_
- * 15:00 - 15:30 (30') QA- Plan and quality assurance process (SQS) + Discussion _confirmed_
- * 15:30 - 15:50 (20') Internal Assessment (Task performed) - Frédérique Vallée + Anthony Faucogney (All4Tec) _confirmed_
-* 15:50 - 16:00 Break
-* 16:00 - 16:30 Keynote: Results of the First Internal Assessment (Focus-Topic tbd) - Norbert Schäfer (AEbt) _not confirmed_
-  * 16:30 - 16:45 Questions and Discussion
-* 16:45 - 17:15 Keynote: Results of the First Internal Assessment (Focus-Topic tbd) - Frédérique Vallée (All4Tec) - _confirmed_
-  * 17:15 - 17:30 Questions and Discussion
+ * 14:15 - 15:15 (60') openETCS complete process + Discussion (Bernd ) _confirmed_
+* 15:15 - 15:30 Break
+* 15:30 - 16:10 (15') Block presenting the documents assessed 
+ * 15:30 - 16:10 (40') QA- Plan and quality assurance process + Discussion - Izaskun de la Torre _confirmed_
+* 16:10 - 16:45 (35') Internal Assessment (Task performed) + Keynote - Frédérique Vallée + Anthony Faucogney + Norbert Schäfer (All4Tec) _confirmed_
+* 16:45 - 16:50 Break
+* 16:50 - 18:20 Internal Assessment Decision Session + Discussion - Marc Behrens
 * Time for check-in
 * 19:00 - Dinner, drinks and networking (Restaurant reserved, to pay for oneself)   _confirmed_
   @Lederer Kulturbrauerei, Sielstr. 12, 90429 Nürnberg
@@ -61,7 +58,7 @@ The workshop is hosted by AEbt and takes place at:
 * Preparing the schedule of the WP4 tasks related to safety
  * 13:30 - 14:00 Identifying activities and leaders for the activities
  * 14:00 - 14:15 Discussion
-* 14:15 - 14:30 Feedback from external parties - (tbd) + Discussion _not confirmed_
+* 14:15 - 14:30 Feedback from external parties - (tbd) + Discussion _confirmed_
 * 14:30 - 14:45 Planning the next Internal Assessment Workshop (Timeline for Invitation and Planning) - Anthony Faucogney, All4Tec - _not confirmed_
 * 14:45 - 15:00 Outlook of the Internal Assessment and Roundup of the Workshop  - Marc Behrens, DLR - _confimed_
 
