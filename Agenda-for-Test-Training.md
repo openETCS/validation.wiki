@@ -34,8 +34,8 @@ The workshop is hosted by DLR and takes place at:
 
 ## Day 1 (4-June-2014) @DLR 
 * 09:00 - 09:20 Welcome - Marc _confirmed_
-- Introduciton into the Test modelling of Subset-026 - Marc Behrens _confirmed_
-- Introduciton to braking curves - Alex Nitsch _confirmed_
+- Introduciton into the structure of Subset-026 - Marc Behrens _confirmed_
+- Introduciton to breaking curves  - Alex Nitsch _confirmed_
 - Introduction into RT-Tester - Uwe Schulze _not confirmed_
 - Presentation of the example RT- Tester model - Cécile Braunstein _confirmed_ 
 - Hands on session into test modelling (Using the Braking Curve Model) - Uwe Schulze and Cécile Braunstein
