@@ -4,7 +4,8 @@ This represents **validation and verification** work package (WP4).
  
 [Find out how to contribute to this project.](https://github.com/openETCS/validation/wiki/How-to-contribute-to-validation)
 #Work Package Summary
-*  **Current Activities:** 
+*  **Current Activities:**
+  * Preparation of the Test Training taking place at Brunwick from the 4th to 5th of June 2014 - [agenda](https://github.com/openETCS/validation/wiki/Agenda-for-Test-Training) 
   * Review of D 4.2.1, D4.2.2 and rework of D4.2.3 according to the assessment received at the Workshop on Safety Assessment
 
 *  **Latest Activities:** 
