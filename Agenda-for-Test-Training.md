@@ -1,7 +1,7 @@
- * The date is fixed for the **04-June-2014 to 5-June-2014**
--	Please reserve the date for the Test Training 
-o	Begin: 4th June 2014 at 09h00 
-o	End:   5th June 2014 at 15h00
+# The date is fixed for the **04-June-2014 to 5-June-2014**
+##	Please reserve the date for the Test Training 
+*	Begin: 4th June 2014 at 09h00 
+*	End:   5th June 2014 at 15h00
 
 # Workshop Location
 
@@ -29,27 +29,25 @@ The workshop is hosted by DLR and takes place at:
   - openETCS modelling syleguide (D2.4)
   - Verification and Validation Plan (Chapter About Verification)
 
-
-Test training on functional test generation and the execution
-
-
 # Workshop Agenda sketch:
+# Test Training on Functional Test Generation and Execution
+
 ## Day 1 (4-June-2014) @DLR 
 * 09:00 - 09:20 Welcome - Marc _confirmed_
-- Introduciton into the Test modelling of Subset-026 - Marc _confirmed_
-- Introduciton to braking curves (Alex)
-- Introduction into RT-Tester (Prof. Peleska _not confirmed_)
-- Presentation of the example RT- Tester model 
-- Hands on session into test modelling (Using the Braking Curve Model)
+- Introduciton into the Test modelling of Subset-026 - Marc Behrens _confirmed_
+- Introduciton to braking curves - Alex Nitsch _confirmed_
+- Introduction into RT-Tester - Uwe Schulze _not confirmed_
+- Presentation of the example RT- Tester model - Cécile Braunstein _confirmed_ 
+- Hands on session into test modelling (Using the Braking Curve Model) - Uwe Schulze and Cécile Braunstein
 * 17:30 - 18:30 Feedback
 
-## Day 2 (19-February-2014) @AEbt
-* 09:00 - 10:30 - Hands on session into test modelling (Using the Braking Curve Model)
-- Other approaches and how to combine the benefits
+## Day 2 (19-February-2014) @DLR 
+* 09:00 - 10:30 - Hands on session into test modelling (Using the Braking Curve Model) - Uwe Schulze and Cécile Braunstein
+- Other approaches and how to combine the benefits?
 - How to co- simulate with other approaches?
 - How to integrate the models?
 - How to provide a common workflow?
-- How to connect to the DLR- Laboratory (will be dhendeled during the workshop)
+- How to connect to the DLR- Laboratory (will be dhendeled during the workshop) - Marc Behrens _confirmed_
 * 14:30 - 15:00 Feedback
 
 
