@@ -41,13 +41,13 @@ The workshop is hosted by DLR and takes place at:
 - Hands on session into test modelling (Using the Braking Curve Model) - Uwe Schulze and Cécile Braunstein
 * 17:30 - 18:30 Feedback
 
-## Day 2 (19-February-2014) @DLR 
+## Day 2 (5-June-2014) @DLR 
 * 09:00 - 10:30 - Hands on session into test modelling (Using the Braking Curve Model) - Uwe Schulze and Cécile Braunstein
 - Other approaches and how to combine the benefits?
 - How to co- simulate with other approaches?
 - How to integrate the models?
 - How to provide a common workflow?
-- How to connect to the DLR- Laboratory (will be dhendeled during the workshop) - Marc Behrens _confirmed_
+- How to connect to the DLR- Laboratory (will be handeled during the workshop) - Marc Behrens _confirmed_
 * 14:30 - 15:00 Feedback
 
 
