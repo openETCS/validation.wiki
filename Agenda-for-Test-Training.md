@@ -1,33 +1,56 @@
+ * The date is fixed for the **04-June-2014 to 5-June-2014**
+-	Please reserve the date for the Test Training 
+o	Begin: 4th June 2014 at 09h00 
+o	End:   5th June 2014 at 15h00
 
-Premises:
-DLR (German Aerospace Center)
-Lilienthalplatz 7
-38108 Braunschweig
+# Workshop Location
+
+The workshop is hosted by DLR and takes place at:
+
+> Deutsches Zemtrum für Luft und Raumfahrt e.V.
+
+> Lilienthalplatz 7
+
+> 38108 Braunschweig
 
 
-http://www.framadate.org/xqam7k3i4s3uw8vh
+>[How to get there](http://www.dlr.de/dlr/en/desktopdefault.aspx/tabid-10273/378_read-227/)
+
+# List of Participants
+>Please register in the [participation framadate](http://www.framadate.org/xqam7k3i4s3uw8vh)
+
+#Prerequisites for The Workshop
+## Please bring: 
+  - A windows computer with the current (Oracle) virtual box software installed
+  - or a linux distribution installed (e.g. ubuntu or centos)
+  - Papyrus installed (to be clearified which version)
+## Please read in advance:
+  - Subset-026 Chapter 3.8 and Subset-026 Chapter 3.13
+  - openETCS modelling syleguide (D2.4)
+  - Verification and Validation Plan (Chapter About Verification)
+
 
 Test training on functional test generation and the execution
 
-Agenda sketch:
-- Introduciton into the Test modelling of Subset-026 (Marc)
+
+# Workshop Agenda sketch:
+## Day 1 (4-June-2014) @DLR 
+* 09:00 - 09:20 Welcome - Marc _confirmed_
+- Introduciton into the Test modelling of Subset-026 - Marc _confirmed_
 - Introduciton to braking curves (Alex)
 - Introduction into RT-Tester (Prof. Peleska _not confirmed_)
 - Presentation of the example RT- Tester model 
 - Hands on session into test modelling (Using the Braking Curve Model)
-- Feedback
+* 17:30 - 18:30 Feedback
 
-- Please provide proposals for other approaches:
-  - Other approaches and how to combine the benefits
-  - How to co- simulate with other approaches?
-  - How to integrate the models?
-  - How to provide a common workflow?
-  - How to connect to the DLR- Laboratory (will be dhendeled during the workshop)
-
-- What to bring to the workshop:
-  - A windows computer with the current (Oracle) virtual box software installed
-  - or a linux distribution installed (e.g. ubuntu or centos)
-  - Papyrus installed (to be clearified which version)
+## Day 2 (19-February-2014) @AEbt
+* 09:00 - 10:30 - Hands on session into test modelling (Using the Braking Curve Model)
+- Other approaches and how to combine the benefits
+- How to co- simulate with other approaches?
+- How to integrate the models?
+- How to provide a common workflow?
+- How to connect to the DLR- Laboratory (will be dhendeled during the workshop)
+* 14:30 - 15:00 Feedback
 
 
 
