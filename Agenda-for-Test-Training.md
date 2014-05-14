@@ -55,7 +55,16 @@ The workshop is hosted by DLR and takes place at:
 ** Start modelling in groups
 * 17:30 - 18:30 Feedback
 
-* Dinner at the local brewery
+* Dinner at the local brewery starting from 19h30
+
+> Schadt's Brauerei Gasthaus
+
+> Marstall 2
+
+> 38100 Braunschweig,
+
+
+>[How to get there](http://www.schadts-brauerei-gasthaus.de/index.php?temp_weiterleitung=inhalt.php%3Fseite%3Danfahrt_schadts)
 
 ## Day 2 (5-June-2014) @DLR Building 103 Room "Besprechungsraum" and Building 118, Room 130a & 130b
 * 09:00 - 10:45 - 1st session Hands on session test modelling in groups (Using the Braking Curve Model) - Uwe Schulze and Cécile Braunstein
