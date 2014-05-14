@@ -63,7 +63,7 @@ The workshop is hosted by DLR and takes place at:
 ### Session: How to go on
 * 14:15 - 14:30 Other approaches and how to combine the benefits?
 * 14:30 - 14:50 How to co- simulate with other approaches - Christian Stahl
-* 14:50 - 15:00 Feedback and sum up - - How to provide a common workflow? - Marc Behrens _confirmed_
+* 14:50 - 15:00 Feedback and sum up - How to provide a common workflow? - Marc Behrens _confirmed_
 
 
 
