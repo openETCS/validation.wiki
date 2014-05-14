@@ -41,7 +41,8 @@ The workshop is hosted by DLR and takes place at:
 * 10:30 - 10:45 Question and Answers on braking curves - All Participants & Alex Nitsch _confirmed_
 * 10:45 - 11:00 Coffee brake
 * 11:00 - 11:30 Presentation of the example RT- Tester SysML model - Cécile Braunstein _confirmed_ 
-* 11:30 - 12:00 Question and Answers on the example model on braking curves - All Participants & Cécile Braunstein _confirmed_ 
+* 11:30 - 11:50 Question and Answers on the example model on braking curves - All Participants & Cécile Braunstein _confirmed_
+* 11:50 - 12:00 Branking Curves linked to track/train reality at DB - Bernd Hekele _confirmed_ 
 * 12:00 - 13:00 lunch @cantina 
 ### Practical Part
 * 13:00 - 13:30 Introduction into RT-Tester - Uwe Schulze _not confirmed_
