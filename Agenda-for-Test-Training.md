@@ -23,7 +23,8 @@ The workshop is hosted by DLR and takes place at:
 ## Please bring: 
   - A windows computer with the current (Oracle) virtual box software installed
   - or a linux distribution installed (e.g. ubuntu or centos)
-  - Papyrus installed (to be clearified which version)
+  - Papyrus (Kepler) installed (openETCS Toolchain can be used)
+  - Have RT-Tester installed (tbd)
 ## Please read in advance:
   - Subset-026 Chapter 3.8 and Subset-026 Chapter 3.13
   - openETCS modelling syleguide (D2.4)
@@ -32,23 +33,38 @@ The workshop is hosted by DLR and takes place at:
 # Workshop Agenda sketch:
 # Test Training on Functional Test Generation and Execution
 
-## Day 1 (4-June-2014) @DLR 
+## Day 1 (4-June-2014) @DLR
+### Presentation Part 
 * 09:00 - 09:20 Welcome - Marc _confirmed_
-- Introduciton into the structure of Subset-026 - Marc Behrens _confirmed_
-- Introduciton to breaking curves  - Alex Nitsch _confirmed_
-- Introduction into RT-Tester - Uwe Schulze _not confirmed_
-- Presentation of the example RT- Tester model - Cécile Braunstein _confirmed_ 
-- Hands on session into test modelling (Using the Braking Curve Model) - Uwe Schulze and Cécile Braunstein
+* 09:20 - 10:00 Introduciton into the structure of Subset-026 - Marc Behrens _confirmed_
+* 10:00 - 10:30 Introduciton to breaking curves and user story (speed and distance monitoring) - Alex Nitsch _confirmed_
+* 10:30 - 10:45 Question and Answers on braking curves - All Participants & Alex Nitsch _confirmed_
+* 10:45 - 11:00 Coffee brake
+* 11:00 - 11:30 Presentation of the example RT- Tester SysML model - Cécile Braunstein _confirmed_ 
+* 11:30 - 12:00 Question and Answers on the example model on braking curves - All Participants & Cécile Braunstein _confirmed_ 
+* 12:00 - 13:00 lunch @cantina 
+### Practical Part
+* 13:00 - 13:30 Introduction into RT-Tester - Uwe Schulze _not confirmed_
+* 13:30 - 17:30 Decomposition of work/ workflow and Hands on session into test modelling (continuing to model the braking curve model) - All Participants & Uwe Schulze and Cécile Braunstein
+** Intallation
+** Basic preparation
+** Decomposition of work
+** Start modelling in groups
 * 17:30 - 18:30 Feedback
 
+* Dinner at the local brewery
+
 ## Day 2 (5-June-2014) @DLR 
-* 09:00 - 10:30 - Hands on session into test modelling (Using the Braking Curve Model) - Uwe Schulze and Cécile Braunstein
-- Other approaches and how to combine the benefits?
-- How to co- simulate with other approaches?
-- How to integrate the models?
-- How to provide a common workflow?
-- How to connect to the DLR- Laboratory (will be handeled during the workshop) - Marc Behrens _confirmed_
-* 14:30 - 15:00 Feedback
+* 09:00 - 10:45 - 1st session Hands on session test modelling in groups (Using the Braking Curve Model) - Uwe Schulze and Cécile Braunstein
+* 10:45 - 11:00 Coffee brake
+* 11:00 - 12:45 - 2nd session Hands on session test modelling in groups (Using the Braking Curve Model) - Uwe Schulze and Cécile Braunstein
+* 12:45 - 13:45 - lunch
+* 13:45 - 14:15 - Presenting results and feedback on model and test generation
+### Session: How to go on
+* 14:15 - 14:30 Other approaches and how to combine the benefits?
+* 14:30 - 14:50 How to co- simulate with other approaches - Christian Stahl
+* 14:50 - 15:00 Feedback and sum up - - How to provide a common workflow? - Marc Behrens _confirmed_
+
 
 
 
