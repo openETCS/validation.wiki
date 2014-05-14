@@ -33,7 +33,7 @@ The workshop is hosted by DLR and takes place at:
 # Workshop Agenda sketch:
 # Test Training on Functional Test Generation and Execution
 
-## Day 1 (4-June-2014) @DLR
+## Day 1 (4-June-2014) @DLR Building 103 "Besprechungsraum"
 ### Presentation Part 
 * 09:00 - 09:20 Welcome - Marc _confirmed_
 * 09:20 - 10:00 Introduciton into the structure of Subset-026 - Marc Behrens _confirmed_
@@ -44,7 +44,7 @@ The workshop is hosted by DLR and takes place at:
 * 11:30 - 11:50 Question and Answers on the example model on braking curves - All Participants & Cécile Braunstein _confirmed_
 * 11:50 - 12:00 Branking Curves linked to track/train reality at DB - Bernd Hekele _confirmed_ 
 * 12:00 - 13:00 lunch @cantina 
-### Practical Part
+### Practical Part Building 103 "Besprechungsraum" and Building 118 Room 128a & 128b
 * 13:00 - 13:30 Introduction into RT-Tester - Uwe Schulze _not confirmed_
 * 13:30 - 17:30 Decomposition of work/ workflow and Hands on session into test modelling (continuing to model the braking curve model) - All Participants & Uwe Schulze and Cécile Braunstein
 ** Intallation
@@ -55,7 +55,7 @@ The workshop is hosted by DLR and takes place at:
 
 * Dinner at the local brewery
 
-## Day 2 (5-June-2014) @DLR 
+## Day 2 (5-June-2014) @DLR Building 103 Room "Besprechungsraum" and Building 118, Room 130a & 130b
 * 09:00 - 10:45 - 1st session Hands on session test modelling in groups (Using the Braking Curve Model) - Uwe Schulze and Cécile Braunstein
 * 10:45 - 11:00 Coffee brake
 * 11:00 - 12:45 - 2nd session Hands on session test modelling in groups (Using the Braking Curve Model) - Uwe Schulze and Cécile Braunstein
