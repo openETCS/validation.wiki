@@ -50,11 +50,11 @@ The workshop is hosted by DLR and takes place at:
 ### Practical Part Building 103 "Besprechungsraum" and Building 118 Room 128a & 128b
 * 13:00 - 13:30 Introduction into RT-Tester - Uwe Schulze _confirmed_
 * 13:30 - 17:30 - All Participants & Uwe Schulze and Cécile Braunstein
- ** Installation
- ** Tools set up
- ** Project creation 
- ** Test generation
- ** Test execution
+ * Installation
+ * Tools set up
+ * Project creation 
+ * Test generation
+ * Test execution
 * 17:30 - 18:30 Feedback
 
 * Dinner at the local brewery starting from 19h30
