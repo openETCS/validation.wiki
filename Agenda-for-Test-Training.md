@@ -21,10 +21,10 @@ The workshop is hosted by DLR and takes place at:
 
 #Prerequisites for The Workshop
 ## Please bring: 
-  - A windows computer with the current (Oracle) virtual box software installed
-  - or a linux distribution installed (e.g. ubuntu or centos)
+  - A windows computer or a linux distribution installed (e.g. ubuntu or centos)
   - Papyrus (Kepler) installed (openETCS Toolchain can be used)
-  - Have RT-Tester installed (tbd)
+  - A current (Oracle) virtual box software installed
+ 
 ## Please read in advance:
   - Subset-026 Chapter 3.8 and Subset-026 Chapter 3.13
   - openETCS modelling syleguide (D2.4)
@@ -37,22 +37,24 @@ The workshop is hosted by DLR and takes place at:
 
 ### Presentation Part 
 * 09:00 - 09:20 Welcome - Marc _confirmed_
-* 09:20 - 10:00 Introduciton into the structure of Subset-026 - Marc Behrens _confirmed_
-* 10:00 - 10:30 Introduciton to breaking curves and user story (speed and distance monitoring) - Alex Nitsch _confirmed_
+* 09:20 - 10:00 Introduction into the structure of Subset-026 - Marc Behrens _confirmed_
+* 10:00 - 10:30 Introduction to breaking curves and user story (speed and distance monitoring) - Alex Nitsch _confirmed_
 * 10:30 - 10:45 Question and Answers on braking curves - All Participants & Alex Nitsch _confirmed_
 * 10:45 - 11:00 Coffee brake
-* 11:00 - 11:30 Presentation of the example RT- Tester SysML model - Cécile Braunstein _confirmed_ 
-* 11:30 - 11:50 Question and Answers on the example model on braking curves - All Participants & Cécile Braunstein _confirmed_
-* 11:50 - 12:00 Branking Curves linked to track/train reality at DB - Bernd Hekele _confirmed_ 
+* 11:00 - 11:20 Branking Curves linked to track/train reality at DB - Bernd Hekele _confirmed_ 
+* 11:20 - 11:50 Presentation of the example RT- Tester SysML model - Cécile Braunstein _confirmed_ 
+* 11:50 - 12:00 Question and Answers on the example model on braking curves - All Participants & Cécile Braunstein _confirmed_
+
 * 12:00 - 13:00 lunch @cantina 
 
 ### Practical Part Building 103 "Besprechungsraum" and Building 118 Room 128a & 128b
-* 13:00 - 13:30 Introduction into RT-Tester - Uwe Schulze _not confirmed_
-* 13:30 - 17:30 Decomposition of work/ workflow and Hands on session into test modelling (continuing to model the braking curve model) - All Participants & Uwe Schulze and Cécile Braunstein
-** Intallation
-** Basic preparation
-** Decomposition of work
-** Start modelling in groups
+* 13:00 - 13:30 Introduction into RT-Tester - Uwe Schulze _confirmed_
+* 13:30 - 17:30 - All Participants & Uwe Schulze and Cécile Braunstein
+ ** Installation
+ ** Tools set up
+ ** Project creation 
+ ** Test generation
+ ** Test execution
 * 17:30 - 18:30 Feedback
 
 * Dinner at the local brewery starting from 19h30
@@ -67,7 +69,7 @@ The workshop is hosted by DLR and takes place at:
 >[How to get there](http://www.schadts-brauerei-gasthaus.de/index.php?temp_weiterleitung=inhalt.php%3Fseite%3Danfahrt_schadts)
 
 ## Day 2 (5-June-2014) @DLR Building 103 Room "Besprechungsraum" and Building 118, Room 130a & 130b
-* 09:00 - 10:45 - 1st session Hands on session test modelling in groups (Using the Braking Curve Model) - Uwe Schulze and Cécile Braunstein
+* 09:00 - 10:45 - 1st session Hands on session test modelling in groups (Speed and distance monitoring Model) - Uwe Schulze and Cécile Braunstein
 * 10:45 - 11:00 Coffee brake
 * 11:00 - 12:45 - 2nd session Hands on session test modelling in groups (Using the Braking Curve Model) - Uwe Schulze and Cécile Braunstein
 * 12:45 - 13:45 - lunch
