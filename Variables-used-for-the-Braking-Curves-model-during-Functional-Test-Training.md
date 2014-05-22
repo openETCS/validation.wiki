@@ -1,5 +1,4 @@
-
-# Modelling Release Speed Monitoring
+# Modeling Target: Release Speed Monitoring (13.10.x)
 ## Static Input Data (from trackside) in Test Environment:
 
 1. Movement Authority, including **release speed **(not calculated on board)
@@ -22,7 +21,7 @@
 ## Output
 1. State Chart model 
 
-# Modelling Decision on Type of Monitoring
+# Modeling Target: Decision on Type of Monitoring
 ## Static Input (from trackside) in Test Environment:
 1. Movement Authority, including **release speed **(not calculated on board)
  - Link to Subset-026-7
@@ -38,5 +37,14 @@
 
 ## Link the model to the computations coming from SystemC from URO
 
-## Compare to generated test cases from ERA tool
+# Modeling Target: Decision on MRSP
+More related to Trackdescription
+
+
+
+
+
+
+
+# Compare to generated test cases from ERA tool
 http://www.era.europa.eu/Core-Activities/ERTMS/Pages/Braking-Curves-Simulation-Tool.aspx
