@@ -48,7 +48,7 @@ The workshop is hosted by DLR and takes place at:
 * 12:00 - 13:00 lunch @cantina 
 
 ### Practical Part Building 103 "Besprechungsraum" and Building 118 Room 128a & 128b
-* 13:00 - 13:30 Introduction into RT-Tester - Uwe Schulze _confirmed_
+* 13:00 - 13:30 Introduction into RT-Tester on software testing environment - Uwe Schulze _confirmed_
 * 13:30 - 17:30 - All Participants & Uwe Schulze and Cécile Braunstein
  * Installation
  * Tools set up
@@ -69,9 +69,9 @@ The workshop is hosted by DLR and takes place at:
 >[How to get there](http://www.schadts-brauerei-gasthaus.de/index.php?temp_weiterleitung=inhalt.php%3Fseite%3Danfahrt_schadts)
 
 ## Day 2 (5-June-2014) @DLR Building 118 Room 015 and Room 130a & 130b
-* 09:00 - 10:45 - 1st session Hands on session test modelling in groups (Speed and distance monitoring Model) - Uwe Schulze and Cécile Braunstein
+* 09:00 - 10:45 - 1st session Hands on session test modelling in groups on realistic system testing environment (Speed and distance monitoring Model) - Uwe Schulze and Cécile Braunstein
 * 10:45 - 11:00 Coffee brake
-* 11:00 - 12:45 - 2nd session Hands on session test modelling in groups (Using the Braking Curve Model) - Uwe Schulze and Cécile Braunstein
+* 11:00 - 12:45 - 2nd session Hands on session test modelling in groups on realistic system testing environment (Using the Braking Curve Model) - Uwe Schulze and Cécile Braunstein
 * 12:45 - 13:45 - lunch
 * 13:45 - 14:15 - Presenting results and feedback on model and test generation
 
