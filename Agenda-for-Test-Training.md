@@ -41,7 +41,7 @@ The workshop is hosted by DLR and takes place at:
 * 10:00 - 10:30 Introduction to breaking curves and user story (speed and distance monitoring) - Alex Nitsch _confirmed_
 * 10:30 - 10:45 Question and Answers on braking curves - All Participants & Alex Nitsch _confirmed_
 * 10:45 - 11:00 Coffee brake
-* 11:00 - 11:20 Branking Curves linked to track/train reality at DB - Bernd Hekele _confirmed_ 
+* 11:00 - 11:20 Branking Curves linked to track/train reality at DB - Marc Behrens _confirmed_ 
 * 11:20 - 11:50 Presentation of the example RT- Tester SysML model - Cécile Braunstein _confirmed_ 
 * 11:50 - 12:00 Question and Answers on the example model on braking curves - All Participants & Cécile Braunstein _confirmed_
 
@@ -69,7 +69,10 @@ The workshop is hosted by DLR and takes place at:
 >[How to get there](http://www.schadts-brauerei-gasthaus.de/index.php?temp_weiterleitung=inhalt.php%3Fseite%3Danfahrt_schadts)
 
 ## Day 2 (5-June-2014) @DLR Building 118 Room 015 and Room 130a & 130b
-* 09:00 - 10:45 - 1st session Hands on session test modelling in groups on realistic system testing environment (Speed and distance monitoring Model) - Uwe Schulze and Cécile Braunstein
+* 09:10 - 09:15 - Welcome to second day WP4 process - Jan Welte
+* 09:15 - 09:45 - WP4 process - Jan Welte
+* 09:45 - 10:00 - Presentation of topics for the groups - Bernd Gonska
+* 10:00 - 10:45 - 1st session Hands on session test modelling in groups on realistic system testing environment (Speed and distance monitoring Model) - Uwe Schulze and Cécile Braunstein
 * 10:45 - 11:00 Coffee brake
 * 11:00 - 12:45 - 2nd session Hands on session test modelling in groups on realistic system testing environment (Using the Braking Curve Model) - Uwe Schulze and Cécile Braunstein
 * 12:45 - 13:45 - lunch
