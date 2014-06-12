@@ -22,7 +22,7 @@ This represents **validation and verification** work package (WP4).
  * Task Leader 2: [Ana Cavalli](https://github.com/anacavalli) (V&V of the Formal Model)
  * Task Leader 3: [Jens Gerlach](https://github.com/jensgerlach) (V&V of the Implementation / Code)
  * Task Leader 4: [Jan Welte](https://github.com/janWelte) (Verification of the Tools and Processes)
- * Task Leader 5: [Frédérique Valée](https://github.com/FrederiqueVallee) (Internal Assessment)
+ * Task Leader 5: [Frédérique Vallée](https://github.com/FrederiqueVallee) (Internal Assessment)
 * **Verification :**  
   * Testing Activities (especially the Telco) [Agenda and Results](https://github.com/openETCS/validation/wiki/Testing-Telco:-Agenda-and-Results)
   * [Verification Documents](https://github.com/openETCS/validation/wiki/verification-documents): Containing a linked list of documents relevant for openETCS verification
