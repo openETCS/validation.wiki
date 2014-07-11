@@ -4,11 +4,12 @@ This represents **validation and verification** work package (WP4).
  
 [Find out how to contribute to this project.](https://github.com/openETCS/validation/wiki/How-to-contribute-to-validation)
 #Work Package Summary
+* [Agile Verification and Validation](https://github.com/openETCS/validation/wiki/Agile-Verification-and-Validation)
 *  **Current Activities:**
-  * Preparation of the Test Training taking place at Brunwick from the 4th to 5th of June 2014 - [agenda](https://github.com/openETCS/validation/wiki/Agenda-for-Test-Training) 
-  * Review of D 4.2.1, D4.2.2 and rework of D4.2.3 according to the assessment received at the Workshop on Safety Assessment
 
 *  **Latest Activities:** 
+  * Preparation of the Test Training taking place at Brunwick from the 4th to 5th of June 2014 - [agenda](https://github.com/openETCS/validation/wiki/Agenda-for-Test-Training) 
+  * Review of D 4.2.1, D4.2.2 and rework of D4.2.3 according to the assessment received at the Workshop on Safety Assessment
   * [First Workshop on Safety Assessment](https://github.com/openETCS/validation/wiki/First-Workshop-on-Safety-Assessment) - ([Preliminary Notes](https://github.com/openETCS/validation/blob/master/MinutesOfMeeting/140218_1st-Internal-Assessment-Workshop%40AEbt/PR_TS_openETCS-IntrnlAssssmnt_140218_01-04.pdf))
   * [OpenETCS Halfterm Review Meeting in Munich - WP 4 Review Meeting](https://github.com/openETCS/validation/wiki/OpenETCS-Halfterm-Review-Meeting---WP4-Review)
   * Verification and Validation 1st level ([Product Backlog](https://github.com/openETCS/validation/issues?milestone=1&page=1&state=open)) ([Sprint-12 Backlog](https://github.com/openETCS/validation/issues?milestone=20&page=1&state=open) (Results of Sprint [2](https://github.com/openETCS/validation/issues?milestone=10&page=1&state=closed),[3](https://github.com/openETCS/validation/issues?milestone=11&page=1&state=closed),[4](https://github.com/openETCS/validation/issues?milestone=12&page=1&state=closed),[5](https://github.com/openETCS/validation/issues?milestone=13&page=1&state=closed),[6](https://github.com/openETCS/validation/issues?milestone=14&page=1&state=closed),[7](https://github.com/openETCS/validation/issues?milestone=15&page=1&state=closed),[8](https://github.com/openETCS/validation/issues?milestone=16&page=1&state=closed),[9](https://github.com/openETCS/validation/issues?milestone=17&page=1&state=closed),[10](https://github.com/openETCS/validation/issues?milestone=18&page=1&state=closed),[11](https://github.com/openETCS/validation/issues?milestone=19&page=1&state=closed),[12-Reporting](https://github.com/openETCS/validation/issues?milestone=20&page=1&state=open)))
