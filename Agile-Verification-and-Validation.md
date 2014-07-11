@@ -7,10 +7,10 @@ Within the agile scrum process of openETCS different backlogs are used to synchr
 
 ## The Product Backlog (Product Owner: Klaus-Rüdiger Hase)
 The Product Backlog consists of top level **Features** by which the product is described.
-Each Feature itself is estimated by the product owner on how many Story Points this Feature is worth.
-A Feature itself is devided into **Feature Parts**.
-A Feature Part is related directly to a working package and the reporitory the work is documented in.
-Each Feature Part itself is estimated and priorized by the product owner on how many Story Points this Feature Part is worth.
+- Each Feature itself is estimated by the product owner on how many Story Points this Feature is worth.
+- A Feature itself is devided into **Feature Parts**.
+- A Feature Part is related directly to a working package and the reporitory the work is documented in.
+- Each Feature Part itself is estimated and priorized by the product owner on how many Story Points this Feature Part is worth.
 By estimating the feature the feature becomes accepted on product Level.
 The Product Backlog is maintained during a regular meeting.
 
@@ -19,5 +19,6 @@ During regular grooming sessions the scrum team extracts the highest priority it
 On these issues Project Poker is performed on and by this Story Points are assigned. The decision on which items enter the Sprint Backlog is based on the maximum benefit analysis taking into account the priority as well as the story points.
 
 ## Sprint Backlog
+The **Sprint Backlog** consists of issues which are processed during the sprint.
 During the sprint the success is tracked against the Sprint Backlog.
 The Story Points are earned once the complete result of what has been groomed is uploaded to the github.
