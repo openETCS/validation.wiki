@@ -1,6 +1,6 @@
 **Objective:** Ongoing verification and validation of openETCS development artifacts are performed within the framework of openETCS scrum process. This page describes the interface of agile verification and validation to the top level customer as well as the scrum process within the verification and validation itself.
 
-![openETCS scrum of scrums](https://gist.github.com/MarcBehrens/7316255/raw/eebd5250d405ac82196a0f12b7891b746fda4777/PJ_TS_openETCS_scrum_of_scrums_140711.jpg)
+![openETCS scrum of scrums](https://gist.githubusercontent.com/MarcBehrens/7316255/raw/6c3e035ad03c411a0a37a7ecbec97ab1cd53d84f/openETCSVnVScrumOfScrum_02.png)
 
 Within the agile scrum process of openETCS different backlogs are used to synchronise the top level project goals with the tasks performed within the project: 
 - Each backlog itself consists of items which are represented within the github issue tracker. 
