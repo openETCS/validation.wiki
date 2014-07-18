@@ -11,7 +11,7 @@ Here we collect information regarding all potential hazards for the openETCS dev
 
 ## List of Potential Hazards
 
-ID  |  Identified Hazard | Resulting Harm | Detailed Explanation | Category | Development Step | Related Artifacts | Potential Control Measures | Decision/Adopted Soltution
+ID  |  Identified Hazard | Resulting Harm | Detailed Explanation (related issue) | Category | Development Step | Related Artifacts | Potential Control Measures | Decision/Adopted Soltution
 --- | ------- | ------- | -------- | -------- | ------- | ------- | -------- | --------
 #HAZ#001# | ------- | ------- | -------- | -------- | ------- | ------- | -------- | --------
 #HAZ#002# | ------- | ------- | -------- | -------- | ------- | ------- | -------- | --------
