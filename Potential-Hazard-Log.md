@@ -2,10 +2,24 @@ Here we collect information regarding all potential hazards for the openETCS dev
 
 ## Purpose
 
+
 ## Participants
+
+
 
 ## How to participate
 
+
+
+### Options
+
+1. Add a line in the following table to the 
+
+2. If you have no rigts to edit the table - Create an issue using the template
+
+### Categories
+
+### Issue Template
 
 ***
 
