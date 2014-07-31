@@ -28,11 +28,11 @@ If you are the product owner of a design artifact and need a verification you sh
 
 * Check if your artifact conforms to the **[Artifacts Acceptance Criteria](https://github.com/openETCS/validation/wiki/Acceptance-Criteria)**
 * Check if there is already a verification activity enlisted in the **[WP4 Issue Tracker](https://github.com/openETCS/validation/issues)** concerning your artifact.
-* If there is already an issue documenting the verificatoin activities, please add your verification request to the existing issue. In the case no issue exists on this topic, go ahead and create [a new issue](https://github.com/openETCS/validation/issues/new). 
+* If there is already an issue documenting the verification activities, please add your verification request to the existing issue. In the case no issue exists on this topic, go ahead and create [a new issue](https://github.com/openETCS/validation/issues/new). 
 
 The request should contain the following information:
 
 > 1. _Verification Object_: Exactly which file(s) should be verified. Here a link with a hash should be provided.
 > 1. _Verification Goal_: Please describe the goal of the verification. One classic example could be **Konformity** or **Coverage**.
-> 1. _Design Phase_: Please enter a reference of the design phase your artifact complies to. This yould be a reference to the Verificatoin and Validation Plan or to the Development Process documented within the requirements od openETCS.
-> 1. _Specificatoin reference_: Please give the chapter(s) of the specification your object complies to. One possibility could be: **Subset-026-3.6.1.4** referring to chapter 3.6.1.4 of TSI-CCS Subset-026.
+> 1. _Design Phase_: Please enter a reference of the design phase your artifact complies to. This yould be a reference to the Verification and Validation Plan or to the Development Process documented within the requirements od openETCS.
+> 1. _Specification reference_: Please give the chapter(s) of the specification your object complies to. One possibility could be: **Subset-026-3.6.1.4** referring to chapter 3.6.1.4 of TSI-CCS Subset-026.
