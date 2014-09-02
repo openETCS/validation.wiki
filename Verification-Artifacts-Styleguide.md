@@ -1,3 +1,6 @@
+All text documents that are requested to be verified shall provide **line numberings** within the document.
+the line numbering shall cover the complete document and start from line 1 and end with the last line of the last page. The numbering shall be continued when beginning a new page. Empy lines are not numbered. Tables figures and pictures shall be numbered with a separate line underneath the table, figures or picure.
+
 (Proposal of 2013-10-14)
 
 Interface Variables must be standardised.
