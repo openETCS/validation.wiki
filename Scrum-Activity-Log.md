@@ -11,12 +11,12 @@
 |ALSTOM (Fra)| | | |
 |ALSTOM (Ger)| | | |
 |CEA| | | |
-|CEDEX| | | |
+|LAAS||||
 |DB| | | |
 |FhG| | | |
 |Inst. Telecom| | | |
+|INPT||||
 |Lloyds| | | |
-|Multitel| | | |
 |Siemens| | | |
 |SQS| | | |
 |Systerel| | | |
