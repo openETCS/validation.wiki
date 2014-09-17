@@ -13,7 +13,7 @@ Within this wiki page a high level overview is translated into a minimum list of
 # Activities needed to close the design step: General Step
 1. tarceability on system level
 2. methods, tools and techniques used
-3. suporting documents
+3. suporting documents are needed 'on top of the model'
 
 # Activities needed to close the design step: **Architecture and Design Phase**
 1. Functional Architecture Specification (step 1)
