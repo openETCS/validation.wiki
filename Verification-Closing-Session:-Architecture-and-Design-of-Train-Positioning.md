@@ -33,10 +33,13 @@ is handeled via doodle: http://doodle.com/47vpuyv993rp5ske
 * 09:00 - 09:20 alongside of 'information chain' of scenarios - Marc
 * 09:20 - 09:40 alongside safety issues - Jan Welte
 * 09:40 - 10:00 alongside interfacing issues - Jens Gerlach
-* 10:00 - 10:20 Presentations from NS on the principles of the calculation of the distance between the train and any track side location - Jan Welvaarts
-* 10:20 - 10:40 Talk of Siemens on the principles of the calculation of the distance between the train and any track side location.
-* 10:40 - 11:00 Presentation of Verification Results - Bernd Gonska
+* 10:00 - 10:30 agreement on criteria - Marc
+### Presentation of approaches and verification
+* 10:30 - 10:50 Presentations from NS on the principles of the calculation of the distance between the train and any track side location - Jan Welvaarts
+* 10:50 - 11:10 Talk of Siemens on the principles of the calculation of the distance between the train and any track side location.
+* 11:10 - 11:30 Presentation of Verification Results - Bernd Gonska
 * 11:00 - 11:15 Breake
+
 * 11:15 - 12:00 agreement on the criteria
 Afternoon:
 * 13:00 - 14:00 Discussion (chaired by DLR) to find the fundamental differences (if any) - Marc
