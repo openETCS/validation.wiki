@@ -35,13 +35,15 @@ is handeled via doodle: http://doodle.com/47vpuyv993rp5ske
 * 09:40 - 10:00 alongside interfacing issues - Jens Gerlach
 * 10:00 - 10:20 Presentations from NS on the principles of the calculation of the distance between the train and any track side location - Jan Welvaarts
 * 10:20 - 10:40 Talk of Siemens on the principles of the calculation of the distance between the train and any track side location.
-* 10:40 - 11:30 agreement on the criteria
-* 11:30 - 12:00 Presentation of Verification Results - DLR: Bernd Gonska
+* 10:40 - 11:00 Presentation of Verification Results - Bernd Gonska
+* 11:00 - 11:15 Breake
+* 11:15 - 12:00 agreement on the criteria
 Afternoon:
 * 13:00 - 14:00 Discussion (chaired by DLR) to find the fundamental differences (if any) - Marc
 * 14:00 - 14:45 Comparing Simulation results - Uwe
 * 14:45 - 15:30 Comparing Simulation results - Vincent
-* 15:30 - 16:15 Comparing Simulation results - Bernd
+* 15:30 - 15:45 Breake
+* 15:45 - 16:15 Comparing Simulation results - Bernd
 * 16:15 - 17:00 Discussion of the simulation results to support the conclusions of the morning session - Vincent
 * 17:00 - 18:00 Converge to one principle solution - Marc
 
