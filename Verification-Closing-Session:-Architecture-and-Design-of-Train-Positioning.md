@@ -41,7 +41,7 @@ is handeled via doodle: http://doodle.com/47vpuyv993rp5ske
 * 11:00 - 11:20 Talk of Siemens on the principles of the calculation of the distance between the train and any track side location. - Uwe Steinke
 * 11:20 - 11:40 Presentation of Verification Results - Bernd Gonska
 * 11:40 - 12:00 agreement on the criteria - Marc
-Afternoon:
+* 12:00 - 13:00 Lunch
 * 13:00 - 14:00 Discussion (chaired by DLR) to find the fundamental differences (if any) - Marc
 
 ### Comparing Simulation Results
