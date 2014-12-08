@@ -1,7 +1,11 @@
-# Verification and Validation Sprint Activity Log
+# Sprint Activity Log 
+Verification and Validation 
+
+***
 
 
-#### TEMPLATE: V&V Sprint 16 (Ends 17-12-14) 
+
+#### V&V Sprint 16 (Ends 17-12-14) 
 
 
 |Partner|Effort planned|Effort spent|Description (including issue references)|
