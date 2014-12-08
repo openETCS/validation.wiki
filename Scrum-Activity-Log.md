@@ -1,4 +1,4 @@
-# Verification and Validation Scrum Activity Log
+# Verification and Validation Sprint Activity Log
 
 
 #### TEMPLATE: V&V Sprint 16 (Ends 17-12-14) 
@@ -24,8 +24,12 @@
 |TU BS| | | |
 |TWT| | | |
 |Uni Bremen| | | |
-|Uni Rostock| | | |
 
+  
+  
+
+# 
+***
 
 #### TEMPLATE: V&V Sprint XXX (Ends ##-##-##) 
 
@@ -50,4 +54,4 @@
 |TU BS| | | |
 |TWT| | | |
 |Uni Bremen| | | |
-|Uni Rostock| | | |
+
