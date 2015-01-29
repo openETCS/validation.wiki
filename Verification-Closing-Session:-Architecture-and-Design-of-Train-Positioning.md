@@ -28,7 +28,7 @@ is handeled via doodle: http://doodle.com/47vpuyv993rp5ske
 ## General Requirements:
 [Closing a design step](https://github.com/openETCS/validation/wiki/How-to-close-a-design-step)
 
-## Agenda Day 1 28.20.2014
+## Agenda Day 1 28.10.2014
 ### Formulate the criteria to judge
 * 09:00 - 09:20 alongside of 'information chain' of scenarios - Marc
 * 09:20 - 09:40 alongside safety issues - Jan Welte
@@ -54,7 +54,7 @@ is handeled via doodle: http://doodle.com/47vpuyv993rp5ske
 
 
 
-## Agenda Day 2 29.20.2014
+## Agenda Day 2 29.10.2014
 * 09:00 - 18:00 Depending on the outcome of the first day: detail the principle solution (maybe in two groups of 3)
 - Working out missing details and agreement on details
 - Documenting the results of day 1
