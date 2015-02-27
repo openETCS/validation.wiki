@@ -28,7 +28,7 @@ The various roles for the report D4.2 which is composed of the parts D4.2.1-3 ar
 ### D4.2.3
 * Author:                       Jan Welte
 * Technical Assessor:          Abdelnasir Mohamed
-* Quality Assessor:            Izaskun (to be confirmed)
+* Quality Assessor:            Véronique Gontier
 * Project Lead:                Klaus-Rüdiger Hase
 
 Please finish all respective steps in the next 2 weeks.
