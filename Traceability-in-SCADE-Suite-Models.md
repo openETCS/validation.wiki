@@ -33,7 +33,7 @@ Additional requirements shall also be provides in a usable requirements file for
 
 ### Input - ReqIF Subset type for the Requirements Management Gateway
 
-To enable the Requirements Management Gateway to identify all requirements and their attributes in the ReqIF SUBSET-026 Requirements files the document structure has to be specified in a type. this has been done by Jan Welte (@janWelte) and is provided via the Subset26 ReqIF.types file which will be provided in the [subset26 directory](https://github.com/openETCS/modeling/tree/master/model/subset26).
+To enable the Requirements Management Gateway to identify all requirements and their attributes in the ReqIF SUBSET-026 Requirements files the document structure has to be specified in a type. this has been done by Jan Welte (@janWelte) and is provided via the Subset26_ReqIF.types file which will be provided in the [subset26 directory](https://github.com/openETCS/modeling/tree/master/model/subset26).
 
 ### Input - SCADE Design 
 
