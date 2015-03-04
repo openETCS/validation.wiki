@@ -22,6 +22,32 @@ For non-traceable objects of requirements, design or implementation it has to be
 
 ## Inputs/Outputs and tools
 
+### Input - Requirements
+
+Main Input are the SUBSET-026 System Requirement Specifications. 
+These will be used as ReqIF, which can be managed via the ProR part in the openETCS tool (or ProR Studio as the stand alone).
+The ReqIF SUBSET-026 Requirements files (8 reqif-files for SUBSET-026-1-8) have been genrated based on the Baseline 3.3 doc files by Moritz Dorka (@morido). All related information can be found in his [subset026reqif repository](https://github.com/morido/subset026reqif.git).
+
+Additional requirements shall also be provides in a usable requirements file format, best reqif. Depending on amount and character this can be done manually or by transformation. (If this is not suitable the requirements shall be provided in a format which can be at least handled in the SCADE lifecycle tool.)
+
+### Input - SCADE Design 
+
+All SCADE models are developed by WP3 by following the respective development process and their modeling guidelines. These files are provided via the [modeling repository](https://github.com/openETCS/modeling.git) and handed over according to the release plan by using git tags and releases.
+
+The source code in C is generated via the SCADE code generator based on its design models.
+
+
+### Input - ReqIF Subset type for the Requirements Management Gateway
+
+To enable the Requirements Management Gateway to identify all requirements and their attributes in the ReqIF SUBSET-026 Requirements files the document structure has to be specified in a type. this has been done by Jan Welte (@janWelte) and is provided via the Subset26 ReqIF.types file.
+
+### Output - Traceability Analysis and Reports
+
+All traces between Requirements and Design Models as well as to further artifacts shall be established using the SCADE LifeCycle Requirements Management Gateway (which is a version of Reqtify tailored to SCADE). For every SCADE model a traceability project is established which enables the designer (or verifier) to mark traces between single requirements and signal model objects. To do this the general coverage relation between a respective ReqIF SUBSET-026 file and the SCADE Suite project has to be configured in the traceability project.
+
+The overall coverage can be analysed by WP4 via a traceability project relating the main SCADE model directory to all requirement files. All traces created for the separate SCADE projects (.etp) will be summed up, to show the overall coverage. Based on these traces the SCADE LifeCycle Requirements Management Gateway can create required reports as a traceability matrix or up- and downstream impact analysis. In addition specific rules can be specified to receive in-depth analysis of the coverage and to generate customized reports.
+
+
 ## Basic steps establish traces to Subset-026
 
 ## Traceability for First Iteration Release
