@@ -21,7 +21,7 @@ The various roles for the report D4.2 which is composed of the parts D4.2.1-3 ar
 
 ### D4.2.2
 * Author:                     Jens Gerlach
-* Technical Assessor:        open
+* Technical Assessor:        Virgile Prevosto
 * Quality Assessor:          Abdelnasir Mohamed
 * Project Lead:              Klaus-Rüdiger Hase
 
