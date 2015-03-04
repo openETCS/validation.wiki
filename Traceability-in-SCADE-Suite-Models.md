@@ -52,6 +52,18 @@ The overall coverage can be analysed by WP4 via a traceability project relating 
 
 ## Traceability for First Iteration Release
 
+As the traceability configuration was not available for the First Iteration Release all traces shall be established by WP4 during its verification.
+
+For this work the branch _tbd_ in the modeling repository has been established. The overall coverage is tracked via the _tbd_ traceability project.
+
 ## Traceability for Third Iteration Release
 
+As the traceability configuration has not been available during the main work of the Third Iteration Release most traces shall be established afterwards. The resulting traceability projects for all SCADE projects shall be established for the future work.
+In addition WP4 will establish traces to all test and verification/validation objects already created in SCADE as far as this is reasonable.
+
+The overall coverage and additional rules are tracked via the _tbd_ traceability project. All created reports are stored in _tbd_ directory.
+
 ## Future Work
+
+All traceability projects established for the Third Iteration shall be continued and extended as required. For every new part of the SCADE model new traceability projects have to be created to enable the designer team to establish all required traces. 
+WP 4 will continue and extend the traceability analysis via the overall traceability project. All other V&V artifacts shall be integrated into this project as possible.
