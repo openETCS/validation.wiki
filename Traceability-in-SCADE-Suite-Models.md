@@ -30,10 +30,9 @@ The ReqIF SUBSET-026 Requirements files (8 reqif-files for SUBSET-026-1-8) have 
 
 Additional requirements shall also be provides in a usable requirements file format, best reqif. Depending on amount and character this can be done manually or by transformation. (If this is not suitable the requirements shall be provided in a format which can be at least handled in the SCADE lifecycle tool.)
 
-
 ### Input - ReqIF Subset type for the Requirements Management Gateway
 
-To enable the Requirements Management Gateway to identify all requirements and their attributes in the ReqIF SUBSET-026 Requirements files the document structure has to be specified in a type. this has been done by Jan Welte (@janWelte) and is provided via the Subset26_ReqIF.types file which will be provided in the [subset26 directory](https://github.com/openETCS/modeling/tree/master/model/subset26).
+To enable the Requirements Management Gateway to identify all requirements and their attributes in the ReqIF SUBSET-026 Requirements files the document structure has to be specified in a type. This has been done by Jan Welte (@janWelte) and is provided via the Subset26_ReqIF.types file which will be provided in the [subset26 directory](https://github.com/openETCS/modeling/tree/master/model/subset26).
 
 ### Input - SCADE Design 
 
@@ -47,8 +46,43 @@ All traces between Requirements and Design Models as well as to further artifact
 
 The overall coverage can be analysed by WP4 via a traceability project relating the main SCADE model directory to all requirement files. All traces created for the separate SCADE projects (.etp) will be summed up, to show the overall coverage. Based on these traces the SCADE LifeCycle Requirements Management Gateway can create required reports as a traceability matrix or up- and downstream impact analysis. In addition specific rules can be specified to receive in-depth analysis of the coverage and to generate customized reports.
 
-
 ## Basic steps establish traces to Subset-026
+
+This sectipon gives a short introduction how to create traces for all openETCS SCADE Suite models. For more detailed information please look in the SCADE manuals. 
+
+### Step 1: Copy ReqIF_SUBSET-026.types file
+
+To be able to identify all requirements in the SUBSET-026 ReqIF Requirements you have to provide the type to the SCADE lifecycle tool. To do this copy the file ReqIF_SUBSET-026.types for the [subset26 directory](https://github.com/openETCS/modeling/tree/master/model/subset26) to your SCADE projects directory.
+
+### Step 2: Create Traceability Project for your SCADE Suite project
+
+To initially create a traceability project open your SCADE Suite project and push the _Manage Requirements_-button. Afterwards accept the notification that the project will be created. (If a project already exists it will open.)
+
+![Create Traceability Project](https://github.com/openETCS/validation/blob/master/Wiki-pics/Traceability-SCADE/Step2_Create-Trace-Proj.png)
+
+### Step 3: Configurate Coverage Relations
+
+After our acceptance your new traceability project will be opened. To be able to see see the requirements you want to cover with your SCADE Suite project the overall coverage relations have to be configured. This is done in the Configuration Window which can be opened by pushing the configuration button.
+
+![Open Configuration](https://github.com/openETCS/validation/blob/master/Wiki-pics/Traceability-SCADE/Step3_Open-Configuration.png)
+
+### Step 4: Choose Coverage Relations
+
+Every new traceability project will be initiated including the SCADE Suite model it has been created for and a Requirements document in a word format, which shall be covered. This requirements document has to be change to the correct SUBSET-026 file, which shall be covered by your SCADE Suite project. To do so the type of the requirements document has to be set to the current ReqIF SUBSET-026 type (_ReqIF SUBSET-026 v0.3_). Afterwards you have to choose the reqif file from the [subset26 directory](https://github.com/openETCS/modeling/tree/master/model/subset26) which shall be covered. If more requirement file shall be covered new documents can be added and be related to the SCADE Suite project.
+For a clear definition of all documents the name should be changed to the file name.
+
+![Coverage Relations](https://github.com/openETCS/validation/blob/master/Wiki-pics/Traceability-SCADE/Step4a_Choose-correct%20files.png)
+
+If the new configuration has been established and applied the traceability project should be able to analyse all trace between SCADE model and requirements.
+
+![Coverage Overview](https://github.com/openETCS/validation/blob/master/Wiki-pics/Traceability-SCADE/Step4b_Check-project-coverage.png)
+
+### Step 5: Create trace in the SCADE Suite project
+
+Trace between single SCADE objects in the SCADE Suite project and requirements have to be set in the SCADE Suite environment. The Requirements Window can be opened via the tool bar button. If not all requirements are show in the window update the connection via the button in the top left corner.
+To set a link the SCADE object in the model explorer and the requirement in the requirement window have to be chosen. The link button in the requirement window creates the relation which is displayed in the lower part of requirements window and in the traceability view for the SCADE object properties. A link can also be created by dropping the requirement on the SCADE element.
+
+![Create traces](https://github.com/openETCS/validation/blob/master/Wiki-pics/Traceability-SCADE/Step5_Create%20traces%20in%20SCADE.png)
 
 ## Traceability for First Iteration Release
 
