@@ -28,6 +28,7 @@ This represents **validation and verification** work package (WP4).
   * Testing Activities (especially the Telco) [Agenda and Results](https://github.com/openETCS/validation/wiki/Testing-Telco:-Agenda-and-Results)
   * [Verification Documents](https://github.com/openETCS/validation/wiki/verification-documents): Containing a linked list of documents relevant for openETCS verification
   * [First Verification Results](https://github.com/openETCS/validation/tree/master/VnVUserStories) can be found inside the User Stories
+     * [Traceability](https://github.com/openETCS/validation/wiki/Traceability-in-SCADE-Suite-Models) for SCADE models is documented in the [modeling repository](https://github.com/openETCS/modeling)
   * [Report D4.2](https://github.com/openETCS/validation/wiki/Report-D4.2) present the first Iteration results of WP 4
 * **Validation :**  
   * [Validation Documents](https://github.com/openETCS/validation/wiki/validation-documents): Containing a linked list of documents relevant for openETCS validation
