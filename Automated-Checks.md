@@ -1,0 +1,42 @@
+# Overview
+At the DLR Laboratory a framework to run regular checks is running on a regular schedule with the goal to perform all SCADE based proof and tests on a regular agile schedule.
+
+The current scedule is: **daily**
+
+Cloning the modeling and the validation repository should reside inside the same directory so that the includes can be reconstructed in other working environments.
+
+## Nightly Verification Setup
+To enter the tests or the proof a configuration needs to be filled out and placed in the folder of you root verification node. A template to this file can be found at: https://github.com/openETCS/validation/tree/master/Templates/NightlyVerificationSetup.csv .
+
+A short description of the rows can be found below:
+
+### Verification Object::root node
+This column contains the SCADE root node of the object to verification. It should reside at the modeling repository.
+
+### Initial Github Hashtag of DAS2V
+This column contains the full length git hashtag of the modeling repository. The Hashtag describes the first valid commit the verification is applied on. From this time on the verificaiton should hold. It is used to roll back and sustainably answer the question: From which time on did the error occur.
+
+### Verification Model::root node
+This column contains the SCADE root node of the verification definition. It should reside in the verification repository. It can be used to define the interface contract in case of static sss scripts.
+
+Even if only sss scripts are delivered as verification definition 
+In case SSS scripts are utilized, All types of this object should reside in the validation repository.
+
+
+### Observable File
+Contains the variables for logging reasons.
+Can be automatically generated from the SCADE watchlist during Simulation.
+Should containt all proof outpus.
+
+
+### Verification Goal
+Please describe the goal of the verification.
+e.g. Functional Correctness of the module CalculateTrainPosition
+
+
+### Verification Level
+State the level of verification.
+e.g. Module Verification
+
+
+
