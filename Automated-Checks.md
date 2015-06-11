@@ -31,7 +31,12 @@ Should containt all proof outpus. This file is only needed if obervables beyond 
 
 ### Verification Goal
 Please describe the goal of the verification.
-e.g. Functional Correctness of the module CalculateTrainPosition
+the level of quality can be:
+  - Functional Correctness
+  - Operational Correctness
+  - Correctness of Engineering Rules
+  - Safe Behaviour of the System
+
 
 
 ### Verification Level
