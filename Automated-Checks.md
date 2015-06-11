@@ -41,7 +41,7 @@ the level of quality can be:
 
 ### Verification Level
 State the level of verification.
-e.g. Module Verification
+e.g. Module Verification according to EN 50128
 
 
 
