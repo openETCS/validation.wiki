@@ -26,7 +26,7 @@ In case SSS scripts are utilized, All types of this object should reside in the 
 ### Observable File
 Contains the variables for logging reasons.
 Can be automatically generated from the SCADE watchlist during Simulation.
-Should containt all proof outpus.
+Should containt all proof outpus. This file is only needed if obervables beyond the inputs and outputs to the Verification Model::root node are needed.
 
 
 ### Verification Goal
