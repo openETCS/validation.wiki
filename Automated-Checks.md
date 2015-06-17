@@ -10,26 +10,30 @@ To enter the tests or the proof a configuration needs to be filled out and place
 
 A short description of the rows can be found below:
 
-### Verification Object::root node
+### Verification Object::root node (mandatory)
 This column contains the SCADE root node of the object to verification. It should reside at the modeling repository.
 
-### Initial Github Hashtag of DAS2V
+### Initial Github Hashtag of DAS2V (mandatory)
 This column contains the full length git hashtag of the modeling repository. The Hashtag describes the first valid commit the verification is applied on. From this time on the verificaiton should hold. It is used to roll back and sustainably answer the question: From which time on did the error occur.
 
-### Verification Model::root node
+### Verification Model::root node (mandatory)
 This column contains the SCADE root node of the verification definition. It should reside in the verification repository. It can be used to define the interface contract in case of static sss scripts.
+
+
+### Verification Model Input  (optional)
+Relative repository path + filename insice validation reporitory to the  sss script in case  static input is required. Static input covers the changes of variables inside the scade model during execution of validation.
 
 Even if only sss scripts are delivered as verification definition 
 In case SSS scripts are utilized, All types of this object should reside in the validation repository.
 
 
-### Observable File
+### Observable File (optional)
 Contains the variables for logging reasons.
 Can be automatically generated from the SCADE watchlist during Simulation.
 Should containt all proof outpus. This file is only needed if obervables beyond the inputs and outputs to the Verification Model::root node are needed.
 
 
-### Verification Goal
+### Verification Goal (mandatory)
 Please describe the goal of the verification.
 the level of quality can be:
   - Functional Correctness
@@ -39,7 +43,7 @@ the level of quality can be:
 
 
 
-### Verification Level
+### Verification Level (mandatory)
 State the level of verification.
 e.g. Module Verification according to EN 50128
 
