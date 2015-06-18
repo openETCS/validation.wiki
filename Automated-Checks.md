@@ -11,7 +11,7 @@ To enter the tests or the proof a configuration needs to be filled out and place
 A short description of the rows can be found below:
 
 ### Verification Object::root node (mandatory)
-This column contains the SCADE root node of the object to verification. It should reside at the modeling repository.
+This column contains the SCADE root node of the object to verification. It should reside at the modeling repository. Should be described by the *.etp file with the SCADE root node.
 
 ### Initial Github Hashtag of DAS2V (mandatory)
 This column contains the full length git hashtag of the modeling repository. The Hashtag describes the first valid commit the verification is applied on. From this time on the verificaiton should hold. It is used to roll back and sustainably answer the question: From which time on did the error occur.
