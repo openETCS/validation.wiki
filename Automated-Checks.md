@@ -10,6 +10,9 @@ To enter the tests or the proof a configuration needs to be filled out and place
 
 A short description of the rows can be found below:
 
+### *.etp project file with full path
+This column is giving the *.etp file to code generate and complie for test reasons. It can be the path and the filename to the verification object (DAS2V) or to the verification model.
+
 ### Verification Object::root node (mandatory)
 This column contains the SCADE root node of the object to verification. It should reside at the modeling repository. Should be described by the *.etp file with the SCADE node (usually an operator or root node).
 
