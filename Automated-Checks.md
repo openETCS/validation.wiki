@@ -32,7 +32,7 @@ To be able to automatically process the results from a verification model, some 
 3. The result of the complete output should be called "US_OK" and have the typer boolean. 
 1. The result shall be interpreted on a false = failed and true = passed convention. 
 1. The value of US_OK shall be persitant false. Once the result is false it shall stay false for the rest of the run.
-1. The root node shall have a boolean output called *ready*. ready = true shall indicate the end of the verification related to the verification model
+1. The root node shall have a boolean output called *ready*. ready = true shall indicate the end cycle of the verification related to the verification model
 
 
 ### Verification Model Input  (optional)
