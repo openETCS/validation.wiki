@@ -23,7 +23,7 @@ This column contains the full length git hashtag of the modeling repository. The
 ### Verification Model::root node (mandatory)
 This column contains the SCADE root node of the verification definition. It should reside in the verification repository. It can be used to define the interface contract in case of static sss scripts.
 
-### Naming Conventions for the Verification Model::root node
+### Conventions for the Verification Model::root node
 To be able to automatically process the results from a verification model, some conventions were agreed on.
 
 1. All verification activities are divided into user stories.
