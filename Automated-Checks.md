@@ -1,7 +1,7 @@
 # Overview
 At the DLR Laboratory a framework to run regular checks is running on a regular schedule with the goal to perform all SCADE based proof and tests on a regular agile schedule.
 
-The current scedule is: **30 minutes triggered by changes in the modeling repository**
+The current scedule is: **60 minutes triggered by changes in the modeling repository**
 
 Cloning the modeling and the validation repository should reside inside the same directory so that the includes can be reconstructed in other working environments.
 
