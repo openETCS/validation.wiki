@@ -29,6 +29,8 @@ https://github.com/openETCS/validation/blob/master/DescriptionOfWork/openETCS_te
 
 Copy the verificatoin template to your folder inside your VnV user Story.
 
+## Step 4: Add required columns to the template:
+
 Add the following columns to the table:
 
 - not relevant for EVC but for:
@@ -37,8 +39,11 @@ Add the following columns to the table:
 - findings in OETCS/WP3/D3.5.3 / Scade or result
 - Classification
 
+## Step 5: Mark requirements claimed to be covered by module
 
 Mark the requirements (rows) that the developer claims to have covered by the model as described inside the ADD document by entering the _name of module_ into the column **allocated SCADE component**.
+
+## Step 6: Evaluate the level of architecture and fill out the columns
 
 Looking at the SCADE model, evaluate the level of architecture.
 
@@ -55,8 +60,6 @@ Check each marked row:
   - in case there are <u>no findings</u> and the requirement is <u>fully covered on architecture level</u>, enter "no findings"
   - if the <u>requirement SUBSET-026-_number of requirement_ is not covered at all</u>, enter "the requirement is not covered"
   - if the <u>requirement SUBSET-026-_number of requirement_ is not completely covered</u> in this module but completely or partially <u>covered by another module</u>, enter "the requirement is not fully covered by **Name of module**, but see **name of other package**"
-
-
 
 - Classification - sums up the further steps
   - If some input, output or functionality is missing, enter "grooming of _module name_ is required"
