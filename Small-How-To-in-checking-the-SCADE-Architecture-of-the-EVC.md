@@ -38,7 +38,9 @@ Fork the validation repository as described in https://github.com/openETCS/valid
 Copy the verification template to your folder inside your VnV user Story.
 Save the file to your local fork of the validation repository:
 
-e.g. validation/tree/master/VnVUserStories/VnVUserStoryDLR/05-Work/ArchitectureVerification/ModeManagement
+e.g. validation/tree/master/VnVUserStories/VnVUserStoryDLR/05-Work/ArchitectureVerification/_name of module_
+
+Please rename the file to read: ```openETCS_architectureverification_``` + _name of module_ +  ```.ods```
 
 
 ## Step 4: Add required columns to the template:
