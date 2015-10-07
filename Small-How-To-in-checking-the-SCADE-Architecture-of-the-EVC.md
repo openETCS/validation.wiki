@@ -5,7 +5,7 @@ This verification is - due to time constraints - only covering the direction Sub
 Current grooming issue https://github.com/openETCS/validation/issues/305
 
 Inside the grooming issue the **SCADE module** to be verified is groomed.
-The **SCADE module** describes a set of packages and its sub-components inside SCADE to be verified.
+The **SCADE module** describes a set of packages and its sub-modules inside SCADE to be verified.
 The SCADE module is further described inside the ADD document, see setp 1.
 
 # Steps to perform:
@@ -62,7 +62,7 @@ Mark the requirements (rows) that the developer claims to have covered by the mo
 Looking at the SCADE model, evaluate the level of architecture and mapping the components as described inside the ADD documnent to the SCADE model.
 
 The link form the ADD document to the SCADE model follows the convention:
-- Each folder mentioned inside _Link to SCADE model_ contains only one *.etp file and several dependant *.xscade files. This *.etp file contains the described component.
+- Each folder mentioned inside _Link to SCADE model_ contains only one *.etp file and several dependant *.xscade files. This *.etp file contains the described module.
 - Each model component being described in a dedicated subchapter inside the ADD document is part of the architecture.
 - Each model element being listed inside the description of the ADD document is part of the architecture.
 
