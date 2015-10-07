@@ -58,7 +58,7 @@ The link form the ADD document to the SCADE model follows the convention:
 - Each model component being described in a dedicated subchapter inside the ADD document is part of the architecture.
 - Each model element being listed inside the description of the ADD document is part of the architecture.
 
-Check each marked row:
+Check requirement against ADD document and SCADE model and fill out the columns:
 
 - **not relevant for EVC but for:** - This column is a classification from the verifyer. If the requirement according to the current architecture is part of the OBU but not part of the EVC another entity to be expected to cover the requirement is entered here. This estimation needs to be acknowledged by the architecture. If this column is filled out, besides the acknowledgement from the architecture, no further step below is to be performed. The functionality is considered to be 'out of scope of the EVC'.
 - **SRS requirement** (optional) - a copy of the requirement from the SRS is an optional help for the verifyer. It represents a copy of the referenced requirement.
