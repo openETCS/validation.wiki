@@ -86,7 +86,7 @@ Check marked requirements against ADD document and SCADE model and fill out the 
   - If module completely or partially <u>covered by another module</u> enter "grooming of _module name_ with _other module name_ is required"
 
 ## Step 7: Upload your work for review
-```git add 
+```git add openETCS_architectureverification_``` + _name of module_ +  ```.ods```
 ```git commit -m "Architecture Verification of _module name"```
 
 Ask review partner to review the work.
