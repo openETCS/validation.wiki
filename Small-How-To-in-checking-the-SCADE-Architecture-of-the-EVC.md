@@ -55,6 +55,8 @@ Looking at the SCADE model, evaluate the level of architecture and mapping the c
 
 The link form the ADD document to the SCADE model follows the convention:
 - Each folder mentioned inside _Link to SCADE model_ contains only one *.etp file and several dependant *.xscade files. This *.etp file contains the described component.
+- Each model component being described in a dedicated subchapter inside the ADD document is part of the architecture.
+- Each model element being listed inside the description of the ADD document is part of the architecture.
 
 Check each marked row:
 
