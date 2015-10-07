@@ -37,13 +37,13 @@ Looking at the SCADE model, evaluate the level of architecture.
 - "SRS requirement" (optional) - a copy of the requirement from the SRS is an optional help for the verifyer. It represents a copy of the referenced requirement.
 - "SCADE path to element" - List all SCADE paths of referenced elements including the full package path. You can find the SCADE reference in **Properties->General->Path**
 - "findings in OETCS/WP3/D3.5.3 / Scade or result" 
-  - if in any case the module is only covering part of the requirement, enter ""the requirement is not fully covered by **Name of module**"
-  - if an expected input is not available, enter "expected Input: **Name of input form SRS** not handled by module: **name of module**"
-  - if an expected functionality is not available, enter "expected functionality: **Name from the SRS** nit handled by module: **name of module**".
-  - if an expected input is not available, enter "expected Output: **Name of output form SRS** not handled by module: **name of module**"
-  - in case there are no findings, enter "no findings"
-  - if the requirement is not covered at all, enter "the requirement is not covered"
-  - if the requirement is not completely covered in this module but completely or partially covered by another module, enter "the requirement is not fully covered by **Name of module**, but see **name of other package**"
+  - if in any case the module is <u>only covering part of the requirement</u>, enter ""the requirement is not fully covered by **Name of module**"
+  - if an <u>expected input</u> is not available, enter "expected Input: **Name of input form SRS** not handled by module: **name of module**"
+  - if an <u>expected functionality</u> is not available, enter "expected functionality: **Name from the SRS** nit handled by module: **name of module**".
+  - if an <u>expected ouput</u> is not available, enter "expected Output: **Name of output form SRS** not handled by module: **name of module**"
+  - in case there are <u>no findings</u> and the requirement is <u>fully covered on architecture level</u>, enter "no findings"
+  - if the <u>requirement is not covered at all</u>, enter "the requirement is not covered"
+  - if the <u>requirement is not completely covered</u> in this module but completely or partially <u>covered by another module</u>, enter "the requirement is not fully covered by **Name of module**, but see **name of other package**"
 
 
 
