@@ -60,19 +60,19 @@ The link form the ADD document to the SCADE model follows the convention:
 
 Check each marked row:
 
-- "not relevant for EVC but for:" - This column is a classification from the verifyer. If the requirement according to the current architecture is part of the OBU but not part of the EVC another entity to be expected to cover the requirement is entered here. This estimation needs to be acknowledged by the architecture. If this column is filled out, besides the acknowledgement from the architecture, no further step below is to be performed. The functionality is considered to be 'out of scope of the EVC'.
-- "SRS requirement" (optional) - a copy of the requirement from the SRS is an optional help for the verifyer. It represents a copy of the referenced requirement.
-- "SCADE path to element" - List all SCADE paths of referenced elements including the full package path. You can find the SCADE reference in **Properties->General->Path**
-- "findings in OETCS/WP3/D3.5.3 / Scade or result" 
-  - if in any case the module is <u>only covering part of the requirement</u>, enter ""the requirement is not fully covered by **Name of module**"
-  - if an <u>expected input</u> is not available, enter "expected Input: **Name of input form SRS** not handled by module: **name of module**"
-  - if an <u>expected functionality</u> is not available, enter "expected functionality: **Name from the SRS** nit handled by module: **name of module**".
-  - if an <u>expected ouput</u> is not available, enter "expected Output: **Name of output form SRS** not handled by module: **name of module**"
+- **not relevant for EVC but for:** - This column is a classification from the verifyer. If the requirement according to the current architecture is part of the OBU but not part of the EVC another entity to be expected to cover the requirement is entered here. This estimation needs to be acknowledged by the architecture. If this column is filled out, besides the acknowledgement from the architecture, no further step below is to be performed. The functionality is considered to be 'out of scope of the EVC'.
+- **SRS requirement** (optional) - a copy of the requirement from the SRS is an optional help for the verifyer. It represents a copy of the referenced requirement.
+- **SCADE path to element** - List all SCADE paths of referenced elements including the full package path. You can find the SCADE reference in **Properties->General->Path**
+- **findings in OETCS/WP3/D3.5.3 / Scade or result** 
+  - if in any case the module is <u>only covering part of the requirement</u>, enter "the requirement is not fully covered by _name of module_"
+  - if an <u>expected input</u> is not available, enter "expected Input: _name of input form SRS_ not handled by module: _name of module_"
+  - if an <u>expected functionality</u> is not available, enter "expected functionality: _Name from the SRS_ nit handled by module: _name of module_".
+  - if an <u>expected ouput</u> is not available, enter "expected Output: _name of output form SRS_ not handled by module: _name of module_"
   - in case there are <u>no findings</u> and the requirement is <u>fully covered on architecture level</u>, enter "no findings"
-  - if the <u>requirement SUBSET-026-_number of requirement_ is not covered at all</u>, enter "the requirement is not covered"
-  - if the <u>requirement SUBSET-026-_number of requirement_ is not completely covered</u> in this module but completely or partially <u>covered by another module</u>, enter "the requirement is not fully covered by **Name of module**, but see **name of other package**"
+  - if the <u>requirement is not covered at all</u>, enter "the requirement is not covered"
+  - if the requirement is <u>not completely covered</u> in this module but completely or partially <u>covered by another module</u>, enter "the requirement SUBSET-026-_number of requirement_ is not fully covered by _name of module_, see _name of other package_"
 
-- Classification - sums up the further steps
+- **Classification** - sums up the further steps
   - If some input, output or functionality is missing, enter "grooming of _module name_ is required"
   - If some input, output or functionality is wrong, enter "correction of _module name_ is required"
   - If module completely or partially <u>covered by another module</u> enter "grooming of _module name_ with _other module name_ is required"
