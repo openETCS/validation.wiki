@@ -33,7 +33,7 @@ The current document is found in the validation repository:
 
 https://github.com/openETCS/validation/blob/master/DescriptionOfWork/openETCS_testmodel_scrum_workdistribution.ods
 
-Copy the verificatoin template to your folder inside your VnV user Story.
+Copy the verification template to your folder inside your VnV user Story.
 
 ## Step 4: Add required columns to the template:
 
@@ -52,6 +52,9 @@ Mark the requirements (rows) that the developer claims to have covered by the mo
 ## Step 6: Evaluate the level of architecture and fill out the columns
 
 Looking at the SCADE model, evaluate the level of architecture and mapping the components as described inside the ADD documnent to the SCADE model.
+
+The link form the ADD document to the SCADE model follows the convention:
+- Each folder mentioned inside _Link to SCADE model_ contains only one *.etp file and several dependant *.xscade files. This *.etp file contains the described component.
 
 Check each marked row:
 
