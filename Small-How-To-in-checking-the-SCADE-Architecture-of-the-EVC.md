@@ -37,7 +37,7 @@ Copy the verification template to your folder inside your VnV user Story.
 
 ## Step 4: Add required columns to the template:
 
-Add the following columns to the table:
+Add the following columns (after column _on-board_) to the table:
 
 - not relevant for EVC but for:
 - allocated SCADE component
