@@ -10,13 +10,19 @@ The SCADE module is further described inside the ADD document, see setp 1.
 
 # Steps to perform:
 
-## Step 1: Get the current "Architecture and Design Document" (ADD)
-The current document ist found in the modeling repository:
+## Step 1: Get the current "Architecture and Design Document" (ADD) and SCADE model
+The current ADD document is found in the modeling repository:
 
 https://github.com/openETCS/modeling/tree/master/openETCS%20ArchitectureAndDesign/D3.5.3
+
 The current document ist found via an ERA direct download link:
 
 Inside the ADD Document the mapping of the module to the requirement ist found. The developer has entered the requirements claimed to be covered in the section **Input Documents**.
+
+The current SCADE model is found in the modeling repository:
+
+https://github.com/openETCS/modeling/blob/master/model/Scade/System/OBU_PreIntegrations/openETCS_EVC/openETCS_EVC.etp
+
 
 ## Step 2: Get the current Subset-026 v.3.3.0
 
@@ -45,7 +51,7 @@ Mark the requirements (rows) that the developer claims to have covered by the mo
 
 ## Step 6: Evaluate the level of architecture and fill out the columns
 
-Looking at the SCADE model, evaluate the level of architecture.
+Looking at the SCADE model, evaluate the level of architecture and mapping the components as described inside the ADD documnent to the SCADE model.
 
 Check each marked row:
 
