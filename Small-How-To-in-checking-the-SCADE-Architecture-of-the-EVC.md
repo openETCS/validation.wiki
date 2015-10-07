@@ -1,18 +1,22 @@
 # Short Verification of Architecture and Traceability
 
+This verification is - due to time constraints - only covering the direction Subset-026 --> SCADE model.
+
 Current grooming issue https://github.com/openETCS/validation/issues/305
 
 Inside the grooming issue the **SCADE module** to be verified is groomed.
 The **SCADE module** describes a set of packages and its sub-components inside SCADE to be verified.
 The SCADE module is further described inside the ADD document, see setp 1.
 
-# Steps to perform
+# Steps to perform:
 
-## Step 1: Get the current "Architecture and Design Document"
+## Step 1: Get the current "Architecture and Design Document" (ADD)
 The current document ist found in the modeling repository:
 
 https://github.com/openETCS/modeling/tree/master/openETCS%20ArchitectureAndDesign/D3.5.3
 The current document ist found via an ERA direct download link:
+
+Inside the ADD Document the mapping of the module to the requirement ist found. The developer has entered the requirements claimed to be covered in the section **Input Documents**.
 
 ## Step 2: Get the current Subset-026 v.3.3.0
 
@@ -23,17 +27,24 @@ The current document is found in the validation repository:
 
 https://github.com/openETCS/validation/blob/master/DescriptionOfWork/openETCS_testmodel_scrum_workdistribution.ods
 
-Extend the table behind column  by 'on-board' by the columns:
+Copy the verificatoin template to your folder inside your VnV user Story and mark the requirements (rows) that the developer claims to have covered by the model as described inside the ADD document.
 
-- "not relevant for EVC but for:" - This column is a classification from the verifyer. If the requirement according to the current architecture is part of the OBU but not part of the EVC another entity to be expected to cover the requirement is entered here. This estimation needs to be acknowledged by the architecture.
+Extend the table behind column  by 'on-board' by the columns and check each marked row:
+
+Looking at the SCADE model, evaluate the level of architecture.
+
+- "not relevant for EVC but for:" - This column is a classification from the verifyer. If the requirement according to the current architecture is part of the OBU but not part of the EVC another entity to be expected to cover the requirement is entered here. This estimation needs to be acknowledged by the architecture. If this column is filled out, besides the acknowledgement from the architecture, no further step below is to be performed. The functionality is considered to be 'out of scope of the EVC'.
+  - if in any case the module is only covering part of the requirement, enter ""the requirement is not fully covered by **Name of module**"
+  - if an expected input is not available, enter "expected Input: **Name of input form SRS** not handled by module: **name of module**"
+  - if an expected functionality is not available, enter "expected functionality: **Name from the SRS** nit handled by module: **name of module**".
+  - if an expected input is not available, enter "expected Output: **Name of output form SRS** not handled by module: **name of module**"
 - "SRS requirement" (optional) - a copy of the requirement from the SRS is an optional help for the verifyer. It represents a copy of the referenced requirement.
 - "SCADE path to element" - List all SCADE paths of referenced elements including the full package path. You can find the SCADE reference in **Properties->General->Path**
 - "findings in OETCS/WP3/D3.5.3 / Scade or result" 
   - in case there are no findings, enter "no findings"
   - if the requirement is not covered at all, enter "the requirement is not covered"
   - if the requirement is not completely covered in this module but completely or partially covered by another module, enter "the requirement is not fully covered by **Name of module**, but see **name of other package**"
-  - if an expected input is not available, enter "expected Input: **Name of input form SRS** not handled by module: **name of module**"
-  - if an expected input is not available, enter "expected Output: **Name of output form SRS** not handled by module: **name of module**"
+
 
 
 - Classification
