@@ -33,7 +33,13 @@ The current document is found in the validation repository:
 
 https://github.com/openETCS/validation/blob/master/DescriptionOfWork/openETCS_testmodel_scrum_workdistribution.ods
 
+Fork the validation repository as described in https://github.com/openETCS/validation .
+
 Copy the verification template to your folder inside your VnV user Story.
+Save the file to your local fork of the validation repository:
+
+e.g. validation/tree/master/VnVUserStories/VnVUserStoryDLR/05-Work/ArchitectureVerification/ModeManagement
+
 
 ## Step 4: Add required columns to the template:
 
@@ -76,6 +82,20 @@ Check requirement against ADD document and SCADE model and fill out the columns:
   - If some input, output or functionality is missing, enter "grooming of _module name_ is required"
   - If some input, output or functionality is wrong, enter "correction of _module name_ is required"
   - If module completely or partially <u>covered by another module</u> enter "grooming of _module name_ with _other module name_ is required"
+
+## Step 7: Upload your work for review
+```git add 
+```git commit -m "Architecture Verification of _module name"```
+
+Ask review partner to review the work.
+ 
+## Step 8: Create pull request
+
+Via Github create pull request for your work adding the documents.
+
+e.g.  https://github.com/openETCS/validation/compare/master...MarcBehrens:master
+
+
 
 
 
