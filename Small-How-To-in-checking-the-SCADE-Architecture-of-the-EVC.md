@@ -49,6 +49,7 @@ Add the following columns (after column _on-board_) to the table:
 
 - not relevant for EVC but for:
 - allocated SCADE component
+- allocated SysML architecture component (deriving from ReqCycle to SRS traceability *.csv export, Column:"AchrictectureVerification")
 - SRS requirement
 - findings in OETCS/WP3/D3.5.3 / Scade or result
 - Classification
@@ -59,7 +60,9 @@ Mark the requirements (rows) that the developer claims to have covered by the mo
 
 ## Step 6: Evaluate the level of architecture and fill out the columns
 
-Looking at the SCADE model, evaluate the level of architecture and mapping the components as described inside the ADD documnent to the SCADE model.
+Looking at the SCADE model, evaluate the level of architecture as described in the SysML architecture model inside the ADD document and mapping the SysML components to the requirements inside ReqCycle.
+
+Export the *.csv table with the SysML to Requirements traceability and add it to the excel table inside the column: SysML model element link to "AchrictectureVerification" coming from ReqCycle .
 
 The link form the ADD document to the SCADE model follows the convention:
 - Each folder mentioned inside _Link to SCADE model_ contains only one *.etp file and several dependant *.xscade files. This *.etp file contains the described module.
